@@ -47,7 +47,12 @@ Optional verification of prices (slow, network):
 - **v1 (20 Dec 2026, 17:37)** — first edition: 24 configurations, 27 pages.
 - **v1.1** — added "Buying in Poland" (warranty, returns, service, availability),
   measured electricity figures, refined multi-colour-in-the-box logic.
-- **v2 (in progress)** — expanded to 66 configurations: all QIDI variants (Q2, Q2C,
-  Q2C Combo, Plus 5, Max 4, Q1 Pro), Creality non-Combo and K-series and Ender/SparkX
-  lines, Flashforge, Elegoo Neptune/Centauri, Anycubic X Combo/S1 Max, Prusa MK4S,
-  Bambu H2S; FOSS chart replaced with a readable brand-baseline + dots design.
+- **v2 (20 Dec 2026)** — expanded to 65 configurations: QIDI Q2 / Q2C / Q2C Combo /
+  Plus 5 / Plus 5 Combo / Max 4 (Q1 Pro excluded: no PL stock, discontinued);
+  Creality non-Combo (K2, K2 Pro, K2 Plus), K1C / K1C 2025 / K1 SE / K1 Max / K3,
+  Ender-3 V3 KE / Neo / Neo Combo / Plus / Mega, SparkX i7; Flashforge Adventurer
+  5M / AD5M Pro / AD5X / Creator 5 / 5 Pro; Elegoo Neptune 4 Plus / Max, Centauri 2
+  Combo, Centauri Carbon 2; Anycubic Kobra X Combo, S1 Max, S1 Max Combo; Prusa MK4S
+  kit / assembled / enclosure bundle; Bambu H2S. FOSS chart replaced by a readable
+  brand-baseline + dots chart; 3 feature matrices split by price; resin appendix
+  added; profiles compacted (39 pages).

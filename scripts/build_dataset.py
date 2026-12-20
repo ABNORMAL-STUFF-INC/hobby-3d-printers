@@ -94,6 +94,10 @@ def main():
         else:
             seen[key] = p
     rows = list(seen.values())
+    # discontinued / not purchasable in Poland: keep out of the comparison
+    drop = {"QIDI Q1 Pro"}
+    if drop:
+        rows = [p for p in rows if p["model"] not in drop]
     # budget cap: the report is about printers that can be bought for <= 5000 PLN
     over = [p["model"] for p in rows if (p.get("price_pln") or 0) > 5000]
     if over:

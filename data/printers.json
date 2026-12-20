@@ -3566,114 +3566,6 @@
   "multicolor_included": false
  },
  {
-  "model": "QIDI Q1 Pro",
-  "brand": "QIDI Tech",
-  "price_pln": 2049,
-  "price_url": [
-   "https://x3dshop.com/produkt/drukarka-3d-qidi-q1-pro-245x245x240mm-350c-klipper",
-   "https://geekbuying.pl/pl/5775-drukarka-3d-qidi-tech-q1-pro-czarny-6801884464971.html",
-   "https://eu.qidi3d.com/products/q1-pro-3d-printer"
-  ],
-  "price_checked": "2026-12-20",
-  "shop": "X3D (x3dshop.com)",
-  "in_stock_pl": false,
-  "specs": {
-   "build_mm": [
-    245,
-    245,
-    240
-   ],
-   "kinematics": "CoreXY (dual independent Z motors, automatic belt tensioners, X/Y sensorless homing)",
-   "enclosed": true,
-   "max_speed_mm_s": 600,
-   "max_accel": 20000,
-   "bed_temp_c": 120,
-   "nozzle_temp_c": 350,
-   "nozzle_mm": 0.4,
-   "multicolor": "none (no official QIDI Box support; single-colour machine)",
-   "camera": true,
-   "auto_leveling": true,
-   "noise_db": null,
-   "weight_kg": 17.0,
-   "power_w": 350,
-   "connectivity": "Wi-Fi, USB flash drive; Ethernet is claimed in QIDI's spec but 3DPrintBeginner found no connector on the board",
-   "screen": "4.3\" colour touchscreen",
-   "chamber_heating": "active, up to 60 °C (wall-powered heater in the rear corner; not marked as a hazard per Tom's Hardware)"
-  },
-  "foss": {
-   "score": 4,
-   "klipper_or_firmware": "Stock Klipper, the cleanest of the QIDI set: QIDITECH/QIDI_Q1_Pro is published under AGPL-3.0 (created Mar 2024, 8 releases, 105 stars) with configs, Klipper/Moonraker/Fluidd and per-version packages, and QIDI's Klipper implementation is close to upstream. SSH open (mks/makerbase). Limits: the shipped Klipper is a 2022-era 0.10 with old Moonraker and cannot be upgraded through the UI; the community Q1Libre project replaces it with Klipper 0.13/Moonraker 0.10, and a firmware update can overwrite printer.cfg. QIDI also warned that Box filament must be managed in QIDI Studio, not Fluidd, after V6.1.1.",
-   "cloud_lockin": "Local-first: stock Klipper/Moonraker, QIDI Slicer/OrcaSlicer/PrusaSlicer, LAN access; QIDI Link cloud optional. No account needed to print.",
-   "repairability_openness": "Moderate-high: wiki guides, spares sold, hotend held by two screws but wiring routed to the rear of the head so a full swap needs the back cover off. Heater is a wall-powered element in the chamber corner with a grate - Tom's Hardware flagged the lack of hazard marking. Model is discontinued, so parts/firmware support will taper.",
-   "notes": "Best-documented repo of the group, but the hardware is end-of-life and the shipped Klipper is very old - plan on Q1Libre or accept 0.10-era behaviour.",
-   "sources": [
-    "https://github.com/QIDITECH/QIDI_Q1_Pro",
-    "https://github.com/danthi123/Q1Libre",
-    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
-    "https://3dprintbeginner.com/qidi-q1-pro-review/"
-   ]
-  },
-  "consensus": {
-   "verdict": "Tom's Hardware (Apr 2024): 'Turn Up the Heat' - Q1 Pro fixes many small CoreXY annoyances, runs stock Klipper, sets its own Z height and connects to Wi-Fi easily; the reservation is the wall-powered chamber heater that is not marked as hazardous (QIDI said it would add a touch-proof guard). 3DPrintBeginner's 'New Printer, New Problems' was much harsher: flexing belt tensioners caused ringing/VFA, there was no Ethernet connector despite the spec, profiles were limited and Klipper was old - not recommended at launch as a high-temperature machine. 2026 context: QIDI has discontinued it and points buyers to the Q2. Consider only at a clear discount and only if you can live without the QIDI Box.",
-   "strengths": [
-    "Compact enclosed CoreXY, 245x245x240 mm, 17 kg - fits a bench the Q2/Plus 5 cannot",
-    "60 °C active chamber, 350 °C tri-metal/direct-drive hotend, 120 °C bed - ABS, ASA, PA, PC, CF composites",
-    "Genuine stock Klipper (Tom's: 'a refreshing choice'), AGPL-3.0 repo, SSH, Q1Libre upgrade path",
-    "Load-cell + dual-sensor auto Z and good first layer; 4.3\" touchscreen; 1080p camera for remote viewing",
-    "Quiet TMC2240 steppers; 600 mm/s, 20 000 mm/s^2; good value when discounted"
-   ],
-   "complaints": [
-    "Chamber heater is not marked hot/hazardous and sits in the chamber corner - shock risk if probed with a tool (Tom's; QIDI promised a printable guard)",
-    "Belt tensioners flex during printing, producing VFA/ringing and inconsistent walls (3DPrintBeginner)",
-    "No Ethernet connector on the board despite the published spec",
-    "Shipped Klipper 0.10/Moonraker 2022 - too old to update normally; limited launch profiles (no PETG/TPU/ASA)",
-    "Heat creep/clogs printing PLA/PETG/TPU with the chamber closed",
-    "Sensorless X homing fails on dirty/dry rods, and the felt nozzle wiper wears and shifts Z-offset",
-    "Discontinued by QIDI (replacement: Q2); no QIDI Box support"
-   ],
-   "rating": null,
-   "rating_count": null,
-   "sources": [
-    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
-    "https://3dprintbeginner.com/qidi-q1-pro-review/",
-    "https://printer-hub.com/posts/qidi-q1-pro-known-issues",
-    "https://us.qidi3d.com/products/q1-pro-3d-printer",
-    "https://x3dshop.com/produkt/drukarka-3d-qidi-q1-pro-245x245x240mm-350c-klipper"
-   ]
-  },
-  "maintenance": {
-   "level": "medium",
-   "typical_issues": [
-    "Heat creep and clogs when printing PLA, PETG or TPU with the lid on and heater running",
-    "Felt nozzle wiper wears a groove, leaves a blob and the load-cell sets the wrong gap - first layer drifts; wiper arm can miss if the toolhead cover is misaligned",
-    "X-axis sensorless homing fails on dry/dirty X rods - head stalls or crashes, then the wipe misses and the mesh drifts",
-    "Exposed wall-powered chamber heater: keep tools out while it is on; later units got a touch-proof guard",
-    "Flexing belt tensioners and hotend wiring routed to the back of the head make servicing fiddly",
-    "Shipped Klipper 0.10 is stuck; firmware updates overwrite printer.cfg and QIDI warns not to manage Box filament through Fluidd (V6.1.1)",
-    "Chamber heater/fan and runout encoder are wear items"
-   ],
-   "consumables": [
-    "0.4 mm dual-metal 350 °C nozzle (0.2/0.6/0.8 optional)",
-    "Felt nozzle wiper pad",
-    "PEI plate",
-    "Hotend heater/fan and 4010 24 V cooling fan",
-    "Chamber heater with fan",
-    "Belts/tensioners, X rods (lubrication)"
-   ],
-   "sources": [
-    "https://printer-hub.com/posts/qidi-q1-pro-known-issues",
-    "https://3dprintbeginner.com/qidi-q1-pro-review/",
-    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
-    "https://github.com/QIDITECH/QIDI_Q1_Pro"
-   ]
-  },
-  "notes": "Discontinued by QIDI (US store: 'This model has been discontinued... direct replacement is QIDI Q2'); QIDI EU still lists it at 349 EUR clearance. No PL shop has stock on 20 Dec 2026: X3D shows 2049 zl but 'Brak w magazynie', Geekbuying 2099 zl 'niedostepny', zadar 2559 zl 'powiadom mnie'. Price recorded from the X3D listing with in_stock_pl false - include only as a reference point, not as a purchasable option. Weights conflict across sources (Tom's/X3D 17 kg vs 3DPrintBeginner 20 kg net); 17 kg used. Build height is 240 mm on QIDI/Tom's specs (3DPrintBeginner's table says 245). Not a QIDI Box machine, so no Combo variant exists.",
-  "_src_file": "qidi.json",
-  "volume_l": 14.4,
-  "price_per_litre": 142.0,
-  "multicolor_included": false
- },
- {
   "model": "Bambu Lab P1S + AMS (Combo)",
   "brand": "Bambu Lab",
   "price_pln": 2128,
@@ -4914,6 +4806,110 @@
   "multicolor_included": false
  },
  {
+  "model": "Prusa MK4S - assembly kit",
+  "brand": "Prusa Research",
+  "price_pln": 2990,
+  "price_url": [
+   "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+   "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu.html"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "Prusa Research PL (Holiday Sale)",
+  "in_stock_pl": true,
+  "specs": {
+   "build_mm": [
+    250,
+    210,
+    220
+   ],
+   "kinematics": "Cartesian bed-slinger (Nextruder direct drive, 0.9 deg XY steppers, 10 mm Z rods)",
+   "enclosed": false,
+   "max_speed_mm_s": null,
+   "max_accel": null,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 290,
+   "nozzle_mm": 0.4,
+   "multicolor": "Not included; optional MMU3 (up to 5 filaments) sold separately",
+   "camera": false,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 7,
+   "power_w": 240,
+   "connectivity": "Ethernet, Wi-Fi (detachable ESP module), USB; NFC; PrusaConnect/PrusaLink optional",
+   "screen": "3.5-inch 65k-colour graphic LCD with rotary encoder (not touch)",
+   "chamber_heating": null
+  },
+  "foss": {
+   "score": 5,
+   "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+   "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates; the Wi-Fi module can be unplugged.",
+   "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable: MK4 -> MK4S upgrade kit ($99), MMU3, GPIO hackerboard, accelerometer.",
+   "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+   "sources": [
+    "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+    "https://github.com/prusa3d/PrusaSlicer",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "https://www.prusa3d.com/page/open-source-at-prusa-research_236812/"
+   ]
+  },
+  "consensus": {
+   "verdict": "Tom's Hardware Editor's Choice ('Precisely Right'): the high-flow Bondtech CHT nozzle and 360-degree cooling make the MK4S as fast as or faster than Bambu rivals, with a perfect first layer, very quiet operation and either kit or assembled options; the only 'reason to avoid' Tom's lists is the price. TechRadar scored it 4.8/5 and called it a top 3D printer for reliability, print consistency and long-term repairability, while warning it is pricey and open-frame.",
+   "strengths": [
+    "High-flow 0.4 mm Prusa Nozzle High-Flow CHT (24 mm^3/s on Prusament PLA, ~50% over MK4) plus 360-degree cooling",
+    "Load-cell first-layer calibration gives a perfect first layer; input shaping and pressure advance",
+    "Very quiet in Tom's testing; steel frame and 0.9-degree XY steppers",
+    "Fully open firmware, PrusaSlicer, public CAD, offline operation and long spare-parts support",
+    "Available as a kit or assembled; MK4 owners can upgrade for $99; MMU3, GPIO and accelerometer options",
+    "Excellent long-term reliability reputation and 24/7 Prusa support"
+   ],
+   "complaints": [
+    "Expensive next to a P2S Combo or K2 Combo with similar speed",
+    "Open frame: ABS/ASA/PC need the optional enclosure; no chamber heater",
+    "250 x 210 x 220 mm bed and 290 C nozzle ceiling - less volume and heat than the Bambu H2S/X2D",
+    "No camera or AI failure detection; Prusa publishes no max speed, acceleration or noise figures",
+    "Multicolour requires MMU3 (extra cost, more waste and tuning)",
+    "TechRadar: print quality affected at maximum speed; beginners are better served by a cheaper machine"
+   ],
+   "rating": 5.0,
+   "rating_count": 3,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/prusa-mk4s-review",
+    "https://www.techradar.com/pro/original-prusa-mk4s-3d-printer-review",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html"
+   ]
+  },
+  "maintenance": {
+   "level": "low",
+   "typical_issues": [
+    "Load-cell calibration drift: the most common MK4/MK4S complaint - first layer slowly goes high or low; re-run First Layer Calibration every 2-3 months or after toolhead service",
+    "'Nozzle cleaning failed' errors, especially after firmware updates or with TPU oozing at start",
+    "High-flow CHT nozzle oozes at idle and strings more than a standard nozzle; tune wipe/retraction",
+    "PETG on the smooth satin sheet bonds aggressively - use glue stick or the textured sheet",
+    "Heater cartridge, thermistor or toolhead connector faults can trip 'stuck on heating'; check before power-cycling repeatedly",
+    "Nozzle wiper, belts and PEI sheets wear; periodic lubrication"
+   ],
+   "consumables": [
+    "0.4 mm Prusa Nozzle High-Flow CHT (brass stock; hardened ObXidian optional)",
+    "PEI print sheets (textured / satin)",
+    "Nozzle wiper, belt set, lubricant",
+    "Heater cartridge, thermistor, hotend fan",
+    "Optional HEPA filter (with enclosure)"
+   ],
+   "sources": [
+    "https://whyitfailed.fyi/blog/prusa-mk4-mk4s-common-issues-and-fixes",
+    "https://help.prusa3d.com/article/nozzle-cleaning-failed-31834-core-one-35834-core-one-l-26834-mk4s-13834-mk4-27834-mk3-9s-21834-mk3-9-17834-xl_689429",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "https://www.tomshardware.com/3d-printing/prusa-mk4s-review"
+   ]
+  },
+  "notes": "Still sold on 20 Dec 2026: Prusa's MK4S page and PL store are live and Botland has the kit InStock at 3395 zl (5.0/3 shop reviews). Prusa's PL store currently shows a Holiday Sale kit price of 2990 zl (assembled 4090 zl) with a 3-4 week lead time - t [Updated: Prusa PL Holiday Sale 2990 zl, 3-4 weeks lead; Botland in stock at 3395 zl.]",
+  "_src_file": "bambu_prusa.json",
+  "volume_l": 11.6,
+  "price_per_litre": 258.0,
+  "multicolor_included": false
+ },
+ {
   "model": "Creality Ender-3 V3 Mega Combo",
   "brand": "Creality",
   "price_pln": 3089,
@@ -5431,110 +5427,6 @@
   "multicolor_included": true
  },
  {
-  "model": "Prusa MK4S - assembly kit",
-  "brand": "Prusa Research",
-  "price_pln": 3395,
-  "price_url": [
-   "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html",
-   "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
-  ],
-  "price_checked": "2026-12-20",
-  "shop": "Botland.pl (Prusa PL Holiday Sale: 2990 zl)",
-  "in_stock_pl": true,
-  "specs": {
-   "build_mm": [
-    250,
-    210,
-    220
-   ],
-   "kinematics": "Cartesian bed-slinger (Nextruder direct drive, 0.9 deg XY steppers, 10 mm Z rods)",
-   "enclosed": false,
-   "max_speed_mm_s": null,
-   "max_accel": null,
-   "bed_temp_c": 120,
-   "nozzle_temp_c": 290,
-   "nozzle_mm": 0.4,
-   "multicolor": "Not included; optional MMU3 (up to 5 filaments) sold separately",
-   "camera": false,
-   "auto_leveling": true,
-   "noise_db": null,
-   "weight_kg": 7,
-   "power_w": 240,
-   "connectivity": "Ethernet, Wi-Fi (detachable ESP module), USB; NFC; PrusaConnect/PrusaLink optional",
-   "screen": "3.5-inch 65k-colour graphic LCD with rotary encoder (not touch)",
-   "chamber_heating": null
-  },
-  "foss": {
-   "score": 5,
-   "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
-   "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates; the Wi-Fi module can be unplugged.",
-   "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable: MK4 -> MK4S upgrade kit ($99), MMU3, GPIO hackerboard, accelerometer.",
-   "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
-   "sources": [
-    "https://github.com/prusa3d/Prusa-Firmware-Buddy",
-    "https://github.com/prusa3d/PrusaSlicer",
-    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
-    "https://www.prusa3d.com/page/open-source-at-prusa-research_236812/"
-   ]
-  },
-  "consensus": {
-   "verdict": "Tom's Hardware Editor's Choice ('Precisely Right'): the high-flow Bondtech CHT nozzle and 360-degree cooling make the MK4S as fast as or faster than Bambu rivals, with a perfect first layer, very quiet operation and either kit or assembled options; the only 'reason to avoid' Tom's lists is the price. TechRadar scored it 4.8/5 and called it a top 3D printer for reliability, print consistency and long-term repairability, while warning it is pricey and open-frame.",
-   "strengths": [
-    "High-flow 0.4 mm Prusa Nozzle High-Flow CHT (24 mm^3/s on Prusament PLA, ~50% over MK4) plus 360-degree cooling",
-    "Load-cell first-layer calibration gives a perfect first layer; input shaping and pressure advance",
-    "Very quiet in Tom's testing; steel frame and 0.9-degree XY steppers",
-    "Fully open firmware, PrusaSlicer, public CAD, offline operation and long spare-parts support",
-    "Available as a kit or assembled; MK4 owners can upgrade for $99; MMU3, GPIO and accelerometer options",
-    "Excellent long-term reliability reputation and 24/7 Prusa support"
-   ],
-   "complaints": [
-    "Expensive next to a P2S Combo or K2 Combo with similar speed",
-    "Open frame: ABS/ASA/PC need the optional enclosure; no chamber heater",
-    "250 x 210 x 220 mm bed and 290 C nozzle ceiling - less volume and heat than the Bambu H2S/X2D",
-    "No camera or AI failure detection; Prusa publishes no max speed, acceleration or noise figures",
-    "Multicolour requires MMU3 (extra cost, more waste and tuning)",
-    "TechRadar: print quality affected at maximum speed; beginners are better served by a cheaper machine"
-   ],
-   "rating": 5.0,
-   "rating_count": 3,
-   "sources": [
-    "https://www.tomshardware.com/3d-printing/prusa-mk4s-review",
-    "https://www.techradar.com/pro/original-prusa-mk4s-3d-printer-review",
-    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
-    "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html"
-   ]
-  },
-  "maintenance": {
-   "level": "low",
-   "typical_issues": [
-    "Load-cell calibration drift: the most common MK4/MK4S complaint - first layer slowly goes high or low; re-run First Layer Calibration every 2-3 months or after toolhead service",
-    "'Nozzle cleaning failed' errors, especially after firmware updates or with TPU oozing at start",
-    "High-flow CHT nozzle oozes at idle and strings more than a standard nozzle; tune wipe/retraction",
-    "PETG on the smooth satin sheet bonds aggressively - use glue stick or the textured sheet",
-    "Heater cartridge, thermistor or toolhead connector faults can trip 'stuck on heating'; check before power-cycling repeatedly",
-    "Nozzle wiper, belts and PEI sheets wear; periodic lubrication"
-   ],
-   "consumables": [
-    "0.4 mm Prusa Nozzle High-Flow CHT (brass stock; hardened ObXidian optional)",
-    "PEI print sheets (textured / satin)",
-    "Nozzle wiper, belt set, lubricant",
-    "Heater cartridge, thermistor, hotend fan",
-    "Optional HEPA filter (with enclosure)"
-   ],
-   "sources": [
-    "https://whyitfailed.fyi/blog/prusa-mk4-mk4s-common-issues-and-fixes",
-    "https://help.prusa3d.com/article/nozzle-cleaning-failed-31834-core-one-35834-core-one-l-26834-mk4s-13834-mk4-27834-mk3-9s-21834-mk3-9-17834-xl_689429",
-    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
-    "https://www.tomshardware.com/3d-printing/prusa-mk4s-review"
-   ]
-  },
-  "notes": "Still sold on 20 Dec 2026: Prusa's MK4S page and PL store are live and Botland has the kit InStock at 3395 zl (5.0/3 shop reviews). Prusa's PL store currently shows a Holiday Sale kit price of 2990 zl (assembled 4090 zl) with a 3-4 week lead time - that is the cheapest verified offer if the sale holds; regular Botland price is 3395 zl. The original MK4 is no longer sold new: Prusa's MK4 product URL now serves the MK4S, and MK4 owners get a $99 upgrade kit. Open frame; enclosure optional. Prusa publishes no max speed/acceleration figure, so those are null.",
-  "_src_file": "bambu_prusa.json",
-  "volume_l": 11.6,
-  "price_per_litre": 293.0,
-  "multicolor_included": false
- },
- {
   "model": "Flashforge Creator 5 Pro",
   "brand": "Flashforge",
   "price_pln": 3399,
@@ -5946,13 +5838,13 @@
  {
   "model": "Prusa MK4S - assembled",
   "brand": "Prusa Research",
-  "price_pln": 4399,
+  "price_pln": 4090,
   "price_url": [
-   "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana-8594173671621.html",
-   "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+   "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s/",
+   "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana.html"
   ],
   "price_checked": "2026-12-20",
-  "shop": "Botland.pl (Prusa PL Holiday Sale: 4090 zl)",
+  "shop": "Prusa Research PL (Holiday Sale)",
   "in_stock_pl": true,
   "specs": {
    "build_mm": [
@@ -6030,10 +5922,10 @@
     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
    ]
   },
-  "notes": "Botland lists this SKU as 'Oryginalna Prusa MK4S - zmontowana' at 4399 zl, InStock (4.75/4 shop reviews) - this is the offer historically described as 'Prusa MK4 assembled'. The MK4 (non-S) is discontinued; Prusa's own assembled Holiday Sale price is 4090 zl with a 3-4 week lead time. Kit is 3395 zl at Botland, so the assembly premium is 1004 zl. Tom's US assembled review unit included a 1 kg Prusament PLA spool; Polish bundle contents should be confirmed.",
+  "notes": "Botland lists this SKU as 'Oryginalna Prusa MK4S - zmontowana' at 4399 zl, InStock (4.75/4 shop reviews) - this is the offer historically described as 'Prusa MK4 assembled'. The MK4 (non-S) is discontinued; Prusa's own assembled Holiday Sale price is [Updated: Prusa PL Holiday Sale 4090 zl, 3-4 weeks lead; Botland in stock at 4399 zl.]",
   "_src_file": "bambu_prusa.json",
   "volume_l": 11.6,
-  "price_per_litre": 379.0,
+  "price_per_litre": 353.0,
   "multicolor_included": false
  },
  {

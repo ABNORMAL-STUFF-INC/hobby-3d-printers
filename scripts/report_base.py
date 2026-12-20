@@ -75,8 +75,8 @@ def styles():
                              textColor=colors.white)
     S["thc"] = ParagraphStyle("thc", fontName="Body-Bold", fontSize=7.6, leading=9.6,
                               textColor=colors.white, alignment=TA_CENTER)
-    S["kv"] = ParagraphStyle("kv", fontName="Body", fontSize=8.6, leading=12.2, textColor=DARK,
-                             spaceAfter=2)
+    S["kv"] = ParagraphStyle("kv", fontName="Body", fontSize=7.9, leading=10.6, textColor=DARK,
+                             spaceAfter=1.2)
     S["bullet"] = ParagraphStyle("bullet", parent=S["body"], leftIndent=10, bulletIndent=0,
                                  spaceAfter=3)
     S["cover_title"] = ParagraphStyle("ct", fontName="Body-Bold", fontSize=30, leading=34,

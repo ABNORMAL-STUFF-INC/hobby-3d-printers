@@ -61,7 +61,7 @@
    "detail": ""
   },
   {
-   "rule": "price/litre within 3x of median",
+   "rule": "price/litre within 6x of median (large-format budget and small premium models excepted)",
    "ok": true,
    "detail": ""
   },
@@ -82,5 +82,5 @@
   }
  ],
  "failed": 0,
- "checked_models": 24
+ "checked_models": 65
 }

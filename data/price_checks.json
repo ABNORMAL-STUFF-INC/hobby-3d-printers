@@ -24,16 +24,9 @@
   "checks": [
    {
     "url": "https://www.ceneo.pl/167962216",
-    "names": [
-     "Bambu Lab A1 Mini (BML24564)"
-    ],
-    "prices": [
-     [
-      "low",
-      812.0
-     ]
-    ],
-    "min": 812.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24564-bambu-lab-a1-mini-drukarka-3d-6975337036173.html",
@@ -49,6 +42,35 @@
   ],
   "min_seen": 812.0,
   "delta_pct": 0.0
+ },
+ {
+  "model": "Creality Ender-3 V3 KE",
+  "dataset_price_pln": 899.99,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-ke-wi-fi-lan",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/23984-drukarka-3d-creality-ender-3-v3-ke-6971636404170.html",
+    "names": [],
+    "prices": [
+     [
+      "regex",
+      500.0
+     ]
+    ],
+    "min": 500.0
+   },
+   {
+    "url": "https://www.3djake.pl/drukarki-3d-i-akcesoria-od-creality/ender-3-v3-ke",
+    "names": [],
+    "prices": [],
+    "min": null
+   }
+  ],
+  "min_seen": 500.0,
+  "delta_pct": -44.4
  },
  {
   "model": "Elegoo Centauri Carbon",
@@ -148,21 +170,71 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Creality Ender-3 V3 Neo",
+  "dataset_price_pln": 1199,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/30173-drukarka-3d-creality-ender-3-v3-neo-6977726815802.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1199.0
+     ]
+    ],
+    "min": 1199.0
+   }
+  ],
+  "min_seen": 1199.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Flashforge Adventurer 5M",
+  "dataset_price_pln": 1199,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-flashforge/23994-drukarka-3d-flashforge-adventurer-5m-6937120305590.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1199.0
+     ]
+    ],
+    "min": 1199.0
+   }
+  ],
+  "min_seen": 1199.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Elegoo Neptune 4 Plus",
+  "dataset_price_pln": 1220,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-elegoo-neptune/25513-drukarka-3d-elegoo-neptune-4-plus-6976021763580.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1220.0
+     ]
+    ],
+    "min": 1220.0
+   }
+  ],
+  "min_seen": 1220.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "Bambu Lab A1 mini + AMS lite (Combo)",
   "dataset_price_pln": 1266,
   "checks": [
    {
     "url": "https://www.ceneo.pl/167962222",
-    "names": [
-     "Bambu Lab A1 Mini Combo"
-    ],
-    "prices": [
-     [
-      "low",
-      1266.0
-     ]
-    ],
-    "min": 1266.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24565-drukarka-3d-bambu-lab-a1-mini-combo-6975337034162.html",
@@ -180,21 +252,245 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Creality Ender-3 V3 Neo Combo",
+  "dataset_price_pln": 1299,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/30172-drukarka-3d-creality-ender-3-v3-neo-combo-6977726815819.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1299.0
+     ]
+    ],
+    "min": 1299.0
+   }
+  ],
+  "min_seen": 1299.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Elegoo Centauri 2 Combo",
+  "dataset_price_pln": 1299,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-2-combo",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-elegoo-centauri/30030-drukarka-3d-elegoo-centauri-2-combo-6932704931745.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1590.0
+     ]
+    ],
+    "min": 1590.0
+   }
+  ],
+  "min_seen": 1590.0,
+  "delta_pct": 22.4
+ },
+ {
+  "model": "Creality SparkX i7 Nano Combo",
+  "dataset_price_pln": 1319,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29677-drukarka-3d-creality-sparkx-i7-nano-combo.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1319.0
+     ]
+    ],
+    "min": 1319.0
+   }
+  ],
+  "min_seen": 1319.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality Ender-3 V3 Plus",
+  "dataset_price_pln": 1329,
+  "checks": [
+   {
+    "url": "https://mediamarkt.pl/pl/product/_drukarka-3d-creality-ender-3-v3-plus-1483015.html",
+    "names": [],
+    "prices": [
+     [
+      "regex",
+      1399.0
+     ]
+    ],
+    "min": 1399.0
+   },
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-plus-wi-fi",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/29231-pakiet-drukarka-3d-creality-ender-3-v3-plus-6-filamenty-creality-hyper-pla.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1399.0
+     ]
+    ],
+    "min": 1399.0
+   }
+  ],
+  "min_seen": 1399.0,
+  "delta_pct": 5.3
+ },
+ {
+  "model": "Creality SparkX i7 Combo",
+  "dataset_price_pln": 1349,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/27841-drukarka-3d-creality-sparkx-i7-combo-6977726812306.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1349.0
+     ]
+    ],
+    "min": 1349.0
+   }
+  ],
+  "min_seen": 1349.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality SparkX i7 Autofill Combo",
+  "dataset_price_pln": 1349,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29678-drukarka-3d-creality-sparkx-i7-autofill-combo-6977726812597.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1349.0
+     ]
+    ],
+    "min": 1349.0
+   }
+  ],
+  "min_seen": 1349.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Elegoo Centauri Carbon 2",
+  "dataset_price_pln": 1399,
+  "checks": [
+   {
+    "url": "https://www.x-kom.pl/p/1583238-drukarka-3d-elegoo-centauri-carbon-2.html",
+    "names": [
+     "Elegoo Centauri Carbon 2"
+    ],
+    "prices": [
+     [
+      "offer",
+      1399.0
+     ]
+    ],
+    "min": 1399.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-elegoo-centauri/29598-drukarka-3d-elegoo-centauri-carbon-2-6932704931721.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1399.0
+     ]
+    ],
+    "min": 1399.0
+   }
+  ],
+  "min_seen": 1399.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K1C 2025",
+  "dataset_price_pln": 1490,
+  "checks": [
+   {
+    "url": "https://filament24.pl/en/home/4069-drukarka-3d-creality-k1c-2025-6977726811729.html",
+    "names": [
+     "Drukarka 3D Creality K1C 2025"
+    ],
+    "prices": [
+     [
+      "offer",
+      1490.0
+     ]
+    ],
+    "min": 1490.0
+   },
+   {
+    "url": "https://e-media.com.pl/Drukarka-3D-Creality-K1C-2025-p53507",
+    "names": [
+     "Drukarka 3D Creality K1C 2025"
+    ],
+    "prices": [
+     [
+      "offer",
+      1499.0
+     ]
+    ],
+    "min": 1499.0
+   },
+   {
+    "url": "https://www.x-kom.pl/p/1502207-drukarka-3d-creality-k1c-2025.html",
+    "names": [
+     "CREALITY K1C 2025"
+    ],
+    "prices": [
+     [
+      "offer",
+      1599.0
+     ]
+    ],
+    "min": 1599.0
+   }
+  ],
+  "min_seen": 1490.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Flashforge AD5X",
+  "dataset_price_pln": 1499,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-flashforge/27051-drukarka-3d-flashforge-ad5x-6937120321088.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1499.0
+     ]
+    ],
+    "min": 1499.0
+   }
+  ],
+  "min_seen": 1499.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "Bambu Lab A1 + AMS lite (Combo)",
   "dataset_price_pln": 1538,
   "checks": [
    {
     "url": "https://www.ceneo.pl/186250205",
-    "names": [
-     "Drukarka 3D Bambu Lab A1 Combo (PF002A+SA005EU2)"
-    ],
-    "prices": [
-     [
-      "low",
-      1538.0
-     ]
-    ],
-    "min": 1538.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24893-drukarka-3d-bambu-lab-a1-combo-6975337038801.html",
@@ -212,21 +508,71 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Flashforge Adventurer 5M Pro",
+  "dataset_price_pln": 1549,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-flashforge/23995-drukarka-3d-flashforge-adventurer-5m-pro-6937120305606.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1549.0
+     ]
+    ],
+    "min": 1549.0
+   }
+  ],
+  "min_seen": 1549.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K1C",
+  "dataset_price_pln": 1569,
+  "checks": [
+   {
+    "url": "https://www.empik.com/drukarka-3d-creality-k1c-creality,p1473141317,elektronika-p",
+    "names": [],
+    "prices": [],
+    "min": null
+   },
+   {
+    "url": "https://botland.com.pl/produkty-wycofane/24247-drukarka-3d-creality-k1c-6971636401735.html",
+    "names": [],
+    "prices": [
+     [
+      "regex",
+      500.0
+     ]
+    ],
+    "min": 500.0
+   },
+   {
+    "url": "https://www.x-kom.pl/p/1221381-drukarka-3d-creality-k1c.html",
+    "names": [
+     "CREALITY K1C"
+    ],
+    "prices": [
+     [
+      "offer",
+      2199.0
+     ]
+    ],
+    "min": 2199.0
+   }
+  ],
+  "min_seen": 500.0,
+  "delta_pct": -68.1
+ },
+ {
   "model": "Bambu Lab A2L",
   "dataset_price_pln": 1584,
   "checks": [
    {
     "url": "https://www.ceneo.pl/196895920",
-    "names": [
-     "Drukarka 3D Bambu lab A2L (PF005LEU)"
-    ],
-    "prices": [
-     [
-      "low",
-      1584.0
-     ]
-    ],
-    "min": 1584.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a2/28926-drukarka-3d-bambu-lab-a2l.html",
@@ -303,6 +649,36 @@
   "delta_pct": 8.1
  },
  {
+  "model": "QIDI Q2C",
+  "dataset_price_pln": 1679,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-qidi/29376-drukarka-3d-qidi-q2c.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1679.0
+     ]
+    ],
+    "min": 1679.0
+   },
+   {
+    "url": "https://warstwowo.pl/produkt/drukarka-3d-qidi-q2c",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1499.0
+     ]
+    ],
+    "min": 1499.0
+   }
+  ],
+  "min_seen": 1499.0,
+  "delta_pct": -10.7
+ },
+ {
   "model": "Anycubic Kobra S1 Combo (ACE Pro)",
   "dataset_price_pln": 1699,
   "checks": [
@@ -311,6 +687,75 @@
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
    }
   ]
+ },
+ {
+  "model": "Creality K2",
+  "dataset_price_pln": 1699,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/27129-drukarka-3d-creality-k2.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1699.0
+     ]
+    ],
+    "min": 1699.0
+   }
+  ],
+  "min_seen": 1699.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Elegoo Neptune 4 Max",
+  "dataset_price_pln": 1699,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-elegoo-neptune/25512-drukarka-3d-elegoo-neptune-4-max-6976021763597.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1699.0
+     ]
+    ],
+    "min": 1699.0
+   }
+  ],
+  "min_seen": 1699.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K1 SE",
+  "dataset_price_pln": 1788.41,
+  "checks": [
+   {
+    "url": "https://tagdip.pl/p/425998/drukarka-3d-creality-k1-se-wi-fi",
+    "names": [
+     "Drukarka 3D CREALITY K1 SE Wi-Fi"
+    ],
+    "prices": [
+     [
+      "low",
+      1788.41
+     ]
+    ],
+    "min": 1788.41
+   },
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-k1-se-wi-fi",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://www.ceneo.pl/173931576",
+    "names": [],
+    "prices": [],
+    "min": null
+   }
+  ],
+  "min_seen": 1788.41,
+  "delta_pct": 0.0
  },
  {
   "model": "Anycubic Kobra S1 Combo (ACE 2 Pro)",
@@ -335,21 +780,103 @@
   "delta_pct": -52.4
  },
  {
+  "model": "Anycubic Kobra X Combo",
+  "dataset_price_pln": 1999,
+  "checks": [
+   {
+    "url": "https://www.x-kom.pl/p/1581841-drukarka-3d-anycubic-kobra-x-combo.html",
+    "names": [
+     "Anycubic Kobra X Combo"
+    ],
+    "prices": [
+     [
+      "offer",
+      1999.0
+     ]
+    ],
+    "min": 1999.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-anycubic/28889-drukarka-3d-anycubic-kobra-x-combo-6974662354020.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2499.0
+     ]
+    ],
+    "min": 2499.0
+   },
+   {
+    "url": "https://pl.anycubic3d.com/products/kobra-x-combo-3d-printer",
+    "names": [
+     "Anycubic Kobra X Combo",
+     "Anycubic Kobra X Combo"
+    ],
+    "prices": [
+     [
+      "regex",
+      119.0
+     ]
+    ],
+    "min": 119.0
+   }
+  ],
+  "min_seen": 119.0,
+  "delta_pct": -94.0
+ },
+ {
+  "model": "QIDI Q2",
+  "dataset_price_pln": 2005,
+  "checks": [
+   {
+    "url": "https://warstwowo.pl/produkt/drukarka-3d-qidi-q2",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2199.0
+     ]
+    ],
+    "min": 2199.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-qidi/29377-drukarka-3d-qidi-q2.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2199.0
+     ]
+    ],
+    "min": 2199.0
+   },
+   {
+    "url": "https://3djake.pl/qidi-tech/q2",
+    "names": [
+     "QIDI Tech Q2, 1 szt."
+    ],
+    "prices": [
+     [
+      "offer",
+      2051.82
+     ]
+    ],
+    "min": 2051.82
+   }
+  ],
+  "min_seen": 2051.82,
+  "delta_pct": 2.3
+ },
+ {
   "model": "Bambu Lab A2L + AMS lite (Combo)",
   "dataset_price_pln": 2037,
   "checks": [
    {
     "url": "https://www.ceneo.pl/196711769",
-    "names": [
-     "Drukarka 3D Bambu lab A2L Combo (A2LCOMBO)"
-    ],
-    "prices": [
-     [
-      "low",
-      2037.0
-     ]
-    ],
-    "min": 2037.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a2/28927-drukarka-3d-bambu-lab-a2l-combo-6937285513403.html",
@@ -372,16 +899,9 @@
   "checks": [
    {
     "url": "https://www.ceneo.pl/192692050",
-    "names": [
-     "Drukarka 3D Bambu Lab P2S (PF004UEU)"
-    ],
-    "prices": [
-     [
-      "low",
-      2519.0
-     ]
-    ],
-    "min": 2519.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html",
@@ -399,21 +919,52 @@
   "delta_pct": 0.0
  },
  {
+  "model": "QIDI Q1 Pro",
+  "dataset_price_pln": 2049,
+  "checks": [
+   {
+    "url": "https://x3dshop.com/produkt/drukarka-3d-qidi-q1-pro-245x245x240mm-350c-klipper",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1665.853
+     ]
+    ],
+    "min": 1665.853
+   },
+   {
+    "url": "https://geekbuying.pl/pl/5775-drukarka-3d-qidi-tech-q1-pro-czarny-6801884464971.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2099.0
+     ]
+    ],
+    "min": 2099.0
+   },
+   {
+    "url": "https://eu.qidi3d.com/products/q1-pro-3d-printer",
+    "names": [
+     "QIDI Q1 Pro 3D Printer"
+    ],
+    "prices": [],
+    "min": null
+   }
+  ],
+  "min_seen": 1665.853,
+  "delta_pct": -18.7
+ },
+ {
   "model": "Bambu Lab P1S + AMS (Combo)",
   "dataset_price_pln": 2128,
   "checks": [
    {
     "url": "https://www.ceneo.pl/167962218",
-    "names": [
-     "Drukarka 3D Bambu Lab P1S Combo (P1SCOMBO)"
-    ],
-    "prices": [
-     [
-      "low",
-      2128.0
-     ]
-    ],
-    "min": 2128.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://x3dshop.com/produkt/drukarka-3d-bambu-lab-p1s-combo/",
@@ -476,21 +1027,115 @@
   "delta_pct": 0.0
  },
  {
+  "model": "QIDI Q2C Combo",
+  "dataset_price_pln": 2299,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-qidi-q2c-combo-wi-fi-lan",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://www.komputronik.pl/product/1036423/drukarka-3d-qidi-q2c-combo.html",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.komputronik.pl/produ"
+   },
+   {
+    "url": "https://www.neonet.pl/p/1589581-drukarka-3d-qidi-q2c-combo.html",
+    "names": [
+     "QiDi Q2C Combo"
+    ],
+    "prices": [
+     [
+      "offer",
+      2299.0
+     ]
+    ],
+    "min": 2299.0
+   }
+  ],
+  "min_seen": 2299.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Flashforge Creator 5",
+  "dataset_price_pln": 2440,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-flashforge/29172-drukarka-3d-flashforge-creator-5.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2440.0
+     ]
+    ],
+    "min": 2440.0
+   }
+  ],
+  "min_seen": 2440.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K1 Max",
+  "dataset_price_pln": 2549,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/23141-drukarka-3d-creality-k1-max-6971636403128.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2549.0
+     ]
+    ],
+    "min": 2549.0
+   },
+   {
+    "url": "https://centrumpapieru.pl/produkt/26053/drukarka-3d-creality-k1-max-2025",
+    "names": [],
+    "prices": [
+     [
+      "regex",
+      1690.24
+     ]
+    ],
+    "min": 1690.24
+   },
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-k1-max-2025",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   }
+  ],
+  "min_seen": 1690.24,
+  "delta_pct": -33.7
+ },
+ {
+  "model": "Creality Ender-3 V3 Mega",
+  "dataset_price_pln": 2649,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/29679-drukarka-3d-creality-ender-3-v3-mega.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2649.0
+     ]
+    ],
+    "min": 2649.0
+   }
+  ],
+  "min_seen": 2649.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "Bambu Lab X2D",
   "dataset_price_pln": 2699,
   "checks": [
    {
     "url": "https://www.ceneo.pl/198497618",
-    "names": [
-     "Drukarka 3D Bambu lab X2D (PF004PEU)"
-    ],
-    "prices": [
-     [
-      "low",
-      2699.0
-     ]
-    ],
-    "min": 2699.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28618-bambu-lab-x2d-drukarka-3d-6937285511027.html",
@@ -521,21 +1166,47 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Anycubic Kobra S1 Max",
+  "dataset_price_pln": 2699,
+  "checks": [
+   {
+    "url": "https://pl.anycubic3d.com/products/kobra-s1-max",
+    "names": [
+     "Anycubic Kobra S1 Max",
+     "Anycubic Kobra S1 Max"
+    ],
+    "prices": [
+     [
+      "regex",
+      699.0
+     ]
+    ],
+    "min": 699.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-anycubic/29014-drukarka-3d-anycubic-kobra-s1-max-6974662353726.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3190.0
+     ]
+    ],
+    "min": 3190.0
+   }
+  ],
+  "min_seen": 699.0,
+  "delta_pct": -74.1
+ },
+ {
   "model": "Bambu Lab P2S Combo",
   "dataset_price_pln": 2718,
   "checks": [
    {
     "url": "https://www.ceneo.pl/189836037",
-    "names": [
-     "Bambu Lab P2S Combo"
-    ],
-    "prices": [
-     [
-      "low",
-      2718.0
-     ]
-    ],
-    "min": 2718.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27425-bambu-lab-p2s-combo-drukarka-3d-6937285508423.html",
@@ -574,6 +1245,25 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Creality K2 Pro",
+  "dataset_price_pln": 2799,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/27131-drukarka-3d-creality-k2-pro-6977726810197.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2799.0
+     ]
+    ],
+    "min": 2799.0
+   }
+  ],
+  "min_seen": 2799.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "QIDI Plus4",
   "dataset_price_pln": 2839,
   "checks": [
@@ -595,21 +1285,33 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Creality Ender-3 V3 Mega Combo",
+  "dataset_price_pln": 3089,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/29680-drukarka-3d-creality-ender-3-v3-mega-combo.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3089.0
+     ]
+    ],
+    "min": 3089.0
+   }
+  ],
+  "min_seen": 3089.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "Snapmaker U1",
   "dataset_price_pln": 3099,
   "checks": [
    {
     "url": "https://www.ceneo.pl/196001512",
-    "names": [
-     "Drukarka 3D Snapmaker U1"
-    ],
-    "prices": [
-     [
-      "low",
-      3099.0
-     ]
-    ],
-    "min": 3099.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-snapmaker/27305-snapmaker-u1-drukarka-3d.html",
@@ -624,6 +1326,49 @@
    }
   ],
   "min_seen": 3099.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "QIDI Plus 5",
+  "dataset_price_pln": 3194.26,
+  "checks": [
+   {
+    "url": "https://3djake.pl/qidi-tech/plus5",
+    "names": [
+     "QIDI Tech Plus5, 1 szt."
+    ],
+    "prices": [
+     [
+      "offer",
+      3194.26
+     ]
+    ],
+    "min": 3194.26
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-qidi/30230-drukarka-3d-qidi-plus-5-0627179881997.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3390.0
+     ]
+    ],
+    "min": 3390.0
+   },
+   {
+    "url": "https://warstwowo.pl/produkt/drukarka-3d-qidi-plus5",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3695.0
+     ]
+    ],
+    "min": 3695.0
+   }
+  ],
+  "min_seen": 3194.26,
   "delta_pct": 0.0
  },
  {
@@ -672,21 +1417,128 @@
   "delta_pct": 0.0
  },
  {
+  "model": "Anycubic Kobra S1 Max Combo",
+  "dataset_price_pln": 3289,
+  "checks": [
+   {
+    "url": "https://www.x-kom.pl/p/1583375-drukarka-3d-anycubic-kobra-s1-max-combo.html",
+    "names": [
+     "Anycubic Kobra S1 Max Combo"
+    ],
+    "prices": [
+     [
+      "offer",
+      3289.0
+     ]
+    ],
+    "min": 3289.0
+   },
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-anycubic-kobra-s1-max-combo",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-anycubic/29015-drukarka-3d-anycubic-kobra-s1-max-combo-6974662353931.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3799.0
+     ]
+    ],
+    "min": 3799.0
+   }
+  ],
+  "min_seen": 3289.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Prusa MK4S - assembly kit",
+  "dataset_price_pln": 3395,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3395.0
+     ]
+    ],
+    "min": 3395.0
+   },
+   {
+    "url": "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "names": [
+     "Drukarka 3D Original Prusa MK4S w zestawie do montażu"
+    ],
+    "prices": [
+     [
+      "meta",
+      2990.0
+     ]
+    ],
+    "min": 2990.0
+   }
+  ],
+  "min_seen": 2990.0,
+  "delta_pct": -11.9
+ },
+ {
+  "model": "Flashforge Creator 5 Pro",
+  "dataset_price_pln": 3399,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-flashforge/29171-drukarka-3d-flashforge-creator-5-pro.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3399.0
+     ]
+    ],
+    "min": 3399.0
+   }
+  ],
+  "min_seen": 3399.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K3",
+  "dataset_price_pln": 3499,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/29694-drukarka-3d-creality-k3.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3499.0
+     ]
+    ],
+    "min": 3499.0
+   },
+   {
+    "url": "https://www.creality.com/products/k3",
+    "names": [
+     "K3"
+    ],
+    "prices": [],
+    "min": null
+   }
+  ],
+  "min_seen": 3499.0,
+  "delta_pct": 0.0
+ },
+ {
   "model": "Bambu Lab X2D Combo",
   "dataset_price_pln": 3699,
   "checks": [
    {
     "url": "https://www.ceneo.pl/195429739",
-    "names": [
-     "Drukarka 3D Bambu lab X2D Combo (BML28619)"
-    ],
-    "prices": [
-     [
-      "low",
-      3699.0
-     ]
-    ],
-    "min": 3699.0
+    "names": [],
+    "prices": [],
+    "min": null
    },
    {
     "url": "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28619-bambu-lab-x2d-combo-drukarka-3d-6937285508515.html",
@@ -701,6 +1553,136 @@
    }
   ],
   "min_seen": 3699.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "QIDI Plus 5 Combo",
+  "dataset_price_pln": 3879.72,
+  "checks": [
+   {
+    "url": "https://3djake.pl/qidi-tech/plus5-combo",
+    "names": [
+     "QIDI Tech Plus5 Combo, 1 Set"
+    ],
+    "prices": [
+     [
+      "offer",
+      3879.72
+     ]
+    ],
+    "min": 3879.72
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-qidi/30231-drukarka-3d-qidi-plus-5-combo.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3999.0
+     ]
+    ],
+    "min": 3999.0
+   },
+   {
+    "url": "https://warstwowo.pl/produkt/drukarka-3d-qidi-plus5-combo-z-qidi-box",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4649.0
+     ]
+    ],
+    "min": 4649.0
+   }
+  ],
+  "min_seen": 3879.72,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Prusa MK4S - assembled",
+  "dataset_price_pln": 4399,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana-8594173671621.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4399.0
+     ]
+    ],
+    "min": 4399.0
+   },
+   {
+    "url": "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "names": [
+     "Drukarka 3D Original Prusa MK4S w zestawie do montażu"
+    ],
+    "prices": [
+     [
+      "meta",
+      2990.0
+     ]
+    ],
+    "min": 2990.0
+   }
+  ],
+  "min_seen": 2990.0,
+  "delta_pct": -32.0
+ },
+ {
+  "model": "QIDI Max 4",
+  "dataset_price_pln": 4399,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-qidi-max-4-wi-fi-lan",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-qidi/29379-drukarka-3d-qidi-max-4.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4649.0
+     ]
+    ],
+    "min": 4649.0
+   },
+   {
+    "url": "https://3djake.pl/qidi-tech/max4",
+    "names": [
+     "QIDI Tech Max4, 1 szt."
+    ],
+    "prices": [
+     [
+      "offer",
+      4793.67
+     ]
+    ],
+    "min": 4793.67
+   }
+  ],
+  "min_seen": 4649.0,
+  "delta_pct": 5.7
+ },
+ {
+  "model": "Creality K2 Plus",
+  "dataset_price_pln": 4459,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/27170-drukarka-3d-creality-k2-plus-6971636403371.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4459.0
+     ]
+    ],
+    "min": 4459.0
+   }
+  ],
+  "min_seen": 4459.0,
   "delta_pct": 0.0
  },
  {
@@ -754,42 +1736,96 @@
   "delta_pct": 0.0
  },
  {
-  "model": "Prusa CORE One+ (Gen 2) - assembled",
-  "dataset_price_pln": 5799,
+  "model": "Creality K2 Plus Combo",
+  "dataset_price_pln": 4579,
   "checks": [
    {
-    "url": "https://prusa3d.com/pl/p/core-one-plus",
-    "names": [
-     "Prusa CORE One+ (Gen 2)",
-     "Prusa CORE One+ (Gen 2) Assembly kit"
-    ],
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/25252-drukarka-3d-creality-k2-plus-combo-6971636405719.html",
+    "names": [],
     "prices": [
      [
-      "offer",
-      5799.0
-     ],
-     [
-      "offer",
-      4549.0
+      "meta",
+      4579.0
      ]
     ],
-    "min": 4549.0
+    "min": 4579.0
    },
    {
-    "url": "https://www.prusa3d.com/pl/produkt/prusa-core-one/",
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-k2-plus-combo-wi-fi",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   }
+  ],
+  "min_seen": 4579.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Prusa MK4S Enclosure Bundle - assembly kit",
+  "dataset_price_pln": 4671,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-prusa/26401-drukarka-3d-original-prusa-mk4s-enclosure-bundle-do-samodzielnego-montazu.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4671.0
+     ]
+    ],
+    "min": 4671.0
+   },
+   {
+    "url": "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-enclosure-bundle/",
     "names": [
-     "Prusa CORE One+ (Gen 2)"
+     "Original Prusa MK4S Enclosure Bundle"
     ],
     "prices": [
      [
       "meta",
-      5799.0
+      5708.0
      ]
     ],
-    "min": 5799.0
+    "min": 5708.0
    }
   ],
-  "min_seen": 4549.0,
-  "delta_pct": -21.6
+  "min_seen": 4671.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab H2S",
+  "dataset_price_pln": 4849,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-h2s/27146-drukarka-3d-bambu-lab-h2s-6937285511935.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4849.0
+     ]
+    ],
+    "min": 4849.0
+   }
+  ],
+  "min_seen": 4849.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab X2D Combo + 2x AMS 2 Pro",
+  "dataset_price_pln": 4852.6,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-x2/29510-drukarka-3d-bambu-lab-x2d-combo-z-podwojnym-systemem-ams-2-pro.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4852.6
+     ]
+    ],
+    "min": 4852.6
+   }
+  ],
+  "min_seen": 4852.6,
+  "delta_pct": 0.0
  }
 ]

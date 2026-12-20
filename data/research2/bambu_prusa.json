@@ -204,13 +204,13 @@
   {
    "model": "Prusa MK4S - assembly kit",
    "brand": "Prusa Research",
-   "price_pln": 3395,
+   "price_pln": 2990,
    "price_url": [
-    "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html",
-    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+    "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu.html"
    ],
    "price_checked": "2026-12-20",
-   "shop": "Botland.pl (Prusa PL Holiday Sale: 2990 zl)",
+   "shop": "Prusa Research PL (Holiday Sale)",
    "in_stock_pl": true,
    "specs": {
     "build_mm": [
@@ -299,18 +299,18 @@
      "https://www.tomshardware.com/3d-printing/prusa-mk4s-review"
     ]
    },
-   "notes": "Still sold on 20 Dec 2026: Prusa's MK4S page and PL store are live and Botland has the kit InStock at 3395 zl (5.0/3 shop reviews). Prusa's PL store currently shows a Holiday Sale kit price of 2990 zl (assembled 4090 zl) with a 3-4 week lead time - that is the cheapest verified offer if the sale holds; regular Botland price is 3395 zl. The original MK4 is no longer sold new: Prusa's MK4 product URL now serves the MK4S, and MK4 owners get a $99 upgrade kit. Open frame; enclosure optional. Prusa publishes no max speed/acceleration figure, so those are null."
+   "notes": "Still sold on 20 Dec 2026: Prusa's MK4S page and PL store are live and Botland has the kit InStock at 3395 zl (5.0/3 shop reviews). Prusa's PL store currently shows a Holiday Sale kit price of 2990 zl (assembled 4090 zl) with a 3-4 week lead time - t [Updated: Prusa PL Holiday Sale 2990 zl, 3-4 weeks lead; Botland in stock at 3395 zl.]"
   },
   {
    "model": "Prusa MK4S - assembled",
    "brand": "Prusa Research",
-   "price_pln": 4399,
+   "price_pln": 4090,
    "price_url": [
-    "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana-8594173671621.html",
-    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s/",
+    "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana.html"
    ],
    "price_checked": "2026-12-20",
-   "shop": "Botland.pl (Prusa PL Holiday Sale: 4090 zl)",
+   "shop": "Prusa Research PL (Holiday Sale)",
    "in_stock_pl": true,
    "specs": {
     "build_mm": [
@@ -388,7 +388,7 @@
      "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
     ]
    },
-   "notes": "Botland lists this SKU as 'Oryginalna Prusa MK4S - zmontowana' at 4399 zl, InStock (4.75/4 shop reviews) - this is the offer historically described as 'Prusa MK4 assembled'. The MK4 (non-S) is discontinued; Prusa's own assembled Holiday Sale price is 4090 zl with a 3-4 week lead time. Kit is 3395 zl at Botland, so the assembly premium is 1004 zl. Tom's US assembled review unit included a 1 kg Prusament PLA spool; Polish bundle contents should be confirmed."
+   "notes": "Botland lists this SKU as 'Oryginalna Prusa MK4S - zmontowana' at 4399 zl, InStock (4.75/4 shop reviews) - this is the offer historically described as 'Prusa MK4 assembled'. The MK4 (non-S) is discontinued; Prusa's own assembled Holiday Sale price is [Updated: Prusa PL Holiday Sale 4090 zl, 3-4 weeks lead; Botland in stock at 4399 zl.]"
   },
   {
    "model": "Prusa MK4S Enclosure Bundle - assembly kit",

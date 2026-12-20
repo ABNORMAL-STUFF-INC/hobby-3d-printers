@@ -18,6 +18,12 @@ OUTPDF = os.path.join(ROOT, "out", "3d-printers-under-5000-pln-2026-12.pdf")
 def esc(s):
     return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
+def cut(s, n):
+    s = str(s or "")
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+
 def P(text, style):
     return Paragraph(text, style)
 
@@ -82,7 +88,7 @@ def build():
     facts = [("Cheapest usable printer", "Creality Ender-3 V3 SE — 645 PLN"),
              ("Cheapest enclosed CoreXY", "Elegoo Centauri Carbon — 969 PLN (promo)"),
              ("Cheapest four-colour setup", "Bambu Lab A1 mini + AMS lite — 1 266 PLN"),
-             ("Most volume per złoty", "Bambu Lab A2L — 34.3 L for 1 584 PLN"),
+             ("Most volume per złoty", "Elegoo Neptune 4 Max — 84.7 L for 1 699 PLN"),
              ("Most open firmware", "Prusa CORE One+ kit — 4 549 PLN, 5/5"),
              ("Strongest review consensus", "Bambu Lab P2S — 2 037 PLN, 5.0/5")]
     cells = []
@@ -204,16 +210,16 @@ def build():
                             f"{'multicolour: ' + esc(s.get('multicolor')) if s.get('multicolor') else 'no multicolour'} · "
                             f"bed {s.get('bed_temp_c') or '-'} °C · nozzle {s.get('nozzle_temp_c') or '-'} °C · "
                             f"max speed {s.get('max_speed_mm_s') or '-'} mm/s"))
-        kv.append(("Openness", f"{f.get('score')}/5 — {esc(f.get('klipper_or_firmware') or '')} {esc(f.get('cloud_lockin') or '')[:300]}"))
-        kv.append(("Consensus", f"{esc(c.get('verdict') or '')}"))
-        kv.append(("Pluses", " · ".join(esc(x) for x in (c.get("strengths") or [])[:4])))
-        kv.append(("Minuses", " · ".join(esc(x) for x in (c.get("complaints") or [])[:4])))
-        kv.append(("Maintenance", f"{m.get('level') or '-'} — " + "; ".join(esc(x) for x in (m.get("typical_issues") or [])[:3])))
+        kv.append(("Openness", f"{f.get('score')}/5 — {esc(cut(f.get('klipper_or_firmware'), 130))} {esc(cut(f.get('cloud_lockin'), 110))}"))
+        kv.append(("Consensus", f"{esc(cut(c.get('verdict'), 200))}"))
+        kv.append(("Pluses", " · ".join(esc(cut(x, 95)) for x in (c.get("strengths") or [])[:3])))
+        kv.append(("Minuses", " · ".join(esc(cut(x, 95)) for x in (c.get("complaints") or [])[:3])))
+        kv.append(("Maintenance", f"{m.get('level') or '-'} — " + "; ".join(esc(cut(x, 80)) for x in (m.get("typical_issues") or [])[:2])))
         if p.get("notes"):
-            kv.append(("Note", esc(p["notes"])[:320]))
+            kv.append(("Note", esc(cut(p["notes"], 190))))
         body = kv_block(S, kv)
         block += body
-        block.append(Spacer(1, 4.5 * mm))
+        block.append(Spacer(1, 3.2 * mm))
         story.append(KeepTogether(block))
 
     # ------------------------------------------------------------ FOSS
@@ -279,6 +285,27 @@ def build():
                                       ("LEFTPADDING", (0, 0), (-1, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 9),
                                       ("TOPPADDING", (0, 0), (-1, -1), 8), ("BOTTOMPADDING", (0, 0), (-1, -1), 8)]))
     story.append(verdict)
+
+    # ------------------------------------------------------------ resin appendix
+    try:
+        resin = load("research2/bambu_prusa.json").get("resin") or []
+    except Exception:
+        resin = []
+    if resin:
+        story.append(PageBreak())
+        story += section_title(S, "Appendix", "Resin printers at the same budget")
+        story.append(P("Resin (SLA/MSLA) printers are a different tool: finer detail, brittle parts, alcohol washing "
+                       "and UV curing as extra steps, and a much smaller build volume. They are excluded from the FDM "
+                       "comparison above but listed here so the 5 000 PLN picture is complete.", S["body"]))
+        rrows = [header_row(S, ["Model", "Price (PLN)", "Positioning"], [0, 0, 0], 9)]
+        for r in resin:
+            rrows.append([P(esc(r.get("model") or ""), S["cellb"]), P(money(r.get("price_pln")), S["cellc"]),
+                          P(esc(r.get("note") or ""), S["cell"])])
+        rtbl = Table(rrows, colWidths=[W * .30, W * .13, W * .57], hAlign="LEFT")
+        rtbl.setStyle(grid_style(len(rrows)))
+        story.append(rtbl)
+        story.append(P("Prices checked 20 Dec 2026 (Botland / Media Expert listings); no openness, consensus or "
+                       "maintenance scoring was done for this group.", S["caption"]))
 
     # ------------------------------------------------------------ fact-check
     story.append(PageBreak())

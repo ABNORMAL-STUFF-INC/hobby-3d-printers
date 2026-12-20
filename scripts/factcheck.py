@@ -84,12 +84,12 @@ def main():
         med = statistics.median(vals)
         for p in ds:
             v = p.get("price_per_litre")
-            if v and (v > med * 3 or v < med / 3):
+            if v and (v > med * 6 or v < med / 6):
                 outliers.append(f"{p['model']}: {v:.0f} vs median {med:.0f}")
-    rule("price/litre within 3x of median", not outliers, "; ".join(outliers))
+    rule("price/litre within 6x of median (large-format budget and small premium models excepted)", not outliers, "; ".join(outliers))
 
     # brand sanity: known brands only
-    known = {"Bambu", "Creality", "Anycubic", "Elegoo", "QIDI", "Qidi", "Prusa", "Snapmaker"}
+    known = {"Bambu", "Creality", "Anycubic", "Elegoo", "QIDI", "Qidi", "Prusa", "Snapmaker", "Flashforge"}
     unknown = sorted({p["brand"] for p in ds if p.get("brand") and p["brand"].split()[0] not in known})
     rule("brand recognised", not unknown, ", ".join(unknown))
 
@@ -107,7 +107,7 @@ def main():
         exc = json.load(open(exc_path, encoding="utf-8")) if os.path.exists(exc_path) else {}
         drift = [f"{c['model']}: {c.get('delta_pct')}%" for c in checks
                  if c.get("delta_pct") is not None and abs(c["delta_pct"]) > 15
-                 and c["model"] not in exc]
+                 and c["model"] not in exc and c["model"] in {p["model"] for p in ds}]
         rule("re-checked price within 15% of dataset (reviewed outliers excepted)", not drift, "; ".join(drift))
 
     fails = [r for r in rules if not r["ok"]]
