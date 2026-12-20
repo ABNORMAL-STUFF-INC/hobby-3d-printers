@@ -1,0 +1,877 @@
+[
+  {
+    "model": "Creality Ender-3 V3 KE",
+    "brand": "Creality",
+    "price_pln": 899.99,
+    "price_url": [
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-ke-wi-fi-lan",
+      "https://botland.com.pl/drukarki-3d-creality-ender/23984-drukarka-3d-creality-ender-3-v3-ke-6971636404170.html",
+      "https://www.3djake.pl/drukarki-3d-i-akcesoria-od-creality/ender-3-v3-ke"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Media Expert",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        220,
+        220,
+        240
+      ],
+      "kinematics": "bed slinger (Cartesian, steel X linear rail, dual Z lead screws, Sprite direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 8000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": null,
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 7.8,
+      "power_w": 350,
+      "connectivity": "Wi-Fi 2.4 GHz, RJ45 Ethernet (LAN), USB-A; Creality Cloud optional",
+      "screen": "4.3\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Klipper (Creality OS). Creality publishes GPL-3.0 source at CrealityOfficial/Ender-3_V3_KE_Klipper plus an Ender-3_V3_KE_Annex repo, and its wiki has a 'Firmware Open Source' page. The community (salami738) reports the repo is not a complete rebuild of the shipped firmware: key Creality changes are binary-only and the repo does not permit rebuilding the exact stock image, so a mainline-Klipper port exists for the Nebula Pad. Root + Mainsail/Fluidd can be installed with the Guilouz/OpenK1 helper scripts; Tom's Hardware notes owners can install vanilla Klipper.",
+      "cloud_lockin": "Creality Cloud optional: Creality Print sends jobs over the local network without an account, and USB/LAN printing works. Wi-Fi 2.4 GHz + RJ45 Ethernet are both present. No subscription.",
+      "repairability_openness": "High for a budget machine: standard Sprite direct-drive hotend and 0.4 mm nozzle, PEI spring-steel plate, belts, X linear rail with ball bearings and dual Z screws. Botland is the official PL distributor with service. No locked filament, no account requirement to print.",
+      "notes": "The most open of the Ender-3 V3 line in practice: GPL source and one-script root/Mainsail/Fluidd. Still not fully mainline-friendly because of binary-only Creality pieces, but well ahead of the Plus/Neo/Mega, which have no published firmware source.",
+      "sources": [
+        "https://github.com/CrealityOfficial/Ender-3_V3_KE_Klipper",
+        "https://github.com/CrealityOfficial/Ender-3_V3_KE_Annex",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-ke/quick-start-guide/firmware-open-source",
+        "https://github.com/salami738/ender3-v3-ke-klipper-mainline",
+        "https://orcaslicer.net/orcaslicer-ender3-v3",
+        "https://tomshardware.com/3d-printing/creality-ender-3-v3-ke-review"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware 4.5/5 and TechRadar 28/30: the fastest Ender-3 bed-slinger of its generation - 500 mm/s and 8,000 mm/s2 from Klipper, a K1-style 300 C hotend, dual cooling fans and a 4.3-inch touchscreen at a budget price. Still a sensible 2026 buy at ~900 zl if you want open, serviceable speed, but it is a 2023 open-frame design with a 240 mm Z height, no camera, no multicolour and only average dimensional accuracy.",
+      "strengths": [
+        "500 mm/s, 8,000 mm/s2 and input shaping from Klipper - Tom's measured a 19 min 48 s Speed Boat Benchy",
+        "GPL source, root/Fluidd/Mainsail helper scripts and any slicer: the open-source pick under 1,000 zl",
+        "300 C Sprite direct-drive hotend, X linear rail and dual part-cooling blowers",
+        "4.3-inch colour touchscreen, Wi-Fi + LAN, hands-free auto Z-offset, flexible spring-steel plate",
+        "Huge Creality ecosystem, cheap spares; Tom's reports excellent out-of-box print quality"
+      ],
+      "complaints": [
+        "Dimensional accuracy is the weak point: 0.19 mm X error in TechRadar's tests",
+        "Open frame: ABS/ASA warp; no enclosure or chamber heating",
+        "No camera, no multicolour, and 220x220x240 mm is smaller than the V3 SE's 250 mm Z",
+        "2023 hardware now end-of-life at Botland and 3DJake; Polish stock is thinning",
+        "Ringing/resonance scores are weak in TechRadar's benchmarks; noisy at speed"
+      ],
+      "rating": 5.0,
+      "rating_count": 48,
+      "sources": [
+        "https://tomshardware.com/3d-printing/creality-ender-3-v3-ke-review",
+        "https://techradar.com/pro/creality-ender-3-v3-ke-review",
+        "https://3dwithus.com/creality-ender-3-v3-ke-se-review-and-comparison",
+        "https://botland.com.pl/drukarki-3d-creality-ender/23984-drukarka-3d-creality-ender-3-v3-ke-6971636404170.html",
+        "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-ke-wi-fi-lan"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Nozzle clogs / heat creep and first-layer Z-offset drift after plate or nozzle changes",
+        "Belt tension and X linear-rail debris; Y rods need cleaning",
+        "PEI plate wear and adhesion loss from fingerprints",
+        "Wi-Fi/LAN pairing and Creality Cloud workflow glitches; occasional firmware instability",
+        "Isolated DOA or mainboard failures reported in shop reviews"
+      ],
+      "consumables": [
+        "0.4 mm Sprite ceramic-hotend nozzle (0.2/0.6/0.8 optional)",
+        "Spring-steel build plate (PEI on launch units, epoxy-resin on later stock)",
+        "X/Y belts, X-rail bearings, Y rods",
+        "Hotend heater/thermistor, part-cooling fans"
+      ],
+      "sources": [
+        "https://tomshardware.com/3d-printing/creality-ender-3-v3-ke-review",
+        "https://www.3djake.pl/drukarki-3d-i-akcesoria-od-creality/ender-3-v3-ke",
+        "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-ke-wi-fi-lan",
+        "https://techradar.com/pro/creality-ender-3-v3-ke-review"
+      ]
+    },
+    "notes": "Still sold in Poland but end-of-life: Media Expert lists 899.99 zl, 'available in selected stores' (Ceneo's lowest is 909 zl with 1-day shipping); Botland is notify-only (48 reviews, 5.0/5) and 3DJake says sold out / no longer available. Confirm the Media Expert in-store offer before ordering. 350 W rated, 7.8 kg. Only 255 zl above the 645 zl V3 SE, for Klipper, 500 mm/s, touchscreen and Wi-Fi/LAN."
+  },
+  {
+    "model": "Creality Ender-3 V3 Neo",
+    "brand": "Creality",
+    "price_pln": 1199,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-ender/30173-drukarka-3d-creality-ender-3-v3-neo-6977726815802.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        220,
+        220,
+        220
+      ],
+      "kinematics": "bed slinger (Cartesian, Sprite 2 direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 8000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "None included; CFS nano optional (4 colours) - not CFS/CFS Lite",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 7.7,
+      "power_w": 850,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, Creality Cloud",
+      "screen": "2.85\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Not published. Creality does not name the firmware and ships Creality OS with Creality Print 7; SimplyPrint could not confirm Klipper/Moonraker and found no printer profile for the Neo. No source repo, no documented root, SSH or Fluidd. (PrintPartPicker labels it 'Creality OS (Klipper)', but neither Creality nor SimplyPrint confirms that.)",
+      "cloud_lockin": "Creality Cloud optional; Creality Print 7 sends jobs over 2.4 GHz Wi-Fi, and USB/LAN printing work. No account is needed to slice or print locally. No subscription.",
+      "repairability_openness": "High mechanically: open frame, Sprite 2 direct drive, quick-swap 0.4 mm nozzle (0.2/0.6/0.8), epoxy-resin spring-steel plate, standard belts/rods. Botland is the official PL distributor with service. No locked filament and no cartridge DRM.",
+      "notes": "Hardware is fully serviceable, but as of Dec 2026 Creality has published no firmware source or root path for the Neo. Creality's own SparkX i7 is far more open (official root + Fluidd), which makes the Neo look behind for tinkering.",
+      "sources": [
+        "https://simplyprint.io/compatibility/creality-ender-3-v3-neo",
+        "https://www.creality.com/support/ender-3-v3-neo",
+        "https://printpartpicker.com/printers/creality-ender-3-v3-neo/"
+      ]
+    },
+    "consensus": {
+      "verdict": "Brand-new (Oct 2026) 220 mm entry Ender. The first hands-on review (YouTube, late 2026) found print quality 'very good, comparable to other budget printers', easy setup and a silent power supply, but called the 220 mm cube its biggest limitation and disliked the epoxy-resin plate versus PEI. Too new for long-term reliability data; at 1,199 zl it is 554 zl more than the 645 zl Ender-3 V3 SE, so the value case is still unproven.",
+      "strengths": [
+        "500 mm/s peak (300 typical), 8,000 mm/s2, input shaping",
+        "300 C Sprite 2 direct-drive hotend, tool-free nozzle swap, 90A TPU in single-colour mode",
+        "Fully automatic Z-offset/leveling, built-in time-lapse camera, runout + tangle detection",
+        "2.85-inch colour touchscreen, 2.4 GHz Wi-Fi + USB, Creality Print 7",
+        "Silent power supply per reviewer; early firmware updates already improved print quality"
+      ],
+      "complaints": [
+        "220x220x220 mm is small - only 10.6 L and 220 mm Z",
+        "The printer is large for its volume (498x370x471 mm), especially with the CFS nano beside it",
+        "Epoxy-resin plate feels cheaper and less durable than PEI",
+        "Open frame: ABS/ASA need an enclosure",
+        "No independent long-form test; CFS nano only - CFS and CFS Lite are not supported"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://youtube.com/watch?v=6MMhoBMm8fI",
+        "https://printstock.io/printers/creality-ender-3-v3-neo",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/FAQ",
+        "https://www.creality.com/blog/ender-3-v3-mega-vs-neo"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Nozzle clogs / heat creep; Z-offset and first-layer tuning",
+        "First-layer adhesion on the epoxy-resin plate (clean or replace with PEI)",
+        "Bed-slinger ringing and belt tension at 500 mm/s",
+        "Firmware still settling (new model; OTA updates have changed print behaviour)",
+        "With CFS nano (Combo): feed/unload exceptions, filament shaving and cutter calibration"
+      ],
+      "consumables": [
+        "0.4 mm Sprite 2 nozzle/hotend (0.2/0.6/0.8 optional)",
+        "Epoxy-resin flexible build plate",
+        "X/Y belts, Y rods, hotend fan/heater/thermistor",
+        "CFS nano PTFE tubes, cutter blade (Combo)"
+      ],
+      "sources": [
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/nano-filament-feeding-exception",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/filament-unloading-exception",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo",
+        "https://printstock.io/printers/creality-ender-3-v3-neo",
+        "https://youtube.com/watch?v=6MMhoBMm8fI"
+      ]
+    },
+    "notes": "1,199 zl at Botland, in stock. 850 W rated on Creality's product page (the support page says 750 W max / 250-300 W steady; Botland quotes 200-900 W max). 7.7 kg. Standalone: no multicolour, and the camera is time-lapse only (no AI monitoring). The Combo adds CFS nano for 100 zl."
+  },
+  {
+    "model": "Creality Ender-3 V3 Neo Combo",
+    "brand": "Creality",
+    "price_pln": 1299,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-ender/30172-drukarka-3d-creality-ender-3-v3-neo-combo-6977726815819.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        220,
+        220,
+        220
+      ],
+      "kinematics": "bed slinger (Cartesian, Sprite 2 direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 8000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "CFS nano included: 4 spools, RFID, auto-refill, 15 W; CFS nano cannot feed TPU and is incompatible with CFS/CFS Lite; open spools, no drying",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 9.54,
+      "power_w": 850,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, Creality Cloud",
+      "screen": "2.85\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Not published. Creality does not name the firmware; Creality OS with Creality Print 7 and no source repo. SimplyPrint lists Klipper/Moonraker as unconfirmed and has no profile. No root, SSH or Fluidd documented.",
+      "cloud_lockin": "Creality Cloud optional; Creality Print 7 sends over 2.4 GHz Wi-Fi, USB/LAN work without an account. CFS nano RFID is for Creality filament convenience only - third-party spools still work.",
+      "repairability_openness": "Good. Same open Sprite 2 platform plus a user-replaceable CFS nano (360x230x348 mm, 1.8 kg, powered from the printer). CFS is the wear item: feed motor, PTFE path, cutter, RFID reader. Botland PL service.",
+      "notes": "Same closed firmware story as the standalone Neo; the Combo only adds the feeder. No published firmware source, root or local web UI.",
+      "sources": [
+        "https://simplyprint.io/compatibility/creality-ender-3-v3-neo",
+        "https://www.creality.com/support/ender-3-v3-neo",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/FAQ",
+        "https://unolaboratory.com/creality-ender-3-v3-mega-neo/"
+      ]
+    },
+    "consensus": {
+      "verdict": "The cheapest way into Creality's CFS nano four-colour system at 1,299 zl, only 100 zl over the Neo. Same printer, same strengths and limits; the extra buys four-colour switching, RFID and spool auto-refill, but the unit is an open, basic feeder that cannot print TPU and is not the CFS Lite used on the K2 and SparkX i7. No independent Combo review yet; the standalone's 220 mm volume and cheap-feeling plate carry over.",
+      "strengths": [
+        "4 colours for +100 zl over the standalone Neo; auto-refill and RFID with Creality spools",
+        "Same 500 mm/s, 8,000 mm/s2, 300 C hotend, 2.85-inch touch and time-lapse camera",
+        "CFS nano mounts beside the printer and is powered from the printer (15 W); 4 spools",
+        "Cheapest multicolour machine in this dataset"
+      ],
+      "complaints": [
+        "CFS nano cannot feed TPU - TPU is single-colour from the external spool only",
+        "Not compatible with CFS or CFS Lite: no upgrade path to the better box",
+        "Open spools, no desiccant or active drying",
+        "Combo weighs 9.54 kg and eats desk space for the same 220 mm cube",
+        "No independent Combo review and no long-term CFS nano reliability data"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://botland.com.pl/drukarki-3d-creality-ender/30172-drukarka-3d-creality-ender-3-v3-neo-combo-6977726815819.html",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/FAQ",
+        "https://youtube.com/watch?v=6MMhoBMm8fI",
+        "https://septillion.co.th/en/product/creality-ender-3-v3-neo",
+        "https://unolaboratory.com/creality-ender-3-v3-mega-neo/"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "CFS nano feed/unload exceptions and filament shaving; cutter calibration",
+        "Nozzle clogs / heat creep; first-layer Z-offset",
+        "Epoxy-resin plate adhesion and wear",
+        "Bed-slinger belts/ringing at speed",
+        "New-model firmware changes; no long-term data yet"
+      ],
+      "consumables": [
+        "0.4 mm Sprite 2 nozzle/hotend",
+        "Epoxy-resin build plate",
+        "CFS nano PTFE tubes, cutter blade, feed motor/gears",
+        "X/Y belts and hotend fan/heater"
+      ],
+      "sources": [
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/nano-filament-feeding-exception",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/filament-unloading-exception",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo",
+        "https://botland.com.pl/drukarki-3d-creality-ender/30172-drukarka-3d-creality-ender-3-v3-neo-combo-6977726815819.html"
+      ]
+    },
+    "notes": "1,299 zl at Botland, in stock. 9.54 kg with CFS nano. At 1,319 zl the SparkX i7 Nano Combo offers a 260x260x255 mm build, 10,000 mm/s2, hardened-steel nozzle, 720p AI camera and a similar single-motor 4-spool CFS nano; the Ender Combo's edges are the lower price and RFID on the feeder."
+  },
+  {
+    "model": "Creality SparkX i7 Nano Combo",
+    "brand": "Creality",
+    "price_pln": 1319,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29677-drukarka-3d-creality-sparkx-i7-nano-combo.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        260,
+        260,
+        255
+      ],
+      "kinematics": "bed slinger (Cartesian, open frame, direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 10000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "CFS nano included: 4 colours, open spools mounted on the gantry, 1 shared feed motor, no TPU, no RFID, no tangle detection; PLA/PETG/PLA-CF only",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 9.12,
+      "power_w": 700,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, 8 GB eMMC",
+      "screen": "2.85\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Klipper + Moonraker + Fluidd, under Creality OS. Creality's own Creality Print profile for the i7 sets gcode_flavor=klipper, and the printer ships with Fluidd exposed once root is enabled (Settings > Root account information, 30 s disclaimer). Creality does NOT publish the firmware source; its Oct 2026 SPARKX Open Initiative released 7 STEP CAD models and board pinout images at CrealityOfficial/SPARKX_I7 under OCL v1.1, explicitly without firmware/software source. Newer firmware disables root at boot by default and it must be re-enabled in settings.",
+      "cloud_lockin": "Cloud-first onboarding: Creality Cloud / the app is the default path, and the app is required for some features (AI photo-to-3D, remote). Local Fluidd + Moonraker and LAN printing work with no account once root is enabled, but the out-of-box workflow pushes the cloud. No subscription, and no filament lock.",
+      "repairability_openness": "Good. Quick-swap 0.4 mm hardened-steel nozzle (0.2/0.6/0.8), open bed-slinger layout, standard belts/rods, 8 GB eMMC, published mechanical CAD and PCBA pinouts, and the CFS modules are user-replaceable. Wear items are the cutter, plastic extruder gear, CFS feed motors/PTFE tubes and desiccant. Botland is the official PL distributor with in-country service.",
+      "notes": "Best 'open but not open-source' compromise in this group: official root/SSH and local Klipper web UI, plus CAD/PCBA docs, but the firmware itself is still closed and the app is cloud-first. Root being off by default on current firmware means this is a deliberate opt-in, not a stock local-control machine.",
+      "sources": [
+        "https://creality.com/blog/sparkx-open-initiative",
+        "https://github.com/CrealityOfficial/SPARKX_I7",
+        "https://wiki.creality.com/en/sparkx/i7/firmware-updates",
+        "https://simplyprint.io/compatibility/creality-sparkx-i7",
+        "https://3dbite.com/bambu-lab-vs-creality-vs-anycubic-ecosystem-lock-in"
+      ]
+    },
+    "consensus": {
+      "verdict": "The space-saving four-colour i7. 3DWork's review of this exact configuration found the CFS nano's dual-motor clutch switched colours in under a second and was reliable in long multi-colour prints; it mounts on the gantry, so it needs almost no desk space. The trade is real: one shared feed motor, open spools with no humidity protection, no RFID, no tangle detection and no TPU (PLA/PETG/PLA-CF only). At 1,319 zl it is only 30 zl below the CFS Lite Combo, which is the better module unless space is critical.",
+      "strengths": [
+        "4 colours with the smallest footprint: CFS nano mounts on the printer (127x85x65 mm, 445 g)",
+        "Sub-1-second channel switching; 3DWork found it mechanically solid",
+        "Same 260 mm i7 base: 500 mm/s, 10,000 mm/s2, 300 C hardened nozzle, 720p AI camera",
+        "Accepts a wider range of spool sizes (ID 32-70 mm, OD up to 220 mm)"
+      ],
+      "complaints": [
+        "No TPU through CFS nano; PLA/PETG/PLA-CF only",
+        "Open spools: no desiccant, no drying, no humidity protection",
+        "No RFID and no tangle detection",
+        "One feed motor shared by four slots - less capable than CFS Lite",
+        "Assembly required; not the pre-assembled Color Combo",
+        "Only 30 zl cheaper than the CFS Lite Combo - poor value"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://3dwork.io/en/creality-sparkx-i7-review",
+        "https://firstlayerguide.com/guide/creality-sparkx-i7-nano",
+        "https://creality.com/products/sparkx-i7",
+        "https://get3dprinter.com/creality-sparkx-i7"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "CFS nano clutch/channel selection and single feed-motor jams; filament shaving",
+        "No tangle detection - snarls go unnoticed",
+        "Same SparkX cutter/TR2963 and runout false-trip issues",
+        "Plastic extruder gear wear; open spools absorb moisture",
+        "App/slicer transfer and firmware quirks"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel quick-swap nozzle/hotend",
+        "Cutter blade, extruder gear",
+        "CFS nano PTFE tubes and feed gears",
+        "PEI plate, belts"
+      ],
+      "sources": [
+        "https://3dwork.io/en/creality-sparkx-i7-review",
+        "https://reddit.com/r/3Dprinting/comments/1wt3pu3/sparkx_i7_cfs_lite_color_swap_error_tr2963_triple",
+        "https://forum.creality.com/t/sparkx-i7-cfs-lite-runout-sensor-false-trips-during-end-print-finished-print-stuck-paused-with-no-cancel-on-screen-fw-1-1-5-10/55196",
+        "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29677-drukarka-3d-creality-sparkx-i7-nano-combo.html"
+      ]
+    },
+    "notes": "Launched 15 Aug 2026; Botland 1,319 zl, delivery planned (backorder). 9.12 kg printer + 445 g CFS nano. The CFS nano kit can be retrofitted to earlier i7 units. TPU must be fed from the external spool holder."
+  },
+  {
+    "model": "Creality Ender-3 V3 Plus",
+    "brand": "Creality",
+    "price_pln": 1329,
+    "price_url": [
+      "https://mediamarkt.pl/pl/product/_drukarka-3d-creality-ender-3-v3-plus-1483015.html",
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-creality-ender-3-v3-plus-wi-fi",
+      "https://botland.com.pl/drukarki-3d-creality-ender/29231-pakiet-drukarka-3d-creality-ender-3-v3-plus-6-filamenty-creality-hyper-pla.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "MediaMarkt.pl",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        300,
+        300,
+        330
+      ],
+      "kinematics": "bed slinger (CoreXZ, dual Y motors, steel frame with support rods)",
+      "enclosed": false,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": null,
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 11.5,
+      "power_w": 350,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A; Creality Cloud optional",
+      "screen": "4.3\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Klipper (Creality OS). Creality's slicer profile uses Klipper G-code, but there is no GPL firmware source repo for the V3 Plus (unlike the KE). Root/Mainsail/Fluidd can be added with the community Guilouz helper script, but the OrcaSlicer setup guide calls the Plus's Creality OS 'more locked-down' than the KE and rooting 'fragile'; Creality does not document root.",
+      "cloud_lockin": "Creality Cloud optional; Creality Print sends jobs over local Wi-Fi, and USB-drive printing works. No account is required for LAN printing. No subscription.",
+      "repairability_openness": "Good. 300 C tri-metal 'Unicorn' quick-swap nozzle with hardened-steel tip, dual Y motors, automatic XZ belt tensioning, PEI plate, dual part-cooling fans, standard Creality parts. Botland services Creality in PL, though it currently lists only an unavailable Plus+filament bundle.",
+      "notes": "Mechanically friendly, software less so: no official firmware source or root, and the platform is now superseded by the 420 mm Mega. For a large open Klipper machine the KE is the better-documented platform.",
+      "sources": [
+        "https://orcaslicer.net/orcaslicer-ender3-v3",
+        "https://www.creality.com/products/creality-ender-3-v3-plus",
+        "https://www.creality.com/support/creality-ender-3-v3-plus",
+        "https://simplyprint.io/compatibility/creality-ender-3-v3-plus"
+      ]
+    },
+    "consensus": {
+      "verdict": "TechRadar Recommended (4.5/5, 28/30) and 3DWithUs 4.6/5: a 300x300x330 mm CoreXZ bed-slinger that hits 600 mm/s and 20,000 mm/s2 with excellent accuracy and a rigid frame for the money. The niggles are physical: loud at speed (peak near 70 dB in one tester's measurement), a big footprint, an awkward runout sensor/spool position, no camera and no multicolour. Creality now positions the Ender-3 V3 Mega above it, but at 1,329 zl the Plus is still a strong large-format value buy.",
+      "strengths": [
+        "300x300x330 mm (29.7 L) for 1,329 zl - the largest build under 1,500 zl in this dataset",
+        "CoreXZ with dual Y motors: 600 mm/s / 20,000 mm/s2, 14-minute Benchy",
+        "Excellent accuracy (TechRadar 28/30, 0.042 mm average XY error) and clean out-of-box prints",
+        "300 C tri-metal quick-swap nozzle, hardened tip, auto belt tension, PEI plate",
+        "One-touch input shaping/auto Z-offset, 4.3-inch touchscreen, 10-15 minute assembly"
+      ],
+      "complaints": [
+        "Noisy at high speed; one tester measured peaks near 70 dB (Creality claims <=55 dB silent mode)",
+        "Bed-slinger needs deep desk clearance; machine is 410x445x577 mm",
+        "Runout sensor sits on the frame and the top spool drags filament during homing/calibration",
+        "Default profiles cap around 300 mm/s; quality drops beyond ~250-300 mm/s per testers",
+        "No camera (Nebula optional), no multicolour, open frame",
+        "Some owners report Z-offset drift and 'crazy bed mesh' issues"
+      ],
+      "rating": 4.5,
+      "rating_count": 58,
+      "sources": [
+        "https://www.techradar.com/pro/creality-ender-3-v3-plus-3d-printer-review",
+        "https://3dwithus.com/creality-ender-3-v3-plus-review-3d-printer-testing",
+        "https://www.hoffman.engineering/blog/creality-ender-3-v3-plus-review-core-xz-at-600mm-s/",
+        "https://palenza.co/en/verdict/creality-ender-3-v3-plus",
+        "https://mediamarkt.pl/pl/product/_drukarka-3d-creality-ender-3-v3-plus-1483015.html",
+        "https://printer-hub.com/posts/creality-ender-3-v3-se-vs-ke-vs-plus"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Ringing/artefacts at 500-600 mm/s; default profiles limit real speed",
+        "Z-offset drift and bed-mesh problems reported by some owners",
+        "Filament runout sensor position causes tangles/drag during Z moves",
+        "Nozzle clogs and hotend wear with abrasive filaments",
+        "Belt/rod wear; noisy fans at speed"
+      ],
+      "consumables": [
+        "0.4 mm Unicorn tri-metal nozzle/hotend",
+        "PEI spring-steel plate",
+        "XZ/Y belts, Y-axis rods and bearings",
+        "Runout sensor, hotend fan, heater/thermistor"
+      ],
+      "sources": [
+        "https://printer-hub.com/posts/creality-ender-3-v3-se-vs-ke-vs-plus",
+        "https://www.techradar.com/pro/creality-ender-3-v3-plus-3d-printer-review",
+        "https://palenza.co/en/verdict/creality-ender-3-v3-plus",
+        "https://www.creality.com/support/creality-ender-3-v3-plus"
+      ]
+    },
+    "notes": "1,329 zl at MediaMarkt (4.5/5 from 58 reviews, InStock) and at Media Expert (1,329 zl, 4.4/5 from 2). Botland only has a Plus + 6 filaments bundle at 1,399 zl, marked 'chwilowo niedostepny'. 350 W, 11.5 kg (Creality's support page says 11.1 kg). Mega replaces it as Creality's large Ender; watch for run-out promos."
+  },
+  {
+    "model": "Creality SparkX i7 Combo",
+    "brand": "Creality",
+    "price_pln": 1349,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/27841-drukarka-3d-creality-sparkx-i7-combo-6977726812306.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        260,
+        260,
+        255
+      ],
+      "kinematics": "bed slinger (Cartesian, open frame, direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 10000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "CFS Lite included: 4 colours, 4 independent feed motors, sealed box with desiccant, RFID, auto-refill, tangle detection, TPU >=64D; no active drying, max 4 colours",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 9.12,
+      "power_w": 700,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, 8 GB eMMC",
+      "screen": "2.85\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Klipper + Moonraker + Fluidd, under Creality OS. Creality's own Creality Print profile for the i7 sets gcode_flavor=klipper, and the printer ships with Fluidd exposed once root is enabled (Settings > Root account information, 30 s disclaimer). Creality does NOT publish the firmware source; its Oct 2026 SPARKX Open Initiative released 7 STEP CAD models and board pinout images at CrealityOfficial/SPARKX_I7 under OCL v1.1, explicitly without firmware/software source. Newer firmware disables root at boot by default and it must be re-enabled in settings.",
+      "cloud_lockin": "Cloud-first onboarding: Creality Cloud / the app is the default path, and the app is required for some features (AI photo-to-3D, remote). Local Fluidd + Moonraker and LAN printing work with no account once root is enabled, but the out-of-box workflow pushes the cloud. No subscription, and no filament lock.",
+      "repairability_openness": "Good. Quick-swap 0.4 mm hardened-steel nozzle (0.2/0.6/0.8), open bed-slinger layout, standard belts/rods, 8 GB eMMC, published mechanical CAD and PCBA pinouts, and the CFS modules are user-replaceable. Wear items are the cutter, plastic extruder gear, CFS feed motors/PTFE tubes and desiccant. Botland is the official PL distributor with in-country service.",
+      "notes": "Best 'open but not open-source' compromise in this group: official root/SSH and local Klipper web UI, plus CAD/PCBA docs, but the firmware itself is still closed and the app is cloud-first. Root being off by default on current firmware means this is a deliberate opt-in, not a stock local-control machine.",
+      "sources": [
+        "https://creality.com/blog/sparkx-open-initiative",
+        "https://github.com/CrealityOfficial/SPARKX_I7",
+        "https://wiki.creality.com/en/sparkx/i7/firmware-updates",
+        "https://simplyprint.io/compatibility/creality-sparkx-i7",
+        "https://3dbite.com/bambu-lab-vs-creality-vs-anycubic-ecosystem-lock-in"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware 4.5/5 and Editor's Choice ('an excellent, entry-level four-color printer'; the CFS Lite 'shouldn't work, but does'), PCMag 4.0/5 and CGMagazine 8.5/10. A 260x260x255 mm open bed-slinger with a direct-drive 300 C hardened-steel hotend, 720p AI camera and the CFS Lite four-spool box for 1,349 zl. It is easy to set up, quiet and prints well; recurring complaints are multicolour purge waste, a plastic extruder gear that jams on bad filament, colour bleed at default purge, a four-colour ceiling, a mediocre Creality Print and an app-first workflow. One pre-release review (FauxHammer) scored it 2/5 for jams and bleed; shipping units and later firmware improved.",
+      "strengths": [
+        "CFS Lite is the best part: 4 feed motors, sealed desiccant box, RFID, auto-refill, TPU >=64D, less purge than AMS-style systems",
+        "260x260x255 mm for 1,349 zl; 500 mm/s, 10,000 mm/s2, 300 C hardened nozzle, 100 C bed",
+        "720p AI camera with spaghetti/air-print/tangle detection; input shaping and pressure advance",
+        "Fast setup and strong print quality in Tom's and PCMag testing",
+        "Official Klipper + Moonraker + Fluidd and root/SSH - rare at this price"
+      ],
+      "complaints": [
+        "Multicolour purge waste is significant; default purge is too low and causes colour bleed",
+        "CFS Lite cannot exceed 4 colours; no active drying (desiccant only); no spool tension so spools can loosen",
+        "Plastic extruder gear and cutter jams; TR2963 colour-swap errors; runout sensor false trips at END_PRINT",
+        "Camera points at the side of the bed and misses the first layer (owner complaint); app/file sending unreliable for some",
+        "Only the Color Combo is 95% pre-assembled (ready in about 5 minutes); other i7 bundles need assembly",
+        "Creality Print is a heavy-skinned Orca fork; FauxHammer's pre-release unit scored 2/5"
+      ],
+      "rating": 5.0,
+      "rating_count": 2,
+      "sources": [
+        "https://tomshardware.com/3d-printing/creality-sparkx-i7-review",
+        "https://pcmag.com/reviews/creality-sparkx-i7",
+        "https://www.cgmagonline.com/review/hardware/creality-sparkx-i7-3d-printer/",
+        "https://buildnreview.com/en/review/creality-sparkx-i7-combo",
+        "https://reddit.com/r/Creality/comments/1sg9xxx/creality_spark_i7_review",
+        "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/27841-drukarka-3d-creality-sparkx-i7-combo-6977726812306.html",
+        "https://get3dprinter.com/creality-sparkx-i7"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "TR2963 cutter/colour-swap jam: filament not fully retracted after a triple cut; usually clears by proceeding/reloading",
+        "CFS Lite feed errors, loose internal connectors, spools unspooling because there is no back tension",
+        "Runout sensor false-trips during END_PRINT (fw 1.1.5.10), leaving a finished print 'paused' with no Cancel on screen; cleared via Moonraker",
+        "Plastic extruder gear and cutter wear; cutter-wear monitoring is a feature",
+        "App/slicer transfer failures and slow file transfer; occasional firmware quirks",
+        "Desiccant-only storage: spools absorb moisture if left in the box"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel quick-swap nozzle/hotend (0.2/0.6/0.8 optional)",
+        "Cutter blade, extruder gear",
+        "CFS Lite feed gears, PTFE tubes, filament sensors",
+        "Desiccant, PEI plate, belts"
+      ],
+      "sources": [
+        "https://reddit.com/r/3Dprinting/comments/1wt3pu3/sparkx_i7_cfs_lite_color_swap_error_tr2963_triple",
+        "https://forum.creality.com/t/sparkx-i7-cfs-lite-runout-sensor-false-trips-during-end-print-finished-print-stuck-paused-with-no-cancel-on-screen-fw-1-1-5-10/55196",
+        "https://forum.creality.com/t/the-cfs-i-got-with-the-sparkx-i7-will-not-retract-the-filament/48617",
+        "https://buildnreview.com/en/review/creality-sparkx-i7-combo",
+        "https://pcmag.com/reviews/creality-sparkx-i7",
+        "https://3dwork.io/en/creality-sparkx-i7-review"
+      ]
+    },
+    "notes": "'Combo' at Botland = CFS Lite (the Color Combo), not CFS nano. 1,349 zl, delivery planned (backorder). 9.12 kg printer; CFS Lite adds 3.42 kg and about 876 mm of desk width. Same price as the Autofill Combo, where the CFS Lite is strictly the better module. 20 zl above the 300 mm Ender-3 V3 Plus and 30 zl above the Nano Combo."
+  },
+  {
+    "model": "Creality SparkX i7 Autofill Combo",
+    "brand": "Creality",
+    "price_pln": 1349,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29678-drukarka-3d-creality-sparkx-i7-autofill-combo-6977726812597.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        260,
+        260,
+        255
+      ],
+      "kinematics": "bed slinger (Cartesian, open frame, direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 10000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": null,
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 9.12,
+      "power_w": 700,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, 8 GB eMMC",
+      "screen": "2.85\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Klipper + Moonraker + Fluidd, under Creality OS. Creality's own Creality Print profile for the i7 sets gcode_flavor=klipper, and the printer ships with Fluidd exposed once root is enabled (Settings > Root account information, 30 s disclaimer). Creality does NOT publish the firmware source; its Oct 2026 SPARKX Open Initiative released 7 STEP CAD models and board pinout images at CrealityOfficial/SPARKX_I7 under OCL v1.1, explicitly without firmware/software source. Newer firmware disables root at boot by default and it must be re-enabled in settings.",
+      "cloud_lockin": "Cloud-first onboarding: Creality Cloud / the app is the default path, and the app is required for some features (AI photo-to-3D, remote). Local Fluidd + Moonraker and LAN printing work with no account once root is enabled, but the out-of-box workflow pushes the cloud. No subscription, and no filament lock.",
+      "repairability_openness": "Good. Quick-swap 0.4 mm hardened-steel nozzle (0.2/0.6/0.8), open bed-slinger layout, standard belts/rods, 8 GB eMMC, published mechanical CAD and PCBA pinouts, and the CFS modules are user-replaceable. Wear items are the cutter, plastic extruder gear, CFS feed motors/PTFE tubes and desiccant. Botland is the official PL distributor with in-country service.",
+      "notes": "Best 'open but not open-source' compromise in this group: official root/SSH and local Klipper web UI, plus CAD/PCBA docs, but the firmware itself is still closed and the app is cloud-first. Root being off by default on current firmware means this is a deliberate opt-in, not a stock local-control machine.",
+      "sources": [
+        "https://creality.com/blog/sparkx-open-initiative",
+        "https://github.com/CrealityOfficial/SPARKX_I7",
+        "https://wiki.creality.com/en/sparkx/i7/firmware-updates",
+        "https://simplyprint.io/compatibility/creality-sparkx-i7",
+        "https://3dbite.com/bambu-lab-vs-creality-vs-anycubic-ecosystem-lock-in"
+      ]
+    },
+    "consensus": {
+      "verdict": "The same i7 with the CFS mini instead of a colour changer: two open spools, one motor each, automatic switch when one runs out. It does not print two colours; it is an uninterrupted single-colour setup for long prints, and it does accept TPU >=64D. At 1,349 zl - exactly the CFS Lite Combo price - it is dominated by the Combo, which adds four-colour printing, sealed desiccant storage, RFID and tangle detection for the same money. Only choose it if you specifically want two-spool auto-refill and have no interest in colour.",
+      "strengths": [
+        "Automatic spool switch/auto-refill for long single-colour prints",
+        "CFS mini takes TPU >=64D thanks to two independent feed motors",
+        "Same i7: 260x260x255 mm, 500 mm/s, 300 C hardened nozzle, 720p AI camera",
+        "Tangle detection on the CFS mini (per Creality/3DWork)"
+      ],
+      "complaints": [
+        "No multicolour at all - a 'Combo' that cannot print colour",
+        "Same 1,349 zl as the four-colour CFS Lite Combo; strictly worse value",
+        "Two open spools only; no desiccant, drying or RFID",
+        "Assembly required",
+        "Same SparkX platform faults: cutter jams, feed issues, app reliability"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29678-drukarka-3d-creality-sparkx-i7-autofill-combo-6977726812597.html",
+        "https://3dwork.io/en/creality-sparkx-i7-review",
+        "https://creality.com/products/sparkx-i7",
+        "https://get3dprinter.com/creality-sparkx-i7"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "CFS mini feed-motor/tangle faults; no multicolour to diagnose but auto-refill can misfeed",
+        "Same SparkX cutter/TR2963 and runout false-trip issues",
+        "Plastic extruder gear wear; open spools absorb moisture",
+        "App/slicer transfer and firmware quirks"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel quick-swap nozzle/hotend",
+        "Cutter blade, extruder gear",
+        "CFS mini feed gears and PTFE path",
+        "PEI plate, belts"
+      ],
+      "sources": [
+        "https://botland.com.pl/drukarki-3d-creality-sparkx-i7/29678-drukarka-3d-creality-sparkx-i7-autofill-combo-6977726812597.html",
+        "https://3dwork.io/en/creality-sparkx-i7-review",
+        "https://reddit.com/r/3Dprinting/comments/1wt3pu3/sparkx_i7_cfs_lite_color_swap_error_tr2963_triple"
+      ]
+    },
+    "notes": "Botland 1,349 zl, delivery planned (backorder). CFS mini: 2 open-rack slots, 2 feed motors, 24 V 10 W, TPU >=64D, no multicolour. 9.12 kg printer. For +0 zl the CFS Lite Combo is the rational choice."
+  },
+  {
+    "model": "Creality Ender-3 V3 Mega",
+    "brand": "Creality",
+    "price_pln": 2649,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-ender/29679-drukarka-3d-creality-ender-3-v3-mega.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        420,
+        420,
+        420
+      ],
+      "kinematics": "bed slinger (Cartesian, dual Y motors, dual Z, steel frame, Sprite 2 direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 8000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "None included; CFS nano optional (4 colours), plus built-in Y-flow auto-refill to a backup spool",
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 21.2,
+      "power_w": 1150,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, Creality Cloud",
+      "screen": "3.2\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Klipper (Creality OS). Creality Print's Mega profile emits Klipper G-code (SimplyPrint), but there is no GPL source repo for the Mega and Creality does not document Fluidd/Moonraker or root. No SSH. SimplyPrint lists Klipper as expected/unverified and OctoPrint direct as incompatible.",
+      "cloud_lockin": "Creality Cloud optional; Creality Print 7 can print over LAN without an account and USB works. No subscription. But local control beyond the closed Creality UI is undocumented.",
+      "repairability_openness": "Mechanical access is good: open frame, Sprite 2 quick-swap nozzle, dual Y/Z motors, 81-point leveling, standard belts and rods, spares via Creality/Botland. Electronics and firmware are closed; no public schematics.",
+      "notes": "Brand-new platform (Oct 2026). The Mega is less open than the 2024 Plus and far less documented than the KE: no source repo, no root, no Fluidd. Its Klipper basis is inferred from Creality's slicer profile, not from published firmware.",
+      "sources": [
+        "https://simplyprint.io/compatibility/creality-ender-3-v3-mega",
+        "https://www.creality.com/support/ender-3-v3-mega",
+        "https://github.com/CrealityOfficial/CrealityPrint/blob/master/resources/profiles/Creality/machine/Creality%20Ender-3%20V3%20Mega%200.4%20nozzle.json"
+      ]
+    },
+    "consensus": {
+      "verdict": "The only 420x420x420 mm printer under 3,000 zl. Early hands-on reviews (3DWithUs, YouTube) praise its build volume, rigidity (dual Y/Z motors, steel frame), 81-point leveling and 85A TPU capability, and it prints full-size helmets and footwear in one piece. It is a huge, heavy 21.2 kg bed-slinger that needs a deep bench; tall prints wobble, the open frame limits hot filaments, the PSU fan runs whenever powered, there is no camera, and the dedicated 85A TPU workflow bypasses both the Y-flow relay and the CFS nano. Too new for long-term reliability data.",
+      "strengths": [
+        "420x420x420 mm (74 L) - full-size helmets/armour in one piece",
+        "85A-95A TPU from the direct Sprite 2 extruder; dual Y and dual Z motors",
+        "81-point auto leveling, input shaping, power-loss recovery, Y-flow auto-refill",
+        "500 mm/s peak (300 typical), 8,000 mm/s2, 300 C hotend, 100 C bed",
+        "Good large-format PLA and TPU results in 3DWithUs and YouTube tests"
+      ],
+      "complaints": [
+        "21.2 kg and 590x588x697.5 mm; the moving 420 mm bed needs a deep, sturdy bench",
+        "Tall prints are sensitive to wobble (the 420 mm stool in YouTube had issues)",
+        "Open frame: ABS/ASA warp at this size; no camera (Nebula optional), no enclosure",
+        "TPU must bypass the CFS nano and the Y-flow auto relay - the automation does not work with the headline material",
+        "PSU fan runs always-on even when idle (YouTube)",
+        "500 mm/s is peak, 300 typical; epoxy-resin plate, not PEI; no long-term data"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://3dwithus.com/creality-ender-3-v3-mega-review",
+        "https://youtube.com/watch?v=6MMhoBMm8fI",
+        "https://buildnreview.com/en/review/creality-ender-3-v3-mega",
+        "https://printstock.io/printers/creality-ender-3-v3-mega",
+        "https://savingshook.com/products/creality-ender-3-v3-mega-3d-printer-ender-3-v3-mega-problems-and-costs.html"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Heavy bed / dual-Y belt wear and possible racking on a 420 mm span",
+        "81-point mesh and first-layer unevenness across a large plate; open-frame warping",
+        "Soft TPU feed failures; TPU cannot use CFS nano or Y-flow relay",
+        "Y-flow backup-spool relay can misfire on mismatched/tangled spools",
+        "PSU fan noise; nozzle clogs",
+        "Epoxy-resin plate wear and adhesion"
+      ],
+      "consumables": [
+        "0.4 mm Sprite 2 nozzle/hotend",
+        "Epoxy-resin flexible build plate",
+        "Y/X belts, Y/Z rods and lead screws",
+        "Y-flow relay parts, PSU fan, hotend fan/heater"
+      ],
+      "sources": [
+        "https://3dwithus.com/creality-ender-3-v3-mega-review",
+        "https://youtube.com/watch?v=6MMhoBMm8fI",
+        "https://savingshook.com/products/creality-ender-3-v3-mega-3d-printer-ender-3-v3-mega-problems-and-costs.html",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+        "https://www.creality.com/support/ender-3-v3-mega"
+      ]
+    },
+    "notes": "2,649 zl at Botland, delivery planned (35 units - backorder, not in stock). 1,150 W rated (Creality's support page quotes 850-1,250 W max, 250-300 W steady), 21.2 kg. The Mega Combo adds CFS nano for +440 zl. The camera is the optional Nebula, not included. At 2,649 zl it costs 1,320 zl more than a Plus; buy only if 300 mm is not enough."
+  },
+  {
+    "model": "Creality Ender-3 V3 Mega Combo",
+    "brand": "Creality",
+    "price_pln": 3089,
+    "price_url": [
+      "https://botland.com.pl/drukarki-3d-creality-ender/29680-drukarka-3d-creality-ender-3-v3-mega-combo.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland.pl",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        420,
+        420,
+        420
+      ],
+      "kinematics": "bed slinger (Cartesian, dual Y motors, dual Z, steel frame, Sprite 2 direct drive)",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 8000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "CFS nano included: 4 colours, RFID, auto-refill; cannot feed TPU (external spool only); also accepts a full CFS, but not CFS Lite",
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 23.0,
+      "power_w": 1150,
+      "connectivity": "Wi-Fi 2.4 GHz, USB-A, Creality Cloud",
+      "screen": "3.2\" colour touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Klipper (Creality OS), inferred from Creality Print's Mega profile; no GPL source repo, no documented root, SSH or Fluidd. Same platform as the standalone Mega.",
+      "cloud_lockin": "Creality Cloud optional; Creality Print 7 prints over LAN with no account; USB works. CFS RFID is optional and third-party spools remain usable.",
+      "repairability_openness": "Same mechanically repairable Mega plus a user-replaceable CFS nano (4 spools, 15 W from the printer). CFS nano feed module, PTFE path and cutter are the wear items. Botland PL service.",
+      "notes": "No extra openness from the Combo: firmware remains closed and undocumented. CFS nano is a simple feeder, not the CFS Lite used by the K2/SparkX.",
+      "sources": [
+        "https://simplyprint.io/compatibility/creality-ender-3-v3-mega-combo",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+        "https://www.creality.com/support/ender-3-v3-mega"
+      ]
+    },
+    "consensus": {
+      "verdict": "The same massive machine plus CFS nano four-colour for 3,089 zl. The 440 zl module is the cheapest way to add colour to a Mega, but it is the same basic CFS nano as the Neo Combo: no TPU through it, open spools, and CFS Lite is not supported (a full CFS can be installed). Most buyers are better off with the 2,649 zl Mega for single-colour TPU or a smaller multicolour machine; at 3,089 zl the value case rests on needing both 420 mm and four colours.",
+      "strengths": [
+        "420x420x420 mm plus 4-colour CFS nano in one package",
+        "CFS nano brings RFID, auto-refill and spool monitoring to the large platform",
+        "Same 500 mm/s, 8,000 mm/s2, 300 C Sprite 2, 81-point leveling, dual Y/Z",
+        "Documented upgrade path to a full CFS (not CFS Lite)"
+      ],
+      "complaints": [
+        "CFS nano cannot print TPU - the Mega's headline 85A TPU workflow ignores the module",
+        "+440 zl over the standalone Mega for a basic feeder",
+        "No CFS Lite support; only CFS nano or a full CFS",
+        "Large multicolour prints multiply purge waste",
+        "Same open-frame, no-camera, 23 kg, huge-footprint caveats as the Mega",
+        "No independent long-term review of the Combo; no camera included"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://botland.com.pl/drukarki-3d-creality-ender/29680-drukarka-3d-creality-ender-3-v3-mega-combo.html",
+        "https://3dwithus.com/creality-ender-3-v3-mega-review",
+        "https://youtube.com/watch?v=6MMhoBMm8fI",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+        "https://buildnreview.com/en/review/creality-ender-3-v3-mega"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Same heavy-bed/dual-Y wear and large-plate mesh issues as the Mega",
+        "CFS nano feed/unload exceptions, filament shaving, cutter wear",
+        "TPU must bypass CFS nano and Y-flow; feed failures if attempted",
+        "Open-frame warping on ABS/ASA at 420 mm",
+        "PSU fan noise; nozzle clogs; epoxy plate wear"
+      ],
+      "consumables": [
+        "0.4 mm Sprite 2 nozzle/hotend",
+        "CFS nano PTFE tubes, cutter blade, feed gears",
+        "Epoxy-resin build plate",
+        "Y/X belts, Y/Z rods, PSU fan"
+      ],
+      "sources": [
+        "https://botland.com.pl/drukarki-3d-creality-ender/29680-drukarka-3d-creality-ender-3-v3-mega-combo.html",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+        "https://wiki.creality.com/en/ender-series/ender-3-v3-neo/nano-filament-feeding-exception",
+        "https://savingshook.com/products/creality-ender-3-v3-mega-3d-printer-ender-3-v3-mega-problems-and-costs.html"
+      ]
+    },
+    "notes": "3,089 zl at Botland, delivery planned (35 units - backorder). 23.0 kg with CFS nano. CFS nano is 15 W, powered by the printer; TPU must be fed externally. 1,150 W rated (support page: 850-1,250 W max). This is the only 420 mm + multicolour machine under the 5,000 zl cap, but the premium over the 1,199 zl Neo or 1,349 zl SparkX i7 is hard to justify on colour alone."
+  }
+]

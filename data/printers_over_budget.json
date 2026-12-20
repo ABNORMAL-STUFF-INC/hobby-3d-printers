@@ -1,0 +1,98 @@
+[
+ {
+  "model": "Prusa CORE One+ (Gen 2) - assembled",
+  "brand": "Prusa Research",
+  "price_pln": 5799,
+  "price_url": [
+   "https://prusa3d.com/pl/p/core-one-plus",
+   "https://www.prusa3d.com/pl/produkt/prusa-core-one/"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "Prusa Research (official, prints to PL)",
+  "in_stock_pl": false,
+  "specs": {
+   "build_mm": [
+    250,
+    220,
+    270
+   ],
+   "kinematics": "CoreXY",
+   "enclosed": true,
+   "max_speed_mm_s": null,
+   "max_accel": null,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 290,
+   "nozzle_mm": 0.4,
+   "multicolor": "Not included; optional MMU3 (up to 5 filaments) or INDX passive toolchanger upgrade (4 or 8 tools, sold separately)",
+   "camera": false,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 22.5,
+   "power_w": 240,
+   "connectivity": "Ethernet, Wi-Fi (optional module), USB; PrusaLink/Prusa Connect optional",
+   "screen": "3.5-inch colour LCD touchscreen",
+   "chamber_heating": "Passive, up to 55 C (heated by the bed, no dedicated chamber heater; automatic vent grille)"
+  },
+  "foss": {
+   "score": 5,
+   "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+   "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive or SD card with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates.",
+   "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable (MK4 -> CORE One -> CORE One+ -> INDX toolchanger).",
+   "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+   "sources": [
+    "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+    "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+    "https://github.com/prusa3d/PrusaSlicer"
+   ]
+  },
+  "consensus": {
+   "verdict": "Tom's Hardware Editor's Choice and TechRadar 'just about the best 3D printer you can get' for the CORE One platform; Creative Bloq (Nov 2026, CORE One+) calls it a sturdy old-school workhorse built to last, repairable and upgradeable, though not the fastest and not the cheapest.",
+   "strengths": [
+    "Enclosed all-steel CoreXY with chamber reaching 55 C and 120 C bed - good for ABS/ASA/PC/nylon",
+    "Fully open firmware and slicer, public CAD, offline printing, no account",
+    "Load-cell first-layer calibration, input shaping, Nextruder with quick-swap nozzles",
+    "Repairable and upgradeable (MMU3, INDX toolchanger, hotend HT later); PL support and parts"
+   ],
+   "complaints": [
+    "Expensive: assembled 5799 PLN is over the 5000 PLN budget; kit 4549 PLN still ~1800 PLN more than a P2S Combo",
+    "Camera costs extra, no AI failure detection; multicolour needs MMU3 or INDX",
+    "Chamber is heated only by the bed - slow warm-up in a cold room; Prusa publishes no speed/acceleration or noise figures",
+    "No HEPA filtration by default; Reddit reports crash-detection, nozzle-cleaning errors and support delays on some units"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/prusa-core-one-review",
+    "https://www.techradar.com/pro/original-prusa-core-one-3d-printer-review",
+    "https://www.creativebloq.com/reviews/prusa-core-one-review-built-to-last-and-grow-with-you",
+    "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+    "https://prusa3d.com/pl/p/core-one-plus"
+   ]
+  },
+  "maintenance": {
+   "level": "low",
+   "typical_issues": [
+    "Nozzle-cleaning procedure failures reported on some units",
+    "Bed-heat 'absorbing heat' wait and slow chamber warm-up",
+    "Belt/nozzle maintenance, firmware updates",
+    "Occasional cable/thermistor faults reported by owners; Prusa support is 24/7"
+   ],
+   "consumables": [
+    "Prusa Nozzle CHT 0.4 mm (brass stock; hardened ObXidian optional)",
+    "PEI print sheets",
+    "Nozzle wiper, belt set",
+    "Optional HEPA filter"
+   ],
+   "sources": [
+    "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+    "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+    "https://www.prusa3d.com/pl/produkt/core-one-maintenance-kit/"
+   ]
+  },
+  "notes": "Factory-assembled CORE One+ (Gen 2). Official PL price 5799 PLN - EXCEEDS the 5000 PLN budget cap (over by 799 PLN); PL retail listings around 5699-6500 PLN. Ships in ~10 min setup, includes 1 kg Prusament PLA and a free Prusa Academy course; Prusa's holiday sale adds an extra year of warranty. Same open firmware, PrusaSlicer and offline operation as the kit.",
+  "_src_file": "premium.json",
+  "volume_l": 14.8,
+  "price_per_litre": 392.0,
+  "multicolor_included": false
+ }
+]

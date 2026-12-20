@@ -1,0 +1,343 @@
+{
+  "brands": {
+    "Bambu Lab": {
+      "firmware": "Closed firmware; no source repo in the bambulab GitHub org. Since 2025 X1 firmware (then P/A) requires authorisation for updates and most network commands; SD-card printing/updating still works.",
+      "firmware_open": false,
+      "offline_capable": true,
+      "cloud_lockin": "Cloud optional: LAN Only needs no internet/account but loses Handy, remote access and print history; Developer Mode restores third-party control without cloud or support. Bambu denies bricking, subscriptions and filament locks.",
+      "slicer_open": "Bambu Studio: AGPLv3 PrusaSlicer fork with closed libbambu_networking; SFC found an AGPL violation (May 2026), issue #13067 open Nov 2026. OrcaSlicer (AGPLv3) prints via Bambu Connect (beta) or Developer Mode; a fork using Bambu's cloud was removed after Bambu's May 2026 request.",
+      "repairability": "Spares via Bambu/third parties for nozzles and PTFE; hotends/AMS proprietary. No official root/SSH; X1Plus is X1-only (3.1, Aug 2025) on pre-authorisation firmware.",
+      "foss_score": 1,
+      "foss_sources": [
+        "https://wiki.bambulab.com/en/software/third-party-integration",
+        "https://wiki.bambulab.com/en/knowledge-sharing/enable-lan-mode",
+        "https://sfconservancy.org/news/2026/may/18/bambu-studio-3d-printer-agpl-violation-response/",
+        "https://github.com/bambulab/BambuStudio/issues/13067",
+        "https://github.com/X1Plus/X1Plus"
+      ]
+    },
+    "Creality": {
+      "firmware": "Creality OS (Klipper-based) on K1/K2/KE/Hi, with GPL-3.0 repos (K2_Series_Klipper, Sept 2025; K1; Hi; Ender-3 V3 KE); older Ender-3 models also GPL. K2 source is the Klipper fork; probe, CFS driver, closed-loop motors, screen and master-server stay closed binaries.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "Creality Cloud optional; LAN and USB printing work.",
+      "slicer_open": "Creality Print 6: AGPLv3 OrcaSlicer fork; cloud services closed. OrcaSlicer has K1/K2 profiles.",
+      "repairability": "High: wiki service guides and spares; third-party nozzles, cutters, belts. K2-OpenKlipper (alpha, 2026) replaces the closed stack with mainline Klipper/Mainsail.",
+      "foss_score": 3,
+      "foss_sources": [
+        "https://github.com/CrealityOfficial/K2_Series_Klipper",
+        "https://github.com/CrealityOfficial/CrealityPrint",
+        "https://github.com/grant0013/K2-OpenKlipper"
+      ]
+    },
+    "Anycubic": {
+      "firmware": "Kobra 2/3/S1 run 'GoKlipper'. ANYCUBIC-3D publishes Klipper-go (GPLv3, Go rewrite of klippy for Kobra 3/3 V2/3 Max/S1), K3-klipper-mcu and U-Boot, but proprietary features stay 'encapsulated' and modification voids warranty. Kobra X uses a C++ Klipper port with RSA-signed SWU packages.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "App/cloud optional; LAN and USB printing work. Rinkhals adds local Mainsail/Fluidd and root SSH.",
+      "slicer_open": "Anycubic Slicer Next and AnycubicSlicer: AGPLv3 OrcaSlicer/PrusaSlicer forks.",
+      "repairability": "Moderate: official ACE Pro teardown guide; parts via pl.anycubic3d.com. Rinkhals (MIT) covers Kobra 3/S1/2 Pro, not signature-blocked Kobra X.",
+      "foss_score": 2,
+      "foss_sources": [
+        "https://github.com/ANYCUBIC-3D/Klipper-go",
+        "https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+        "https://github.com/Rinkhals-community/Rinkhals"
+      ]
+    },
+    "Elegoo": {
+      "firmware": "Neptune 4 runs Klipper/Moonraker. Centauri Carbon runs heavily modified Klipper on an Allwinner R528 DSP+MCU; Elegoo denied Klipper, then published a GPL-3.0 repo in Sep 2025 (licence added Nov 2025). All3DP links this to licence breaches; COSMOS is a community Klipper/Kalico replacement.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "Cloud optional; USB and LAN printing work (wiki: export G-code to USB if no Wi-Fi).",
+      "slicer_open": "ElegooSlicer: AGPLv3 OrcaSlicer fork.",
+      "repairability": "Moderate-high: wiki guides, parts store, COSMOS; bed-mesh complaints; mainboard too weak for plugins.",
+      "foss_score": 3,
+      "foss_sources": [
+        "https://github.com/elegooofficial/CentauriCarbon",
+        "https://github.com/elegooofficial/ElegooSlicer",
+        "https://github.com/OpenCentauri/cosmos",
+        "https://all3dp.com/4/elegoo-releases-centauri-carbon-firmware-code-but-questions-remain"
+      ]
+    },
+    "QIDI": {
+      "firmware": "Q1 Pro/Plus4/Q2/Max4 run Klipper; QIDITECH publishes klipper, moonraker and per-model repos (Q1_Pro, PLUS4, Q2, Max4). Q1Libre updates stock Klipper 0.10/Moonraker 2022 to 0.13/0.10.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "App/cloud optional; QIDI Studio connects by LAN IP; USB printing supported.",
+      "slicer_open": "QIDIStudio: AGPLv3, based on BambuStudio; QIDISlicer AGPLv3; QIDI Print LGPLv3.",
+      "repairability": "Moderate-high: wiki guides, hotends, Q1Libre; QIDI Box feed path is weak; PL stock at 3DJake/Warstwowo.",
+      "foss_score": 3,
+      "foss_sources": [
+        "https://github.com/QIDITECH/QIDI_Q1_Pro",
+        "https://github.com/QIDITECH/klipper",
+        "https://github.com/QIDITECH/QIDIStudio",
+        "https://github.com/danthi123/Q1Libre"
+      ]
+    },
+    "Prusa": {
+      "firmware": "Prusa-Firmware (MK3/S): GPLv3 Marlin. Buddy firmware (MINI/MK4/MK3.5/MK3.9/XL/CORE One): open GPLv3; Prusa Connect is optional cloud.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "Connect optional; PrusaLink/USB/SD printing works offline, no account.",
+      "slicer_open": "PrusaSlicer AGPLv3; OrcaSlicer shares its lineage.",
+      "repairability": "Best: all spares, printed-part STLs, manuals, open firmware. Warranty voids for unsupported mods; in-warranty repair goes to Prague only.",
+      "foss_score": 5,
+      "foss_sources": [
+        "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+        "https://github.com/prusa3d/PrusaSlicer",
+        "https://help.prusa3d.com/article/warranty_2288",
+        "https://github.com/prusa3d/Prusa-Link"
+      ]
+    },
+    "Snapmaker": {
+      "firmware": "U1 runs Klipper; Snapmaker published u1-klipper, u1-moonraker and u1-fluidd (GPL-3.0) in Mar 2026, plus Luban (AGPL) and Snapmaker Orca (AGPL). Older Snapmaker2-Controller source is GPL-3.0.",
+      "firmware_open": true,
+      "offline_capable": true,
+      "cloud_lockin": "Cloud optional; FAQ says U1 prints offline via USB; local Fluidd/Klipper.",
+      "slicer_open": "Snapmaker Orca and Luban: AGPLv3.",
+      "repairability": "Modular toolheads and community firmware; early U1s report clogs and PSU fan noise; parts via Snapmaker/C3D.",
+      "foss_score": 4,
+      "foss_sources": [
+        "https://github.com/Snapmaker/u1-klipper",
+        "https://github.com/Snapmaker/OrcaSlicer",
+        "https://github.com/Snapmaker/Luban"
+      ]
+    }
+  },
+  "maintenance": {
+    "Bambu Lab": {
+      "wear_items": [
+        "AMS lite PTFE/hub (2 months; monthly at 24/7)",
+        "AMS 2 Pro feeder gears",
+        "nozzle, sock, wiper",
+        "X/Y rails (monthly)"
+      ],
+      "known_issues_2025_2026": [
+        "AMS 2 Pro feeders from May–Jul 2026 batch wear early; service programme Oct 2026",
+        "AMS 2 Pro loading failures; AMS lite jams from worn PTFE"
+      ],
+      "noise": "P1S 48 dB normal, 56 dB Sport, 62–65 dB Ludicrous (printer-hub); igor'sLAB 64.7 dB at 40 cm — sources disagree. A1/A1 mini 48 dB claimed.",
+      "sources": [
+        "https://wiki.bambulab.com/en/a1/maintenance/basic-maintenance",
+        "https://wiki.bambulab.com/en/ams-lite/maintenance/basic-maintenance",
+        "https://wiki.bambulab.com/en/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq",
+        "https://printer-hub.com/posts/bambu-lab-p1s-review",
+        "https://versus.com/en/bambu-lab-a1-vs-qidi-q2/audible-noise",
+        "https://wiki.bambulab.com/en/ams-2-pro/troubleshooting/loading-unloading-failure"
+      ]
+    },
+    "Creality": {
+      "wear_items": [
+        "nozzle",
+        "cutter (every 5 rolls; inspect each CF roll)",
+        "wiper, PTFE, pneumatic connector",
+        "rails monthly; shafts/lead screws quarterly (5 days with ABS/ASA)",
+        "CFS feeder, fans"
+      ],
+      "known_issues_2025_2026": [
+        "K2 CFS jams, false clogs and failed swaps (2025)",
+        "2026 clogs from disintegrating grip ring in moulded pneumatic connector",
+        "TPU unreliable via CFS; 900 h owner reports reliable single-colour printing"
+      ],
+      "noise": "K2 ≤45 dB at 300 mm/s (vendor).",
+      "sources": [
+        "https://wiki.creality.com/en/k2-flagship-series/k2-plus/maintenance-tips",
+        "https://forum.creality.com/t/creality-k2-plus-suddenly-nozzle-clogs-regularly/51901",
+        "https://slice-lab.com/en/guide-k2-plus-900h",
+        "https://forum.creality.com/t/is-k2-usable-with-cfs-for-anyone/38666"
+      ]
+    },
+    "Anycubic": {
+      "wear_items": [
+        "Z lead screws (3 months)",
+        "Y rods (monthly)",
+        "nozzle/hotend",
+        "ACE Pro gears, buffer, PTFE"
+      ],
+      "known_issues_2025_2026": [
+        "ACE Pro jams, failed retraction (errors 11512/11518); official clogging guide",
+        "2025–26 owners report ACE not cutting/retracting; firmware-downgrade workarounds"
+      ],
+      "noise": "Kobra S1 ≤46 dB standard / ≤44 dB quiet (vendor); ACE noise reported.",
+      "sources": [
+        "https://wiki.anycubic.com/en/fdm-3d-printer/kobra-s1-Combo/maintenance-recommendations",
+        "https://wiki.anycubic.com/en/fdm-3d-printer/kobra-s1/ace-pro-blocking",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1nxkbv2/finally_solved_persistent_clogfilamentcut_error/",
+        "https://eu.anycubic.com/products/kobra-s1"
+      ]
+    },
+    "Elegoo": {
+      "wear_items": [
+        "nozzle/hotend",
+        "PTFE, belts",
+        "aux fan (loud)",
+        "shafts/lead screws (grease 3 months)",
+        "PEI sheet"
+      ],
+      "known_issues_2025_2026": [
+        "Centauri Carbon bed-mesh/flatness and first-layer complaints (2025–26)",
+        "Neptune 4/4 Plus bed-mesh struggles (2025)",
+        "CC aux-fan noise"
+      ],
+      "noise": "~63 dB listed (versus.com); Elegoo publishes a noise-mitigation guide for the loud aux fan.",
+      "sources": [
+        "https://wiki.elegoo.com/en/Centauri-carbon/routine-maintenance",
+        "https://www.reddit.com/r/elegoo/comments/1qstjz4/problems_with_centauri_carbon/",
+        "https://www.reddit.com/r/ElegooNeptune4/comments/1kuo0w8/neptune_4_plus_bed_mesh_problem/",
+        "https://versus.com/en/creality-hi-vs-elegoo-centauri-carbon/audible-noise",
+        "https://wiki.elegoo.com/en/Centauri-carbon/centauri-carbon-improvement-solution-for-noisy-printing"
+      ]
+    },
+    "QIDI": {
+      "wear_items": [
+        "nozzle/hotend",
+        "Z lead screws (3 months)",
+        "X/Y shafts",
+        "QIDI Box gears, hub, PTFE"
+      ],
+      "known_issues_2025_2026": [
+        "QIDI Box feed friction and unreliable 4-colour swaps (Tom's Hardware, Nov 2025)",
+        "Q2 PTFE bend needs printed riser",
+        "Plus4 clogs reported (2025); Q1 stock software very old"
+      ],
+      "noise": "Plus4 55.2 dB closed, 58.5 dB open, 37.9 dB idle (Igor's Lab).",
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+        "https://wiki.qidi3d.com/en/Q1-Pro/Maintenance/Periodic-Maintenance",
+        "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7",
+        "https://www.reddit.com/r/QidiTech3D/comments/1m1dx6u/immediate_clog_plus4/",
+        "https://github.com/danthi123/Q1Libre"
+      ]
+    },
+    "Prusa": {
+      "wear_items": [
+        "Nextruder nozzle",
+        "PTFE/heatbreak",
+        "gears",
+        "rods/bearings, belts",
+        "sheets"
+      ],
+      "known_issues_2025_2026": [
+        "Nextruder heat creep/grinding (GitHub #4274)",
+        "MK4 clog reports; CORE One noise complaints",
+        "Broadly low failure rates"
+      ],
+      "noise": "CORE One ~55 dB typical, 64 dB peak (CNC Kitchen via forum).",
+      "sources": [
+        "https://help.prusa3d.com/article/regular-printer-maintenance-mk4-s-mk3-9-s_419000",
+        "https://github.com/prusa3d/Prusa-Firmware-Buddy/issues/4274",
+        "https://forum.prusa3d.com/forum/prusa-core-one-general-discussion-announcements-and-releases/how-did-you-mount-your-coreone-printer/"
+      ]
+    },
+    "Snapmaker": {
+      "wear_items": [
+        "nozzle/feed tube",
+        "feeder/extruder gears",
+        "belts (monthly)",
+        "shafts (monthly); lead screws/pins (quarterly)"
+      ],
+      "known_issues_2025_2026": [
+        "U1 toolhead clogs on long prints (2026)",
+        "PETG feeder clicking across three brands",
+        "PSU fan noise"
+      ],
+      "noise": "55 dB official; 59 dB measured (3dpz).",
+      "sources": [
+        "https://wiki.snapmaker.com/en/snapmaker_u1/troubleshooting/Core_Components_Maintenance_Guide",
+        "https://wiki.snapmaker.com/en/FAQ/u1",
+        "https://www.reddit.com/r/snapmaker/comments/1v0i9h8/u1_toolheads_clogs_very_often_during_long_prints/",
+        "https://forum.snapmaker.com/t/u1-feeder-probleme-mit-3-anbieter-petg/44496",
+        "https://www.reddit.com/r/SnapmakerU1/comments/1sef9qu/tamed_that_u1_power_supply_fan/",
+        "https://sprylylabs.net/3d/p/snapmaker-u1"
+      ]
+    }
+  },
+  "ecosystem": {
+    "Bambu Lab": {
+      "parts_in_pl": "Bambu EU store ships to PL from local warehouse (1–3 days), 2-year warranty; spares via Bambu; third-party nozzles/PTFE on Allegro.",
+      "support": "Ticket-only; warranty from Bambu/authorised distributors; Developer Mode unsupported.",
+      "community": "Large (forum, Reddit, MakerWorld); deep mods limited to X1/P1 via X1Plus/OrcaSlicer/OpenBamboo.",
+      "sources": [
+        "https://eu.store.bambulab.com/pl/policies/shipping-policy",
+        "https://eu.store.bambulab.com/pl",
+        "https://bambulab.com/en-eu/policies/warranty"
+      ]
+    },
+    "Creality": {
+      "parts_in_pl": "Allegro, Media Expert, 3D shops; generic nozzles/PTFE cheap; K2 hotend/cutter proprietary.",
+      "support": "Seller/RMA plus wiki self-service.",
+      "community": "Creality forum/Cloud, r/Creality, K2-OpenKlipper, vanilla-Klipper ports.",
+      "sources": [
+        "https://www.mediaexpert.pl/creality/sprzedawcy_media-expert",
+        "https://github.com/grant0013/K2-OpenKlipper",
+        "https://github.com/CrealityOfficial/K2_Series_Klipper"
+      ]
+    },
+    "Anycubic": {
+      "parts_in_pl": "Official PL store; ACE Pro/hotend parts; thinner aftermarket.",
+      "support": "PL store + seller RMA; slow-response reports.",
+      "community": "r/Anycubic, Rinkhals (SSH/Mainsail), Discord.",
+      "sources": [
+        "https://pl.anycubic3d.com",
+        "https://github.com/Rinkhals-community/Rinkhals"
+      ]
+    },
+    "Elegoo": {
+      "parts_in_pl": "Amazon.pl official store, Allegro, 3Dpartnershop; nozzles, fans, PEI.",
+      "support": "Seller/RMA; slow-response reports.",
+      "community": "r/Elegoo, r/ElegooNeptune4, COSMOS, ElegooSlicer Discord.",
+      "sources": [
+        "https://www.amazon.pl/stores/ELEGOO/page/A07BA995-B9D2-407F-9E7F-838DF692E89E",
+        "https://github.com/OpenCentauri/cosmos"
+      ]
+    },
+    "QIDI": {
+      "parts_in_pl": "3DJake.pl and Warstwowo (Gdańsk, shop+service); thin aftermarket.",
+      "support": "Seller/RMA; QIDI claims 12 h response.",
+      "community": "r/QIDI, qidi-community, Q1Libre, Discord.",
+      "sources": [
+        "https://3djake.pl/qidi-tech/drukarki-3d-qidi-tech",
+        "https://warstwowo.pl",
+        "https://github.com/qidi-community"
+      ]
+    },
+    "Prusa": {
+      "parts_in_pl": "Prusa PL eshop, printed-part STLs, third-party bearings/nozzles.",
+      "support": "24/7 English chat, Polish email; 2-year EU warranty; factory repair in Prague.",
+      "community": "Printables, forum, GitHub, largest mod ecosystem.",
+      "sources": [
+        "https://www.prusa3d.com/pl",
+        "https://help.prusa3d.com/article/printer-repair-centers_805995",
+        "https://help.prusa3d.com/article/customer-support_2287"
+      ]
+    },
+    "Snapmaker": {
+      "parts_in_pl": "C3D EU store and Allegro; U1 toolheads/spares.",
+      "support": "Seller/RMA; Snapmaker tickets; C3D EU.",
+      "community": "Snapmaker forum, GitHub u1-klipper, paxx12 firmware.",
+      "sources": [
+        "https://center3dprint.com/en/snapmaker-en",
+        "https://github.com/paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware"
+      ]
+    }
+  },
+  "eu_pl": {
+    "warranty": "2-year statutory seller liability for non-conformity (art. 43c ustawy o prawach konsumenta); consumer chooses repair/replacement; seller must reply in 14 days. Gwarancja is voluntary and additional.",
+    "notes": [
+      "Right-to-repair Directive 2024/1799: deadline 31 Jul 2026; Poland had not transposed it by 27 Oct 2026 and got a Commission infringement letter on 25 Sep 2026; draft UC154 would add 12 months' liability after repair. Annex II categories exclude 3D printers.",
+      "FOSS vs warranty: Prusa voids warranty for unsupported mods; Anycubic says firmware changes void warranty; Bambu's Developer Mode is unsupported.",
+      "Energy: G11 2026 all-in 0.96–1.10 zł/kWh. A1 (95 W PLA) 10 h ≈ 0.95 kWh ≈ 0.9–1.05 zł; 24 h ≈ 2.2–2.5 zł; P1S/X1C (105 W) similar; U1 (151 W) 10 h ≈ 1.45–1.66 zł.",
+      "Availability: Bambu EU warehouse ships to PL in 1–3 days; Anycubic has a PL store; Prusa ships from Prague; QIDI via 3DJake/Warstwowo; Elegoo Amazon.pl/Allegro; Creality Allegro/Media Expert; Snapmaker C3D/Allegro."
+    ],
+    "sources": [
+      "https://prawakonsumenta.uokik.gov.pl/reklamacja/niezgodnosc/",
+      "https://kancelaria-ssw.pl/prawo-do-naprawy",
+      "https://eloee.com/en/right-to-repair",
+      "https://selectra.pl/cena-pradu/taryfy-pradu/taryfa-g11",
+      "https://wiki.bambulab.com/en/general/power-consumption",
+      "https://eu.store.bambulab.com/pl/policies/shipping-policy",
+      "https://sprylylabs.net/3d/p/snapmaker-u1"
+    ]
+  },
+  "summary": "Openness: Prusa > Snapmaker > Creality/Elegoo/QIDI > Anycubic > Bambu. All print offline; cloud is optional everywhere, but Bambu's authorisation layer complicates third-party automation and its slicer is in an unresolved AGPL dispute. Multi-material feeders are the 2025–26 failure cluster (AMS 2 Pro, CFS, ACE Pro, QIDI Box, U1 toolheads). Prusa alone combines open firmware, documented repairs and 24/7 support, though EU warranty repair ships to Prague. In Poland the seller's 2-year liability matters more than vendor warranty; right-to-repair is not yet transposed."
+}

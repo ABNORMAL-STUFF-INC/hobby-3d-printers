@@ -1,0 +1,795 @@
+[
+ {
+  "model": "Creality Ender-3 V3 SE",
+  "dataset_price_pln": 645,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-ender/23770-drukarka-3d-creality-ender-3-v3-se-6971636403623.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      645.0
+     ]
+    ],
+    "min": 645.0
+   }
+  ],
+  "min_seen": 645.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab A1 mini",
+  "dataset_price_pln": 812,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/167962216",
+    "names": [
+     "Bambu Lab A1 Mini (BML24564)"
+    ],
+    "prices": [
+     [
+      "low",
+      812.0
+     ]
+    ],
+    "min": 812.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24564-bambu-lab-a1-mini-drukarka-3d-6975337036173.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      812.0
+     ]
+    ],
+    "min": 812.0
+   }
+  ],
+  "min_seen": 812.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Elegoo Centauri Carbon",
+  "dataset_price_pln": 969,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/rodzaj-filamentu_pc",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-wi-fi",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://www.x-kom.pl/p/1342523-drukarka-3d-elegoo-centauri-carbon.html",
+    "names": [
+     "Elegoo Centauri Carbon"
+    ],
+    "prices": [
+     [
+      "offer",
+      1369.0
+     ]
+    ],
+    "min": 1369.0
+   }
+  ],
+  "min_seen": 1369.0,
+  "delta_pct": 41.3
+ },
+ {
+  "model": "Anycubic Kobra X",
+  "dataset_price_pln": 1049,
+  "checks": [
+   {
+    "url": "https://www.x-kom.pl/p/1581840-drukarka-3d-anycubic-kobra-x.html",
+    "names": [
+     "Anycubic Kobra X"
+    ],
+    "prices": [
+     [
+      "offer",
+      1049.0
+     ]
+    ],
+    "min": 1049.0
+   },
+   {
+    "url": "https://mediamarkt.pl/pl/product/_drukarka-3d-anycubic-kobra-x-1507002.html",
+    "names": [],
+    "prices": [
+     [
+      "regex",
+      1099.0
+     ]
+    ],
+    "min": 1099.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-anycubic/28185-drukarka-3d-anycubic-kobra-x-6974662353863.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1249.0
+     ]
+    ],
+    "min": 1249.0
+   }
+  ],
+  "min_seen": 1049.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab A1",
+  "dataset_price_pln": 1084,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/167962215",
+    "names": [],
+    "prices": [],
+    "min": null
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24892-bambu-lab-a1-drukarka-3d-6977252425360.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1084.0
+     ]
+    ],
+    "min": 1084.0
+   }
+  ],
+  "min_seen": 1084.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab A1 mini + AMS lite (Combo)",
+  "dataset_price_pln": 1266,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/167962222",
+    "names": [
+     "Bambu Lab A1 Mini Combo"
+    ],
+    "prices": [
+     [
+      "low",
+      1266.0
+     ]
+    ],
+    "min": 1266.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24565-drukarka-3d-bambu-lab-a1-mini-combo-6975337034162.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1266.0
+     ]
+    ],
+    "min": 1266.0
+   }
+  ],
+  "min_seen": 1266.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab A1 + AMS lite (Combo)",
+  "dataset_price_pln": 1538,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/186250205",
+    "names": [
+     "Drukarka 3D Bambu Lab A1 Combo (PF002A+SA005EU2)"
+    ],
+    "prices": [
+     [
+      "low",
+      1538.0
+     ]
+    ],
+    "min": 1538.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a1/24893-drukarka-3d-bambu-lab-a1-combo-6975337038801.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1538.0
+     ]
+    ],
+    "min": 1538.0
+   }
+  ],
+  "min_seen": 1538.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab A2L",
+  "dataset_price_pln": 1584,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/196895920",
+    "names": [
+     "Drukarka 3D Bambu lab A2L (PF005LEU)"
+    ],
+    "prices": [
+     [
+      "low",
+      1584.0
+     ]
+    ],
+    "min": 1584.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a2/28926-drukarka-3d-bambu-lab-a2l.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1584.0
+     ]
+    ],
+    "min": 1584.0
+   }
+  ],
+  "min_seen": 1584.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab P1S",
+  "dataset_price_pln": 1584,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/167962224",
+    "names": [],
+    "prices": [],
+    "min": null
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-p1/24027-bambu-lab-p1s-drukarka-3d-6975337033134.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1584.0
+     ]
+    ],
+    "min": 1584.0
+   },
+   {
+    "url": "https://x3dshop.com/produkt/drukarka-3d-bambu-lab-p1s/",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1269.1057
+     ]
+    ],
+    "min": 1269.1057
+   }
+  ],
+  "min_seen": 1269.1057,
+  "delta_pct": -19.9
+ },
+ {
+  "model": "Elegoo Centauri Carbon 2 Combo",
+  "dataset_price_pln": 1599,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-2-combo",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-elegoo-centauri/27686-drukarka-3d-elegoo-centauri-carbon-2-combo-6932704919965.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1729.0
+     ]
+    ],
+    "min": 1729.0
+   }
+  ],
+  "min_seen": 1729.0,
+  "delta_pct": 8.1
+ },
+ {
+  "model": "Anycubic Kobra S1 Combo (ACE Pro)",
+  "dataset_price_pln": 1699,
+  "checks": [
+   {
+    "url": "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-anycubic-kobra-s1-combo",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mediaexpert.pl/kompu"
+   }
+  ]
+ },
+ {
+  "model": "Anycubic Kobra S1 Combo (ACE 2 Pro)",
+  "dataset_price_pln": 1909,
+  "checks": [
+   {
+    "url": "https://pl.anycubic3d.com/products/kobra-s1-combo",
+    "names": [
+     "Anycubic Kobra S1 + ACE 2 Pro Combo",
+     "Anycubic Kobra S1 + ACE 2 Pro Combo"
+    ],
+    "prices": [
+     [
+      "regex",
+      909.0
+     ]
+    ],
+    "min": 909.0
+   }
+  ],
+  "min_seen": 909.0,
+  "delta_pct": -52.4
+ },
+ {
+  "model": "Bambu Lab A2L + AMS lite (Combo)",
+  "dataset_price_pln": 2037,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/196711769",
+    "names": [
+     "Drukarka 3D Bambu lab A2L Combo (A2LCOMBO)"
+    ],
+    "prices": [
+     [
+      "low",
+      2037.0
+     ]
+    ],
+    "min": 2037.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-a2/28927-drukarka-3d-bambu-lab-a2l-combo-6937285513403.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2037.0
+     ]
+    ],
+    "min": 2037.0
+   }
+  ],
+  "min_seen": 2037.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab P2S",
+  "dataset_price_pln": 2037,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/192692050",
+    "names": [
+     "Drukarka 3D Bambu Lab P2S (PF004UEU)"
+    ],
+    "prices": [
+     [
+      "low",
+      2519.0
+     ]
+    ],
+    "min": 2519.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2037.0
+     ]
+    ],
+    "min": 2037.0
+   }
+  ],
+  "min_seen": 2037.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab P1S + AMS (Combo)",
+  "dataset_price_pln": 2128,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/167962218",
+    "names": [
+     "Drukarka 3D Bambu Lab P1S Combo (P1SCOMBO)"
+    ],
+    "prices": [
+     [
+      "low",
+      2128.0
+     ]
+    ],
+    "min": 2128.0
+   },
+   {
+    "url": "https://x3dshop.com/produkt/drukarka-3d-bambu-lab-p1s-combo/",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      1730.0813
+     ]
+    ],
+    "min": 1730.0813
+   },
+   {
+    "url": "https://3dfl.pl/pl/p/Drukarka-3D-Bambu-Lab-P1S-Combo/316",
+    "names": [
+     null
+    ],
+    "prices": [
+     [
+      "offer",
+      2399.0
+     ]
+    ],
+    "min": 2399.0
+   }
+  ],
+  "min_seen": 1730.0813,
+  "delta_pct": -18.7
+ },
+ {
+  "model": "Creality K2 Combo",
+  "dataset_price_pln": 2139,
+  "checks": [
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/27130-drukarka-3d-creality-k2-combo.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2139.0
+     ]
+    ],
+    "min": 2139.0
+   },
+   {
+    "url": "https://www.x-kom.pl/p/1502208-drukarka-3d-creality-k2-combo.html",
+    "names": [
+     "CREALITY K2 Combo"
+    ],
+    "prices": [
+     [
+      "offer",
+      2139.0
+     ]
+    ],
+    "min": 2139.0
+   }
+  ],
+  "min_seen": 2139.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab X2D",
+  "dataset_price_pln": 2699,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/198497618",
+    "names": [
+     "Drukarka 3D Bambu lab X2D (PF004PEU)"
+    ],
+    "prices": [
+     [
+      "low",
+      2699.0
+     ]
+    ],
+    "min": 2699.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28618-bambu-lab-x2d-drukarka-3d-6937285511027.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2699.0
+     ]
+    ],
+    "min": 2699.0
+   },
+   {
+    "url": "https://www.x-kom.pl/p/1582109-drukarka-3d-bambu-lab-x2d.html",
+    "names": [
+     "Bambu Lab X2D"
+    ],
+    "prices": [
+     [
+      "offer",
+      2799.0
+     ]
+    ],
+    "min": 2799.0
+   }
+  ],
+  "min_seen": 2699.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab P2S Combo",
+  "dataset_price_pln": 2718,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/189836037",
+    "names": [
+     "Bambu Lab P2S Combo"
+    ],
+    "prices": [
+     [
+      "low",
+      2718.0
+     ]
+    ],
+    "min": 2718.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27425-bambu-lab-p2s-combo-drukarka-3d-6937285508423.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      2718.0
+     ]
+    ],
+    "min": 2718.0
+   }
+  ],
+  "min_seen": 2718.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "QIDI Q2 Combo",
+  "dataset_price_pln": 2737,
+  "checks": [
+   {
+    "url": "https://www.3djake.pl/qidi-tech/q2-combo",
+    "names": [
+     "QIDI Tech Q2 Combo, 1 szt."
+    ],
+    "prices": [
+     [
+      "offer",
+      2737.28
+     ]
+    ],
+    "min": 2737.28
+   }
+  ],
+  "min_seen": 2737.28,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "QIDI Plus4",
+  "dataset_price_pln": 2839,
+  "checks": [
+   {
+    "url": "https://www.morele.net/drukarka-3d-qidi-plus-4-600522196/",
+    "names": [
+     "Drukarka 3D Qidi Plus 4"
+    ],
+    "prices": [
+     [
+      "offer",
+      2839.99
+     ]
+    ],
+    "min": 2839.99
+   }
+  ],
+  "min_seen": 2839.99,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Snapmaker U1",
+  "dataset_price_pln": 3099,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/196001512",
+    "names": [
+     "Drukarka 3D Snapmaker U1"
+    ],
+    "prices": [
+     [
+      "low",
+      3099.0
+     ]
+    ],
+    "min": 3099.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-snapmaker/27305-snapmaker-u1-drukarka-3d.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3099.0
+     ]
+    ],
+    "min": 3099.0
+   }
+  ],
+  "min_seen": 3099.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Creality K2 Pro Combo",
+  "dataset_price_pln": 3289,
+  "checks": [
+   {
+    "url": "http://www.al.to/p/1502205-drukarka-3d-creality-k2-pro-combo.html",
+    "names": [
+     "CREALITY K2 Pro Combo"
+    ],
+    "prices": [
+     [
+      "offer",
+      3289.0
+     ]
+    ],
+    "min": 3289.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-creality-k/27132-drukarka-3d-creality-k2-pro-combo-6977726810272.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3349.0
+     ]
+    ],
+    "min": 3349.0
+   },
+   {
+    "url": "https://www.3djake.pl/drukarki-3d-i-akcesoria-od-creality/k2-pro-combo",
+    "names": [
+     "Creality K2 Pro Combo, 1 szt."
+    ],
+    "prices": [
+     [
+      "offer",
+      3510.0
+     ]
+    ],
+    "min": 3510.0
+   }
+  ],
+  "min_seen": 3289.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Bambu Lab X2D Combo",
+  "dataset_price_pln": 3699,
+  "checks": [
+   {
+    "url": "https://www.ceneo.pl/195429739",
+    "names": [
+     "Drukarka 3D Bambu lab X2D Combo (BML28619)"
+    ],
+    "prices": [
+     [
+      "low",
+      3699.0
+     ]
+    ],
+    "min": 3699.0
+   },
+   {
+    "url": "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28619-bambu-lab-x2d-combo-drukarka-3d-6937285508515.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      3699.0
+     ]
+    ],
+    "min": 3699.0
+   }
+  ],
+  "min_seen": 3699.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Prusa CORE One+ (Gen 2) - assembly kit",
+  "dataset_price_pln": 4549,
+  "checks": [
+   {
+    "url": "https://prusa3d.com/pl/p/core-one-plus",
+    "names": [
+     "Prusa CORE One+ (Gen 2)",
+     "Prusa CORE One+ (Gen 2) Assembly kit"
+    ],
+    "prices": [
+     [
+      "offer",
+      5799.0
+     ],
+     [
+      "offer",
+      4549.0
+     ]
+    ],
+    "min": 4549.0
+   },
+   {
+    "url": "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+    "names": [
+     "Prusa CORE One+ (Gen 2) Assembly kit"
+    ],
+    "prices": [
+     [
+      "meta",
+      4549.0
+     ]
+    ],
+    "min": 4549.0
+   },
+   {
+    "url": "https://global3d.pl/pl/drukarki-3d-prusa/996-drukarka-3d-prusa-core-one-w-zestawie-do-montazu.html",
+    "names": [],
+    "prices": [
+     [
+      "meta",
+      4594.05
+     ]
+    ],
+    "min": 4594.05
+   }
+  ],
+  "min_seen": 4549.0,
+  "delta_pct": 0.0
+ },
+ {
+  "model": "Prusa CORE One+ (Gen 2) - assembled",
+  "dataset_price_pln": 5799,
+  "checks": [
+   {
+    "url": "https://prusa3d.com/pl/p/core-one-plus",
+    "names": [
+     "Prusa CORE One+ (Gen 2)",
+     "Prusa CORE One+ (Gen 2) Assembly kit"
+    ],
+    "prices": [
+     [
+      "offer",
+      5799.0
+     ],
+     [
+      "offer",
+      4549.0
+     ]
+    ],
+    "min": 4549.0
+   },
+   {
+    "url": "https://www.prusa3d.com/pl/produkt/prusa-core-one/",
+    "names": [
+     "Prusa CORE One+ (Gen 2)"
+    ],
+    "prices": [
+     [
+      "meta",
+      5799.0
+     ]
+    ],
+    "min": 5799.0
+   }
+  ],
+  "min_seen": 4549.0,
+  "delta_pct": -21.6
+ }
+]

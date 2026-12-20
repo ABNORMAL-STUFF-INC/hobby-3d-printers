@@ -1,0 +1,86 @@
+{
+ "rules": [
+  {
+   "rule": "price <= 5000 PLN",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "every model has a price",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "every model has a build volume",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "build volume plausible (2-120 L)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": ">=2 supporting source URLs per model",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "price has a source URL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "FOSS score present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "FOSS score within 1-5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "maintenance level present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "maintenance level in {low,medium,high}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "community verdict present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "ratings within 0-5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "price/litre within 3x of median",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "brand recognised",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "A1 family not marked enclosed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "rule": "re-checked price within 15% of dataset (reviewed outliers excepted)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "failed": 0,
+ "checked_models": 24
+}

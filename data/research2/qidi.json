@@ -1,0 +1,697 @@
+[
+ {
+  "model": "QIDI Q2C",
+  "brand": "QIDI Tech",
+  "price_pln": 1679,
+  "price_url": [
+   "https://botland.com.pl/drukarki-3d-qidi/29376-drukarka-3d-qidi-q2c.html",
+   "https://warstwowo.pl/produkt/drukarka-3d-qidi-q2c"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "Botland.pl",
+  "in_stock_pl": true,
+  "specs": {
+   "build_mm": [270, 270, 256],
+   "kinematics": "CoreXY (1.5GT belts, X linear rail, two independent Z lead screws)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box optional: 4 slots, expandable to 4 boxes / 16 materials, dries filament to 65 °C while printing, NFC/RFID; not included at this price",
+   "camera": false,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 16.9,
+   "power_w": 350,
+   "connectivity": "Wi-Fi 2.4 GHz, Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "4.3\" colour touchscreen 480x272",
+   "chamber_heating": "none (passive enclosed chamber, no active heater; QIDI says it cannot be retrofitted)"
+  },
+  "foss": {
+   "score": 4,
+   "klipper_or_firmware": "Klipper, Moonraker and Fluidd as shipped (Debian Linux, SSH open with the well-known mks/makerbase login). QIDI's QIDITECH/QIDI_Q2 GPL-3.0 repo covers Q2 and Q2C configs (a merged PR updates gcode_macro.cfg 'for Q2/Q2C with QiDi Box') and QIDI Studio, OrcaSlicer and PrusaSlicer all work. Caveat: the repo is still at Q2_V1.1.0 while printers ship 01.01.03.02, contains no Klipper src/ tree, and newer QIDI Box modules are compiled .so only - issue QIDI_Q2#1 (open since Jan 2026, with binary-level evidence added Nov 2026) asks for the source. Scored the same as the existing Q2 Combo entry for consistency; GPL compliance is unresolved.",
+   "cloud_lockin": "No account needed locally: Fluidd web UI + documented Moonraker API, QIDI Studio connects by IP. The QIDI Link app/cloud is optional (Aliyun in China, AWS elsewhere) and 'LAN Only Mode' disconnects the printer from the cloud entirely.",
+   "repairability_openness": "Good. QIDI sells individual spares down to mainboards and eMMC modules, the wiki Q2 pages cover the same hardware, and the hotend is a standard bimetal unit. Fewer parts to fail than a Q2 (no camera, filter or chamber heater). The QIDI Box, if added, is the weak module.",
+   "notes": "Cheapest way into the Q2 platform. Same mechanics, hotend, bed and load-cell probe as the Q2; the saving buys you no chamber heater, no AI camera and no 3-in-1 filter. Default SSH password should be changed immediately on a networked printer.",
+   "sources": [
+    "https://github.com/QIDITECH/QIDI_Q2",
+    "https://github.com/QIDITECH/QIDI_Q2/issues/1",
+    "https://www.reddit.com/r/QidiTech3D/comments/1s7bw79/a_review_the_qidi_q2c_in_practical_testing",
+    "https://printer-hub.com/posts/qidi-q2-vs-q2c"
+   ]
+  },
+  "consensus": {
+   "verdict": "The Q2C is the Q2 with the chamber heater, camera and filter taken out. 3DPrinterWorld (Sep 2026) calls it the pick for enclosed single-colour PLA/PETG and warns 'long-term reliability remains uncertain'; a detailed owner test on r/QidiTech3D (about five months of use) reported 'excellent results' and said it leaves the similarly priced Elegoo Centauri Carbon behind. Tom's Hardware's praise for the Q2's print quality applies to the shared platform, and owners on r/QidiTech3D are blunt about the trade-off: skip Q2C if you plan ABS/ASA, because chamber heating is what makes those materials reliable.",
+   "strengths": [
+    "270x270x256 mm enclosed CoreXY at a 1679 zl entry price - more volume than most enclosed rivals",
+    "370 °C bimetal hardened-steel nozzle and 120 °C bed, load-cell nozzle probing with zero offset",
+    "600 mm/s, 20 000 mm/s^2, input shaping, 1.5GT belts and X linear rail - same motion hardware as Q2",
+    "MET/NRTL safety certification, dual temperature monitoring, PTC overheat protection",
+    "Quieter and simpler than the heated Q2: no chamber heater fan, no filter, fewer failure points",
+    "QIDI Box-ready if you add multicolour later"
+   ],
+   "complaints": [
+    "No active chamber heating: large ABS/ASA parts warp or delaminate depending on room draughts, and QIDI does not officially support retrofitting the Q2 heater",
+    "No camera and no AI failure detection; camera is an optional add-on and still lacks AI",
+    "No air filter in the box (optional) - a real issue for ABS/ASA in living space",
+    "Stock QIDI Studio profiles are tuned aggressively; expect PETG overhang artifacts until you slow bridges/overhangs",
+    "Only a partial LED strip at the front - owners describe the chamber as dim",
+    "Paucity of independent long-term tests (mostly one detailed owner review and research-based coverage); reliability after a year is unproven",
+    "Advertised 600 mm/s is travel speed; real printing is 150-300 mm/s"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sources": [
+    "https://www.3dprinterworld.com/qidi-q2c-review",
+    "https://www.reddit.com/r/QidiTech3D/comments/1s7bw79/a_review_the_qidi_q2c_in_practical_testing",
+    "https://www.reddit.com/r/QidiTech3D/comments/1r7c3i3/q2_vs_q2c",
+    "https://printer-hub.com/posts/qidi-q2-vs-q2c",
+    "https://botland.com.pl/drukarki-3d-qidi/29376-drukarka-3d-qidi-q2c.html"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "Heat creep / PLA and PETG clogs when printing with the door closed and a hot bed - vent the top and door for PLA/PETG/TPU",
+    "Jam after a filament change when the nozzle is not purged clean: leftover plastic dries in the hotend",
+    "Auto-leveling errors when the bed catches the Z-axis fixtures or the nozzle/plate is dirty",
+    "Load-cell Z-offset drift from a dirty nozzle tip; first layer moves after a run of prints",
+    "Weak stock PETG profiles produce overhang under-extrusion - lower overhang speed or retune Pressure Advance",
+    "Filament tangle/runout detection only partial without the QIDI Box"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional)",
+    "Double-sided textured PEI plate",
+    "Silicone nozzle wiper",
+    "PTFE tube and quick-fitting connector",
+    "Hotend fan and heater (4-pin PWM with RPM feedback)",
+    "Belts and X linear rail lubrication"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-q2-known-issues",
+    "https://www.reddit.com/r/QidiTech3D/comments/1tw1fp7/clogfeeding_issue",
+    "https://www.reddit.com/r/QidiTech3D/comments/1s7bw79/a_review_the_qidi_q2c_in_practical_testing",
+    "https://www.3dprinterworld.com/qidi-q2c-review"
+   ]
+  },
+  "notes": "1679 zl at Botland (in stock, free delivery, 24-month PL warranty); warstwowo lists 1499 zl but shows 'Niedostepny' on 20 Dec 2026. That is 326 zl below the Q2 single at warstwowo (2005 zl) - the Q2 adds a 65 °C chamber, a 1080p AI camera and the 3-in-1 filter for that difference, so the Q2C only makes sense if the budget is hard-capped or you print PLA/PETG only. No camera/filter/Box in the box; the QIDI Q2C Combo is the Box bundle. Consensus and maintenance are specific to the Q2C except where the shared Q2 platform is noted."
+ },
+ {
+  "model": "QIDI Q2C Combo",
+  "brand": "QIDI Tech",
+  "price_pln": 2299,
+  "price_url": [
+   "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-qidi-q2c-combo-wi-fi-lan",
+   "https://www.komputronik.pl/product/1036423/drukarka-3d-qidi-q2c-combo.html",
+   "https://www.neonet.pl/p/1589581-drukarka-3d-qidi-q2c-combo.html",
+   "https://warstwowo.pl/produkt/drukarka-3d-qidi-q2c-combo-z-qidi-box"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "Media Expert",
+  "in_stock_pl": true,
+  "specs": {
+   "build_mm": [270, 270, 256],
+   "kinematics": "CoreXY (1.5GT belts, X linear rail, two independent Z lead screws)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box included: 4 slots, expandable to 4 boxes / 16 materials, dries filament to 65 °C while printing, NFC/RFID, tangle/clog/runout sensors, auto spool change",
+   "camera": false,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 16.9,
+   "power_w": 350,
+   "connectivity": "Wi-Fi 2.4 GHz, Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "4.3\" colour touchscreen 480x272",
+   "chamber_heating": "none (passive enclosed chamber, no active heater)"
+  },
+  "foss": {
+   "score": 4,
+   "klipper_or_firmware": "Same stack as the Q2C: Klipper/Moonraker/Fluidd on Debian, SSH open (mks/makerbase), QIDITECH/QIDI_Q2 GPL-3.0 configs for Q2/Q2C. Same caveats: repo frozen at Q2_V1.1.0, no Klipper src/, newer Box modules closed (.so), QIDI_Q2#1 still open. The QIDI Box source that briefly appeared was reportedly pulled from GitHub after release (per a beta tester, as noted for the Q2 Combo entry).",
+   "cloud_lockin": "Local-first: Fluidd + Moonraker API, QIDI Studio by IP, OrcaSlicer/PrusaSlicer. QIDI Link cloud optional; LAN Only Mode cuts it. QIDI Studio is a Bambu-Studio-derived slicer.",
+   "repairability_openness": "Printer side good (spares to mainboard level, wiki). QIDI Box is the weak point: >30 screws to reach its PTFE path and gear train, and feed failures are the most common complaint.",
+   "notes": "Scored like the Q2/Q2C for firmware; Box adds hardware complexity without open firmware.",
+   "sources": [
+    "https://github.com/QIDITECH/QIDI_Q2",
+    "https://github.com/QIDITECH/QIDI_Q2/issues/1",
+    "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+    "https://wiki.qidi3d.com/en/Q2/wifi"
+   ]
+  },
+  "consensus": {
+   "verdict": "Q2C platform plus one QIDI Box in a factory package. The printer half inherits the Q2C verdict (excellent enclosed PLA/PETG machine, no chamber heat, no camera/filter). The Box half inherits the Q2 Combo verdict: Tom's Hardware concluded 'skip the box' after repeated jams and 2-3 minute colour changes, and 2026 owners say the revised Q2-specific Box is better but still finicky. Buy it only if multicolour is a genuine requirement; otherwise the Q2C single plus a separate dryer is the safer spend.",
+   "strengths": [
+    "Q2C printer: 270x270x256 mm enclosed CoreXY, 370 °C nozzle, 120 °C bed, load-cell probing, MET certified",
+    "Box included: 4 colours, expandable to 16, active 65 °C drying during printing, NFC/RFID, auto spool change",
+    "Single factory package - cheaper and simpler than buying Q2C and Box separately",
+    "Same Klipper/Fluidd local-first ecosystem; OrcaSlicer and PrusaSlicer supported",
+    "Quiet, compact 16.9 kg footprint compared with the heated-chamber Q2 Combo"
+   ],
+   "complaints": [
+    "QIDI Box feed path is the weak link: PTFE friction, 90-degree bend into the extruder, load/unload jams (QDE_004_008 class), gear-train access needs ~30 screws",
+    "Slow, wasteful purges and 2-3 minute colour changes; Tom's Hardware could not complete multicolour prints on the Q2 Combo",
+    "Touchscreen/door interference and Box clatter on the shared Q2 platform",
+    "No chamber heater, no AI camera and no air filter at a price above the Q2 single",
+    "Heat creep / clogging on PLA or PETG with the lid closed",
+    "Box drying stops at 65 °C - not enough for nylon/PA-CF; no jam detection without the Box fitted"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+    "https://www.reddit.com/r/QidiTech3D/comments/1pioasq/some_box_issues_seem_to_have_been_addressed_with",
+    "https://www.reddit.com/r/QidiTech3D/comments/1tdcv94/is_the_q2_still_worth_it_now_concerns_about_qidi",
+    "https://www.3dprinterworld.com/qidi-q2c-review",
+    "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-qidi-q2c-combo-wi-fi-lan"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "QIDI Box load/unload failures from PTFE kinks, hub debris or wrong tube length; tangle false triggers",
+    "Box gear-train jams; access needs ~30 screws",
+    "Nozzle clogs / heat creep on PLA-PETG with the chamber closed",
+    "Nozzle wipe and load-cell offset drift from a dirty nozzle tip",
+    "Weak stock profiles - PETG overhang artifacts until slowdown/tuning",
+    "Box RFID/NFC misreads with third-party or cardboard spools"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional)",
+    "PTFE tubes for QIDI Box and hub",
+    "QIDI Box feed gears / hub",
+    "Silicone nozzle wiper",
+    "Double-sided textured PEI plate",
+    "Hotend fan and heater"
+   ],
+   "sources": [
+    "https://www.reddit.com/r/QidiTech3D/comments/1tkuj4x/qidi_box_loadunload_failure",
+    "https://www.reddit.com/r/QidiTech3D/comments/1tdcv94/is_the_q2_still_worth_it_now_concerns_about_qidi",
+    "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+    "https://printer-hub.com/posts/qidi-q2-known-issues"
+   ]
+  },
+  "notes": "Consensus strengths/complaints for the printer are reused from the Q2C entry (same printer); Box items are reused from the existing QIDI Q2 Combo entry in data/printers.json - both are flagged in the source lists. Price: Media Expert 2299 zl, listed as shipping in 48 h; Komputronik and Neonet also 2299 zl. warstwowo lists 2000 zl but is 'Niedostepny'. The task brief mentioned ~2199 zl; no in-stock listing at 2199 was found on 20 Dec 2026 - Botland does not carry the Q2C Combo. Media Expert's spec table claims a camera ('Tak') while Botland and warstwowo list the factory package as Q2C + one QIDI Box only, with the camera optional and without AI - confirm with the seller before ordering. Still no active chamber heating at 2299 zl. It undercuts the Q2 Combo (2737 zl at 3DJake) by 438 zl, but the Q2 Combo has the 65 °C chamber, 1080p AI camera and 3-in-1 filter - the Q2C Combo's only advantages are price and an included Box. Media Expert 2299 (in stock, 48 h), Komputronik/Neonet 2299; 3DJake does not carry the Q2C."
+ },
+ {
+  "model": "QIDI Q2",
+  "brand": "QIDI Tech",
+  "price_pln": 2005,
+  "price_url": [
+   "https://warstwowo.pl/produkt/drukarka-3d-qidi-q2",
+   "https://botland.com.pl/drukarki-3d-qidi/29377-drukarka-3d-qidi-q2.html",
+   "https://3djake.pl/qidi-tech/q2"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "warstwowo.pl",
+  "in_stock_pl": true,
+  "specs": {
+   "build_mm": [270, 270, 256],
+   "kinematics": "CoreXY (1.5GT belts, X linear rail, two independent Z lead screws)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box optional: 4 slots, expandable to 4 boxes / 16 materials; not included at this price (the Q2 Combo bundles it)",
+   "camera": true,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 18.1,
+   "power_w": 350,
+   "connectivity": "Wi-Fi 2.4 GHz, Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "4.3\" colour touchscreen 480x272",
+   "chamber_heating": "active PTC (2nd gen), up to 65 °C, 280 W heater, closed-loop circulation fan"
+  },
+  "foss": {
+   "score": 4,
+   "klipper_or_firmware": "Klipper, Moonraker and Fluidd as shipped; QIDITECH/QIDI_Q2 GPL-3.0 repo (created Jan 2026) carries configs, fluidd and klippy plus per-version firmware packages. SSH open (mks/makerbase). Caveats: repo stuck at Q2_V1.1.0 vs 01.01.03.02 on new machines, no Klipper src/ tree, and newer Box modules closed - QIDI_Q2#1 open since Jan 2026. Community mainline port: MisterSheikh/Qidi_Q2_Mainline_Klipper.",
+   "cloud_lockin": "Local-first: Fluidd + Moonraker API, QIDI Studio by IP, OrcaSlicer/PrusaSlicer. QIDI Link app/cloud optional; LAN Only Mode disconnects the cloud.",
+   "repairability_openness": "Good: spares down to mainboards/eMMC, wiki Q2 pages for maintenance, bimetal hotend as a standard unit, 3-in-1 filter and 1080p camera are Q2-specific parts that QIDI stocks. Box (optional) is the weak module.",
+   "notes": "Same firmware picture as the existing Q2 Combo entry; the open issue about missing Klipper source is noted there as a caveat and is unresolved as of Dec 2026.",
+   "sources": [
+    "https://github.com/QIDITECH/QIDI_Q2",
+    "https://github.com/QIDITECH/QIDI_Q2/issues/1",
+    "https://github.com/MisterSheikh/Qidi_Q2_Mainline_Klipper",
+    "https://simplyprint.io/compatibility/qidi-q2"
+   ]
+  },
+  "consensus": {
+   "verdict": "Same printer Tom's Hardware and TechRadar reviewed: Tom's called it 'a fine printer that performed exceptionally well on high temperature filaments' and TechRadar found it ran for months without issues as a single-filament machine. This is the trim to buy if you want the 65 °C chamber and the 1080p AI camera but no multicolour. At 2005 zl it costs only 326 zl more than the Q2C (1679 zl) while adding the heater, camera and 3-in-1 HEPA/carbon filter - the best value in the 270 mm class for ABS/ASA/PA.",
+   "strengths": [
+    "370 °C bimetal hardened-steel nozzle, 120 °C bed and active 65 °C chamber - PAHT, PA6/11/12, PC, PPS, ABS, ASA",
+    "3-in-1 filtration (G3 + HEPA H12 + coconut-shell carbon) and 1080p AI camera with timelapse",
+    "Load-cell nozzle probing gives perfect first layers with zero offset",
+    "600 mm/s, 20 000 mm/s^2, input shaping, 1.5GT belts, X linear rail, dual independent Z screws",
+    "Power-loss recovery, 32 GB eMMC, MET/IECEE CB safety certification, multi-sensor chamber control",
+    "Quiet-ish workhorse with QIDI Box compatibility (65 °C Box doubles as a dryer)"
+   ],
+   "complaints": [
+    "Heat creep / clogs when printing PLA or PETG with the chamber hot and lid closed - vent it",
+    "Stock QIDI Studio profiles too aggressive: PETG overhang artifacts, ghosting, inconsistent flow until retuned",
+    "Nozzle jam after filament change if not purged clean; bimetal nozzle is a wear part",
+    "Shop add-on QIDI Box unreliable (Tom's Hardware: 'skip the box')",
+    "Touchscreen physically interferes with the door on some units; stock filament list can disagree with the slicer",
+    "600 mm/s is travel speed; usable printing 150-300 mm/s"
+   ],
+   "rating": 5.0,
+   "rating_count": 2,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+    "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+    "https://www.3dprinterworld.com/qidi-q2c-review",
+    "https://printer-hub.com/posts/qidi-q2-known-issues",
+    "https://botland.com.pl/drukarki-3d-qidi/29377-drukarka-3d-qidi-q2.html"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "Heat creep / clogs printing PLA, PETG or soft TPU in the heated chamber - vent the lid, keep chamber heating off",
+    "Jam after filament change: leftover plastic dries and blocks the nozzle; disassemble the front extruder cover to clean",
+    "Auto-leveling error when the bed catches the Z-axis fixtures, or when the nozzle/plate is dirty",
+    "Load-cell first-layer drift from a worn silicone wiper / dirty nozzle",
+    "Weak factory PETG profile - slow overhangs or retune Pressure Advance",
+    "Firmware updates must be applied in order; higher versions cannot be downgraded, and version 01.01.03.02 source is unpublished"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional)",
+    "Silicone nozzle wiper",
+    "3-in-1 filter cartridge (G3 + HEPA H12 + carbon)",
+    "PEI dual-sided plate",
+    "PTFE tube and quick-fitting connector",
+    "Hotend fan and heater",
+    "Chamber circulation fan"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-q2-known-issues",
+    "https://www.reddit.com/r/QIDI/comments/1r8mt52/q2_clogging_issue",
+    "https://www.reddit.com/r/QidiTech3D/comments/1njp4gy/q2_nozzle_clog_help_needed",
+    "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review"
+   ]
+  },
+  "notes": "Consensus and maintenance are reused from the existing QIDI Q2 Combo entry with the QIDI Box parts removed, at the task's instruction for single vs Combo variants; Box-specific complaints are the only difference. Prices: warstwowo 2005 zl in stock; Botland 2199 zl but dispatch 29 Jan 2027 (preorder, effectively out of stock); 3DJake 2051.82 zl with free delivery to 10 Feb. The 2005 zl listing is the only in-stock price found. QIDI has superseded Q2/Q2C with Plus 5 in its own line-up but the Q2 remains the cheapest way into a 65 °C chamber in this size class."
+ },
+ {
+  "model": "QIDI Plus 5",
+  "brand": "QIDI Tech",
+  "price_pln": 3194.26,
+  "price_url": [
+   "https://3djake.pl/qidi-tech/plus5",
+   "https://botland.com.pl/drukarki-3d-qidi/30230-drukarka-3d-qidi-plus-5-0627179881997.html",
+   "https://warstwowo.pl/produkt/drukarka-3d-qidi-plus5"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "3DJake.pl",
+  "in_stock_pl": false,
+  "specs": {
+   "build_mm": [320, 320, 300],
+   "kinematics": "CoreXY (1.5GT belts 9 mm wide, X linear rail, 10 mm Y linear shafts, two independent Z lead screws on 10 mm shafts)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box optional: 4 slots, up to 16 colours with 4 boxes, 65 °C drying; not included (Plus 5 Combo bundles it)",
+   "camera": true,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 29.0,
+   "power_w": 1200,
+   "connectivity": "Wi-Fi 2.4/5 GHz, Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "4\" colour touchscreen 800x480",
+   "chamber_heating": "active PTC, up to 65 °C (550 W heater)"
+  },
+  "foss": {
+   "score": 2,
+   "klipper_or_firmware": "Klipper, Moonraker and Fluidd as shipped, local-first and accessible (SSH, OrcaSlicer/PrusaSlicer, Ethernet/Wi-Fi). But QIDI publishes no source for the Plus5 at all: there is no QIDI_PLUS5 repository, and QIDITECH/klipper#19 (opened 27 Sep 2026, still unanswered on 12 Dec 2026) asks for the Klipper/Moonraker source for the shipped builds while QIDI publishes such repos for Q1 Pro, Plus4, Q2 and Max4. GPL-3.0 requires that source; the printer therefore behaves like an open Klipper machine but is currently out of compliance. Scored below the QIDI brand baseline for that reason.",
+   "cloud_lockin": "Local-first: Fluidd + Moonraker API, QIDI Studio connects by IP; QIDI Link cloud/app optional and LAN-only mode exists. The ownership problem here is published source, not cloud lock-in.",
+   "repairability_openness": "Moderate-high on hardware: QIDI wiki Plus5 pages, front-accessible hotend/nozzle, serviceable fans/heaters/PSU, spares via QIDI and 3DJake. The Printer Review notes a 1-year warranty that excludes hot ends, nozzles, extruder, belts and build plate, and 14-day returns.",
+   "notes": "Weakest FOSS position of the current QIDI line-up despite running open-source Klipper: the software is open in behaviour, not in published source. Watch QIDITECH/klipper#19.",
+   "sources": [
+    "https://github.com/QIDITECH/klipper/issues/19",
+    "https://github.com/QIDITECH",
+    "https://theprinterreview.com/reviews/qidi-plus5-review",
+    "https://printer-hub.com/posts/qidi-plus5-known-issues"
+   ]
+  },
+  "consensus": {
+   "verdict": "Tom's Hardware headline: 'The best one yet' - great for large high-temperature prints, HEPA filtration, almost no setup, heated chamber, polished hardware and software; printer-hub records a 4.5/5 Editor's Choice. The Printer Review (Dec 2026) scores it 7.9/10 as the best value for engineering filament, docking it for a warranty that excludes wear parts and for QIDI not saying what firmware it runs. Tom's main reservation is unchanged: the optional QIDI Box still does not swap colours reliably, so in practice this is a single-colour machine for practical parts.",
+   "strengths": [
+    "320x320x300 mm build volume - 18% more than Plus4 in a smaller footprint (500x488x558 mm)",
+    "550 W active chamber to 65 °C plus 370 °C nozzle and 120 °C bed - ABS, ASA, PA, PC, CF/GF composites",
+    "3-in-1 filtration (G3 + HEPA H12 + coconut-shell carbon), 1080p AI camera, load-cell probing",
+    "40 mm^3/s hotend flow, hardened 8.9:1 direct extruder, filament cutter, power-loss recovery",
+    "Genuinely local: Fluidd/Moonraker, Ethernet, 2.4/5 GHz Wi-Fi, OrcaSlicer/PrusaSlicer, no account required",
+    "Quiet, rigid, little assembly; 3DJake owners rate it 5.0/5"
+   ],
+   "complaints": [
+    "Rear filament loading is awkward and space-hungry; 29 kg needs a sturdy bench with access behind",
+    "Optional QIDI Box still unreliable (Tom's: 'still doesn't work' reliably), long purges, no purge-waste figure published",
+    "PLA/PETG/TPU heat creep and jams if printed with the lid closed - QIDI itself says slide the top glass back and open the door",
+    "No jam detection without the QIDI Box; a heat-creep jam can waste a whole night",
+    "Firmware source unpublished (klipper#19), warranty excludes hotend/nozzles/belts, 14-day returns",
+    "Occasional QDE_002_002 fan errors, uneven beds, firmware-recovery episodes reported by owners",
+    "Box drying only reaches 65 °C - not enough for PA-CF/nylon"
+   ],
+   "rating": 5.0,
+   "rating_count": 2,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+    "https://theprinterreview.com/reviews/qidi-plus5-review",
+    "https://www.3dprinterworld.com/qidi-plus5-review",
+    "https://printer-hub.com/posts/qidi-plus5-known-issues",
+    "https://3djake.pl/qidi-tech/plus5"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "PLA/PETG/TPU heat creep: filament softens in the extruder with the lid closed; vent the top glass and door",
+    "QIDI Box feed failures - filament does not reach the extruder, 90-degree bends, kinked PTFE, false runout at the hub",
+    "Long purges (around 200 mm) and colour bleed on contrast transitions unless purge volume is raised",
+    "Bed unevenness / first-layer variation reported on some units; re-mesh and clean the plate",
+    "QDE_002_002 fan error and firmware-recovery episodes; update via USB if OTA fails",
+    "Chamber heater and filtration fans are wear items; 550 W PTC draws ~500 W on ABS",
+    "Rear loading means the spool and PTFE path are hard to reach for clearing jams"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional; Plus4/Max4 nozzles are not interchangeable)",
+    "PTFE tubes and filament cutter blade",
+    "Hotend fan and heater",
+    "Chamber heater / circulation fan",
+    "3-in-1 filter cartridge",
+    "PEI plate",
+    "QIDI Box feed gears and hub (if Box fitted)"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-plus5-known-issues",
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+    "https://www.3dprinterworld.com/qidi-plus5-review",
+    "https://3dwork.io/en/qidi-plus-5-review/"
+   ]
+  },
+  "notes": "Price: 3DJake 3194.26 zl (Box.com/3DJake, 0 in stock, delivery 15 Jan); Botland 3390 zl with dispatch 29 Jan 2027 (preorder); warstwowo 3695 zl. Cheapest verifiable price used, but nothing is in stock in PL on 20 Dec 2026. Filtration, camera, cutter and 1200 W rating (150 W + 550 W chamber + 500 W bed) are from Botland's spec table; power_w is the sum of rated circuits, not measured draw (The Printer Review measures ~190 W PLA / ~500 W ABS). No independent noise figure in dB was published for this model (printer-hub gives only qualitative noise notes for the Q1 Pro/Q2 family), so noise_db is null."
+ },
+ {
+  "model": "QIDI Plus 5 Combo",
+  "brand": "QIDI Tech",
+  "price_pln": 3879.72,
+  "price_url": [
+   "https://3djake.pl/qidi-tech/plus5-combo",
+   "https://botland.com.pl/drukarki-3d-qidi/30231-drukarka-3d-qidi-plus-5-combo.html",
+   "https://warstwowo.pl/produkt/drukarka-3d-qidi-plus5-combo-z-qidi-box"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "3DJake.pl",
+  "in_stock_pl": false,
+  "specs": {
+   "build_mm": [320, 320, 300],
+   "kinematics": "CoreXY (1.5GT belts 9 mm wide, X linear rail, 10 mm Y linear shafts, two independent Z lead screws on 10 mm shafts)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box included: 4 slots, expandable to 4 boxes / 16 colours, dries filament to 65 °C while printing, auto spool change, NFC/RFID",
+   "camera": true,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 29.0,
+   "power_w": 1200,
+   "connectivity": "Wi-Fi 2.4/5 GHz, Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "4\" colour touchscreen 800x480",
+   "chamber_heating": "active PTC, up to 65 °C (550 W heater)"
+  },
+  "foss": {
+   "score": 2,
+   "klipper_or_firmware": "Same as Plus 5: Klipper/Moonraker/Fluidd shipped and locally accessible, but no published source for the printer (QIDITECH/klipper#19 open since 27 Sep 2026) and the QIDI Box side remains closed; Box firmware/source is not released.",
+   "cloud_lockin": "Local-first (Fluidd, QIDI Studio by IP, OrcaSlicer). Cloud optional.",
+   "repairability_openness": "Same printer repairability as Plus 5 plus the QIDI Box, whose 4-slot feeder/dryer is the weak module (feed path and hub).",
+   "notes": "Combo adds no source disclosures; the Box is the least documented part of the package.",
+   "sources": [
+    "https://github.com/QIDITECH/klipper/issues/19",
+    "https://printer-hub.com/posts/qidi-plus5-known-issues",
+    "https://3djake.pl/qidi-tech/plus5-combo"
+   ]
+  },
+  "consensus": {
+   "verdict": "Plus 5 plus one QIDI Box. The printer verdict is reused from Plus 5 (Tom's Hardware 'The best one yet', 4.5/5 Editor's Choice; The Printer Review 7.9/10). The Box part is the unresolved problem Tom's flagged on the Plus5 review - multicolour still needs the Box and it still swaps unreliably, with long purges. Choose the Combo only for automatic spool change/colour as a hard requirement; it is the same recommendation as the Plus 5 base.",
+   "strengths": [
+    "Everything in the Plus 5: 320x320x300 mm, 65 °C chamber, 370 °C nozzle, 120 °C bed, HEPA/carbon filtration, 1080p AI camera",
+    "QIDI Box included: 4 colours, up to 16 with 4 boxes, active 65 °C drying during print, auto spool change",
+    "Factory bundle is cheaper than printer + separate Box",
+    "Klipper/Fluidd local control, Ethernet, dual-band Wi-Fi; 3DJake rating 4.7/5",
+    "Combo also supports a Polar Cooler connection (sold separately) for closed-lid PLA work"
+   ],
+   "complaints": [
+    "QIDI Box feeding failures, kinked PTFE, false runout, purge waste and 2-3 minute colour changes - the reason Tom's said the Box 'still doesn't work'",
+    "Rear loading is awkward; 29 kg plus the Box needs substantial bench and rear clearance",
+    "No jam detection without the Box, but the Box itself is the least reliable subsystem",
+    "PLA/PETG heat creep with the lid closed",
+    "No firmware source; warranty excludes hotend/nozzles/belts"
+   ],
+   "rating": 4.7,
+   "rating_count": 3,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+    "https://www.3dprinterworld.com/qidi-plus5-review",
+    "https://theprinterreview.com/reviews/qidi-plus5-review",
+    "https://3djake.pl/qidi-tech/plus5-combo",
+    "https://printer-hub.com/posts/qidi-plus5-known-issues"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "QIDI Box feed failures, kinked PTFE, false runout at the hub, colour bleed on contrast transitions",
+    "Box drying stops at 65 °C - insufficient for nylon/PA-CF",
+    "PLA/PETG/TPU heat creep with the lid closed",
+    "Long purges and 2-3 minute colour changes; raise purge volume manually",
+    "Firmware/Box module errors (QDC class) after updates; USB recovery",
+    "Chamber heater, filtration and Box fans are wear items"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional)",
+    "PTFE tubes, filament cutter blade, Box feed gears/hub",
+    "3-in-1 filter cartridge",
+    "Hotend/chamber fans and heater",
+    "PEI plate"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-plus5-known-issues",
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+    "https://3djake.pl/qidi-tech/plus5-combo"
+   ]
+  },
+  "notes": "Consensus and maintenance are the Plus 5 single's, with QIDI Box items reused from the existing Q2 Combo/QIDI Box evidence (same generation of Box hardware); flagged as reused per the task rule. Price: 3DJake 3879.72 zl (was 4469.13, -13%), 0 units in stock, delivery 13 Jan; Botland 3999 zl, dispatch 29 Jan 2027; warstwowo 4649 zl. Under the 5000 zl cap but not currently in stock anywhere. 3DJake rating 4.7 from 3 reviews."
+ },
+ {
+  "model": "QIDI Max 4",
+  "brand": "QIDI Tech",
+  "price_pln": 4399,
+  "price_url": [
+   "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-qidi-max-4-wi-fi-lan",
+   "https://botland.com.pl/drukarki-3d-qidi/29379-drukarka-3d-qidi-max-4.html",
+   "https://3djake.pl/qidi-tech/max4"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "Media Expert",
+  "in_stock_pl": true,
+  "specs": {
+   "build_mm": [390, 390, 340],
+   "kinematics": "CoreXY (1.5GT belts 10 mm, closed-loop FOC X/Y steppers, X linear rail, 12 mm Y linear shafts, two independent Z lead screws with four 12 mm shafts)",
+   "enclosed": true,
+   "max_speed_mm_s": 800,
+   "max_accel": 30000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 370,
+   "nozzle_mm": 0.4,
+   "multicolor": "QIDI Box optional: 4 slots, up to 16 with four boxes, 65 °C drying; not included at this price (Max 4 Combo bundles it plus the Polar Cooler, 5499 zl)",
+   "camera": true,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 40.0,
+   "power_w": 1350,
+   "connectivity": "Wi-Fi 2.4/5 GHz (802.11 a/b/g/n/ac), Ethernet, USB 2.0 (32 GB eMMC)",
+   "screen": "5\" colour touchscreen 800x480 (tilting)",
+   "chamber_heating": "active independent PTC, up to 65 °C (500 W heater)"
+  },
+  "foss": {
+   "score": 3,
+   "klipper_or_firmware": "Klipper + Moonraker + Fluidd shipped; QIDITECH/QIDI_MAX4 published under GPL-3.0 (created Aug 2026) with config/, fuidd, klipper/klippy and moonraker trees, and per-version firmware packages. SSH open. But the repo is very thin (3 commits, no releases at time of check) and the machine is new: firmware changed rapidly (01.01.05.x to 01.01.06.04 and beyond), with a documented regression where closed-loop X/Y drivers show 00.00.00.00 after a firmware downgrade and updates fail (QIDI_MAX4#2, Nov 2026). PCMag confirms direct Klipper/Fluidd access without forcing a cloud workflow.",
+   "cloud_lockin": "Local-first: Fluidd web UI over Ethernet/Wi-Fi, QIDI Studio/OrcaSlicer by IP, OrcaSlicer fully supported. QIDI Link app optional.",
+   "repairability_openness": "Good hardware access: front-accessible nozzle/hotend, belt-tension ports on both sides, waste chute, filters and fans serviceable, 40 kg steel chassis. QIDI sells spares; the wiki carries Max4 error pages. Weak points: early firmware OTA issues, Polar Cooler plumbing, and the FOC stepper comms failure that can need rear-panel disassembly.",
+   "notes": "Most hackable large-format QIDI on paper (GPL repo, Klipper/Fluidd, closed-loop FOC steppers), but the repo is young and firmware has had regressions. Score 3 rather than Plus4's 4 for the thinness and the open driver-comms bug.",
+   "sources": [
+    "https://github.com/QIDITECH/QIDI_MAX4",
+    "https://github.com/QIDITECH/QIDI_MAX4/issues/2",
+    "https://au.pcmag.com/3d-printers/119345/qidi-max-4-review-bumps-on-the-road-to-a-big-build-area",
+    "https://printer-hub.com/posts/qidi-max4-known-issues"
+   ]
+  },
+  "consensus": {
+   "verdict": "PCMag (Aug 2026) scores it 3.0/5, 'Bumps on the Road to a Big Build Area': the 390x390x340 mm volume, heated chamber and material breadth are real, but multicolour purge tuning, near-90 lb weight, noise, and a test sample that needed involved troubleshooting hold it back. AppleInsider and YouTube reviewers are more positive on its large-format engineering capability. Owner threads show early-adopter friction (homing crashes, OTA loops, fan-duct issues) alongside strong ABS/ASA/PA-CF results. Buy it for the size and the 65 °C chamber, not for multicolour polish.",
+   "strengths": [
+    "390x390x340 mm build volume - the largest in the QIDI range and among the largest under 5000 zl",
+    "800 mm/s, 30 000 mm/s^2, closed-loop FOC X/Y steppers, 10 mm 1.5GT belts, 6 mm aluminium bed, 700 W bed heater",
+    "Active 65 °C chamber (500 W PTC), 370 °C bimetal nozzle, 40 mm^3/s flow - ABS, ASA, PA, PC, CF/GF",
+    "3-in-1 filtration, 1080p AI camera, load-cell probing, filament cutter, tilting 5\" touchscreen",
+    "Klipper/Fluidd, full OrcaSlicer support, Ethernet jack - no cloud requirement",
+    "Dimensional accuracy good (PCMag tolerance test +0.05 mm), large prints succeeded in one piece"
+   ],
+   "complaints": [
+    "PCMag test unit needed involved troubleshooting: on homing it drove the extruder into the front-right corner and vibrated until QIDI support had the user open the rear panel and reseat connectors (support had a video ready, implying frequency)",
+    "Polar Cooler duct is partly blocked by the Z-axis brackets and fires upward at 30-40 degrees; it arrives as an afterthought with a Velcro fix - PCMag half the airflow scrambled",
+    "QIDI Box clicks loudly while feeding, purge volumes too small on contrast changes (90 to ~500 mm^3), RFID only useful with QIDI spools",
+    "PLA/PETG heat creep/clogs in the heated chamber; needs open door/lid or Polar Cooler",
+    "40 kg and 558x578x612 mm - near-90 lb; needs two people and a large bench",
+    "Early firmware: OTA update loops, closed-loop drivers reporting 00.00.00.00 after downgrade, Z-offset drift, homing bugs",
+    "Noisy in operation; plastic panels/self-tapping screws feel utilitarian"
+   ],
+   "rating": 5.0,
+   "rating_count": 1,
+   "sources": [
+    "https://au.pcmag.com/3d-printers/119345/qidi-max-4-review-bumps-on-the-road-to-a-big-build-area",
+    "https://printer-hub.com/posts/qidi-max4-known-issues",
+    "https://www.reddit.com/r/QidiTech3D/comments/1upfm4b/is_it_normal_to_have_so_many_problems_max_4",
+    "https://3djake.pl/qidi-tech/max4",
+    "https://botland.com.pl/drukarki-3d-qidi/29379-drukarka-3d-qidi-max-4.html"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "PLA/PETG heat creep clogs in the hot chamber - open door/lid, chamber heating off for PLA",
+    "Homing malfunction sending the head into the front-right corner; QIDI fix needs rear-panel disassembly and connector reseating",
+    "Firmware 01.01.07.01 regressions: closed-loop X/Y drivers show 00.00.00.00 after downgrade, OTA update loop, Klipper unreachable - USB recovery",
+    "Z-offset drift and leveling bug on power-loss resume (fixed in 01.01.06.04, but units in the field vary)",
+    "QIDI Box feed failures, PTFE kinks, false runout, box disconnects mid-print; purge volume needs manual increase",
+    "Polar Cooler hose kinks/collisions, noise and reduced flow from the duct/Z-bracket interference",
+    "Large PEI plate grips too well after cooling - flex carefully"
+   ],
+   "consumables": [
+    "0.4 mm bimetal nozzle (0.2/0.6/0.8 optional; not interchangeable with Plus4/Plus5)",
+    "PTFE tubes and Box feed gears/hub",
+    "3-in-1 filter cartridge",
+    "Hotend fan, chamber heater fan, Polar Cooler unit",
+    "PEI plate (textured/smooth) and Cool Plate",
+    "Belts and 12 mm linear shafts"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-max4-known-issues",
+    "https://au.pcmag.com/3d-printers/119345/qidi-max-4-review-bumps-on-the-road-to-a-big-build-area",
+    "https://www.reddit.com/r/QidiTech3D/comments/1vhiunw/qidi_max4_stuck_ota_update_loop_print_head",
+    "https://savingshook.com/products/qidi-max4-combo-problems-and-costs.html"
+   ]
+  },
+  "notes": "4399 zl at Media Expert (grey, in stock, 'Dostawa jutro', 250 zl off the 4649 zl 30-day low) and 4649 zl at Botland (in stock); 3DJake 4793.67 zl. Cheapest in-stock listing is Media Expert. Max 4 Combo (with Box + Polar Cooler) is 5499 zl - over the 5000 zl cap, so not included as a separate row. power_w is the sum of rated circuits (150 W + 500 W chamber + 700 W bed) per Botland, not measured draw. PCMag's test unit weight and dimensions differ slightly from the EU spec sheet (40 kg / 558x578x612 mm used). Max4 should be bought after checking firmware version; the 01.01.07.01 rollback procedure is documented by QIDI (and by PL reseller warstwowo)."
+ },
+ {
+  "model": "QIDI Q1 Pro",
+  "brand": "QIDI Tech",
+  "price_pln": 2049,
+  "price_url": [
+   "https://x3dshop.com/produkt/drukarka-3d-qidi-q1-pro-245x245x240mm-350c-klipper",
+   "https://geekbuying.pl/pl/5775-drukarka-3d-qidi-tech-q1-pro-czarny-6801884464971.html",
+   "https://eu.qidi3d.com/products/q1-pro-3d-printer"
+  ],
+  "price_checked": "2026-12-20",
+  "shop": "X3D (x3dshop.com)",
+  "in_stock_pl": false,
+  "specs": {
+   "build_mm": [245, 245, 240],
+   "kinematics": "CoreXY (dual independent Z motors, automatic belt tensioners, X/Y sensorless homing)",
+   "enclosed": true,
+   "max_speed_mm_s": 600,
+   "max_accel": 20000,
+   "bed_temp_c": 120,
+   "nozzle_temp_c": 350,
+   "nozzle_mm": 0.4,
+   "multicolor": "none (no official QIDI Box support; single-colour machine)",
+   "camera": true,
+   "auto_leveling": true,
+   "noise_db": null,
+   "weight_kg": 17.0,
+   "power_w": 350,
+   "connectivity": "Wi-Fi, USB flash drive; Ethernet is claimed in QIDI's spec but 3DPrintBeginner found no connector on the board",
+   "screen": "4.3\" colour touchscreen",
+   "chamber_heating": "active, up to 60 °C (wall-powered heater in the rear corner; not marked as a hazard per Tom's Hardware)"
+  },
+  "foss": {
+   "score": 4,
+   "klipper_or_firmware": "Stock Klipper, the cleanest of the QIDI set: QIDITECH/QIDI_Q1_Pro is published under AGPL-3.0 (created Mar 2024, 8 releases, 105 stars) with configs, Klipper/Moonraker/Fluidd and per-version packages, and QIDI's Klipper implementation is close to upstream. SSH open (mks/makerbase). Limits: the shipped Klipper is a 2022-era 0.10 with old Moonraker and cannot be upgraded through the UI; the community Q1Libre project replaces it with Klipper 0.13/Moonraker 0.10, and a firmware update can overwrite printer.cfg. QIDI also warned that Box filament must be managed in QIDI Studio, not Fluidd, after V6.1.1.",
+   "cloud_lockin": "Local-first: stock Klipper/Moonraker, QIDI Slicer/OrcaSlicer/PrusaSlicer, LAN access; QIDI Link cloud optional. No account needed to print.",
+   "repairability_openness": "Moderate-high: wiki guides, spares sold, hotend held by two screws but wiring routed to the rear of the head so a full swap needs the back cover off. Heater is a wall-powered element in the chamber corner with a grate - Tom's Hardware flagged the lack of hazard marking. Model is discontinued, so parts/firmware support will taper.",
+   "notes": "Best-documented repo of the group, but the hardware is end-of-life and the shipped Klipper is very old - plan on Q1Libre or accept 0.10-era behaviour.",
+   "sources": [
+    "https://github.com/QIDITECH/QIDI_Q1_Pro",
+    "https://github.com/danthi123/Q1Libre",
+    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
+    "https://3dprintbeginner.com/qidi-q1-pro-review/"
+   ]
+  },
+  "consensus": {
+   "verdict": "Tom's Hardware (Apr 2024): 'Turn Up the Heat' - Q1 Pro fixes many small CoreXY annoyances, runs stock Klipper, sets its own Z height and connects to Wi-Fi easily; the reservation is the wall-powered chamber heater that is not marked as hazardous (QIDI said it would add a touch-proof guard). 3DPrintBeginner's 'New Printer, New Problems' was much harsher: flexing belt tensioners caused ringing/VFA, there was no Ethernet connector despite the spec, profiles were limited and Klipper was old - not recommended at launch as a high-temperature machine. 2026 context: QIDI has discontinued it and points buyers to the Q2. Consider only at a clear discount and only if you can live without the QIDI Box.",
+   "strengths": [
+    "Compact enclosed CoreXY, 245x245x240 mm, 17 kg - fits a bench the Q2/Plus 5 cannot",
+    "60 °C active chamber, 350 °C tri-metal/direct-drive hotend, 120 °C bed - ABS, ASA, PA, PC, CF composites",
+    "Genuine stock Klipper (Tom's: 'a refreshing choice'), AGPL-3.0 repo, SSH, Q1Libre upgrade path",
+    "Load-cell + dual-sensor auto Z and good first layer; 4.3\" touchscreen; 1080p camera for remote viewing",
+    "Quiet TMC2240 steppers; 600 mm/s, 20 000 mm/s^2; good value when discounted"
+   ],
+   "complaints": [
+    "Chamber heater is not marked hot/hazardous and sits in the chamber corner - shock risk if probed with a tool (Tom's; QIDI promised a printable guard)",
+    "Belt tensioners flex during printing, producing VFA/ringing and inconsistent walls (3DPrintBeginner)",
+    "No Ethernet connector on the board despite the published spec",
+    "Shipped Klipper 0.10/Moonraker 2022 - too old to update normally; limited launch profiles (no PETG/TPU/ASA)",
+    "Heat creep/clogs printing PLA/PETG/TPU with the chamber closed",
+    "Sensorless X homing fails on dirty/dry rods, and the felt nozzle wiper wears and shifts Z-offset",
+    "Discontinued by QIDI (replacement: Q2); no QIDI Box support"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
+    "https://3dprintbeginner.com/qidi-q1-pro-review/",
+    "https://printer-hub.com/posts/qidi-q1-pro-known-issues",
+    "https://us.qidi3d.com/products/q1-pro-3d-printer",
+    "https://x3dshop.com/produkt/drukarka-3d-qidi-q1-pro-245x245x240mm-350c-klipper"
+   ]
+  },
+  "maintenance": {
+   "level": "medium",
+   "typical_issues": [
+    "Heat creep and clogs when printing PLA, PETG or TPU with the lid on and heater running",
+    "Felt nozzle wiper wears a groove, leaves a blob and the load-cell sets the wrong gap - first layer drifts; wiper arm can miss if the toolhead cover is misaligned",
+    "X-axis sensorless homing fails on dry/dirty X rods - head stalls or crashes, then the wipe misses and the mesh drifts",
+    "Exposed wall-powered chamber heater: keep tools out while it is on; later units got a touch-proof guard",
+    "Flexing belt tensioners and hotend wiring routed to the back of the head make servicing fiddly",
+    "Shipped Klipper 0.10 is stuck; firmware updates overwrite printer.cfg and QIDI warns not to manage Box filament through Fluidd (V6.1.1)",
+    "Chamber heater/fan and runout encoder are wear items"
+   ],
+   "consumables": [
+    "0.4 mm dual-metal 350 °C nozzle (0.2/0.6/0.8 optional)",
+    "Felt nozzle wiper pad",
+    "PEI plate",
+    "Hotend heater/fan and 4010 24 V cooling fan",
+    "Chamber heater with fan",
+    "Belts/tensioners, X rods (lubrication)"
+   ],
+   "sources": [
+    "https://printer-hub.com/posts/qidi-q1-pro-known-issues",
+    "https://3dprintbeginner.com/qidi-q1-pro-review/",
+    "https://www.tomshardware.com/3d-printing/qidi-tech-q1-pro-review",
+    "https://github.com/QIDITECH/QIDI_Q1_Pro"
+   ]
+  },
+  "notes": "Discontinued by QIDI (US store: 'This model has been discontinued... direct replacement is QIDI Q2'); QIDI EU still lists it at 349 EUR clearance. No PL shop has stock on 20 Dec 2026: X3D shows 2049 zl but 'Brak w magazynie', Geekbuying 2099 zl 'niedostepny', zadar 2559 zl 'powiadom mnie'. Price recorded from the X3D listing with in_stock_pl false - include only as a reference point, not as a purchasable option. Weights conflict across sources (Tom's/X3D 17 kg vs 3DPrintBeginner 20 kg net); 17 kg used. Build height is 240 mm on QIDI/Tom's specs (3DPrintBeginner's table says 245). Not a QIDI Box machine, so no Combo variant exists."
+ }
+]

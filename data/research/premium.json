@@ -1,0 +1,662 @@
+[
+  {
+    "model": "Bambu Lab P2S",
+    "brand": "Bambu Lab",
+    "price_pln": 2037,
+    "price_url": [
+      "https://www.ceneo.pl/192692050",
+      "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        256,
+        256,
+        256
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 110,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "None in base config; optional AMS 2 Pro (4 spools + active drying) or AMS HT - up to 20 colours with multiple AMS; AMS requires the separately sold filament buffer",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 14.9,
+      "power_w": 1200,
+      "connectivity": "Wi-Fi 2.4/5 GHz (802.11 a/b/g/n), USB port + 8 GB eMMC; no Ethernet",
+      "screen": "5-inch 854x480 touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper). Slicer is Bambu Studio (AGPL-3.0), based on Slic3r/PrusaSlicer; closed-source networking plugin.",
+      "cloud_lockin": "Cloud account is the default workflow. LAN-only mode exists; since the 2025 Authorization Control firmware, third-party control needs Bambu Connect or the unsupported LAN 'Developer Mode', which disables cloud. Starting a print from SD card stays unrestricted.",
+      "repairability_openness": "Spare parts, wiki and official PL service available, but no schematics/firmware sources and no supported custom firmware. Rooting is blocked on current firmware.",
+      "notes": "Slicer is open (AGPL) but the device stack is closed; Bambu's own blog states the ecosystem was designed closed and firmware stays in-house. In 2026 the Software Freedom Conservancy opened an investigation into the AGPL question around libbambu_networking and the OrcaSlicer-bambulab fork dispute.",
+      "sources": [
+        "https://wiki.openbambu.org/firmware/authorization-control",
+        "https://wiki.openbambu.org/guides/connection-modes",
+        "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+        "https://simplyprint.io/compatibility/bambu-lab"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice; PCMag calls it as close to perfection as consumer printers get; TechRadar 4.5/5 'Highly Recommended'; WIRED 9/10. Reviewers see it as the refined P1S and the value pick of Bambu's enclosed range.",
+      "strengths": [
+        "Excellent print quality out of the box with automatic flow calibration",
+        "New 5-inch touchscreen, 1080p camera, quick-swap hardened nozzle and steel gears",
+        "Adaptive Airflow lets it print PLA with the door closed and holds roughly 50 C for ABS/ASA",
+        "Fast CoreXY motion, easy setup, strong ecosystem and current PL pricing"
+      ],
+      "complaints": [
+        "No filtered exhaust for PLA/PETG any more - fresh air is blown in and fumes escape through gaps",
+        "Bed is uneven: CNC Kitchen measured 98.9 C centre vs 90.1 C corner",
+        "VFA-like artefacts on flat X faces at default 60 mm/s; some false failure detections",
+        "No chamber heater, no Ethernet; Reddit threads report mixed QC (replaced units, fan noise, brittle prints)"
+      ],
+      "rating": 4.95,
+      "rating_count": 94,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/bambu-lab-p2s-review",
+        "https://www.techradar.com/pro/bambu-lab-p2s-3d-printer-review",
+        "https://pcmag.com/reviews/bambu-lab-p2s",
+        "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+        "https://www.reddit.com/r/BambuLab/comments/1popy7p/bambu_lab_p2s_3_printers_replaced_3_different/",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Bed adhesion / dirty PEI plate and uneven bed temperature",
+        "VFA surface artefacts that need speed tuning",
+        "AMS 2 Pro drying is blocked while printing (power limit)",
+        "Occasional AI failure-detection false positives"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel hotend/nozzle (quick-swap, ~87 PLN at Botland)",
+        "PEI build plate",
+        "Nozzle wiper / filament cutter blade",
+        "Belts and lubricant"
+      ],
+      "sources": [
+        "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+        "https://wiki.bambulab.com/en/p2s",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html"
+      ]
+    },
+    "notes": "Single-extruder version: AMS/AMS 2 Pro is NOT included and Botland notes the filament buffer must be bought separately if AMS is added later. Botland lists shipping ~19.12.2026 (available now); Ceneo listing also shows 2037 PLN. Weight 14.9 kg per Bambu spec (Botland table says 15.0 kg). Under the 5000 PLN cap. Bambu publishes no noise figure; Botland/Ceneo reviews are shop ratings, not lab tests."
+  },
+  {
+    "model": "Bambu Lab P2S Combo",
+    "brand": "Bambu Lab",
+    "price_pln": 2718,
+    "price_url": [
+      "https://www.ceneo.pl/189836037",
+      "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27425-bambu-lab-p2s-combo-drukarka-3d-6937285508423.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        256,
+        256,
+        256
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 110,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "AMS 2 Pro included (4 spools + active drying); AMS 2 Pro compatible with AMS/AMS HT for up to 20 colours; no filament in box",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 14.9,
+      "power_w": 1200,
+      "connectivity": "Wi-Fi 2.4/5 GHz (802.11 a/b/g/n), USB port + 8 GB eMMC; no Ethernet",
+      "screen": "5-inch 854x480 touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper). Slicer is Bambu Studio (AGPL-3.0), based on Slic3r/PrusaSlicer; closed-source networking plugin.",
+      "cloud_lockin": "Cloud account is the default workflow. LAN-only mode exists; since the 2025 Authorization Control firmware, third-party control needs Bambu Connect or the unsupported LAN 'Developer Mode', which disables cloud. Starting a print from SD card stays unrestricted.",
+      "repairability_openness": "Spare parts, wiki and official PL service available, but no schematics/firmware sources and no supported custom firmware. Rooting is blocked on current firmware.",
+      "notes": "Slicer is open (AGPL) but the device stack is closed; Bambu's own blog states the ecosystem was designed closed and firmware stays in-house. In 2026 the Software Freedom Conservancy opened an investigation into the AGPL question around libbambu_networking and the OrcaSlicer-bambulab fork dispute.",
+      "sources": [
+        "https://wiki.openbambu.org/firmware/authorization-control",
+        "https://wiki.openbambu.org/guides/connection-modes",
+        "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+        "https://simplyprint.io/compatibility/bambu-lab"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice; PCMag calls it as close to perfection as consumer printers get; TechRadar 4.5/5 'Highly Recommended'; WIRED 9/10. Reviewers see it as the refined P1S and the value pick of Bambu's enclosed range.",
+      "strengths": [
+        "Excellent print quality out of the box with automatic flow calibration",
+        "New 5-inch touchscreen, 1080p camera, quick-swap hardened nozzle and steel gears",
+        "Adaptive Airflow lets it print PLA with the door closed and holds roughly 50 C for ABS/ASA",
+        "Fast CoreXY motion, easy setup, strong ecosystem and current PL pricing"
+      ],
+      "complaints": [
+        "No filtered exhaust for PLA/PETG any more - fresh air is blown in and fumes escape through gaps",
+        "Bed is uneven: CNC Kitchen measured 98.9 C centre vs 90.1 C corner",
+        "VFA-like artefacts on flat X faces at default 60 mm/s; some false failure detections",
+        "No chamber heater, no Ethernet; Reddit threads report mixed QC (replaced units, fan noise, brittle prints)"
+      ],
+      "rating": 4.95,
+      "rating_count": 94,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/bambu-lab-p2s-review",
+        "https://www.techradar.com/pro/bambu-lab-p2s-3d-printer-review",
+        "https://pcmag.com/reviews/bambu-lab-p2s",
+        "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+        "https://www.reddit.com/r/BambuLab/comments/1popy7p/bambu_lab_p2s_3_printers_replaced_3_different/",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Bed adhesion / dirty PEI plate and uneven bed temperature",
+        "VFA surface artefacts that need speed tuning",
+        "AMS 2 Pro drying is blocked while printing (power limit)",
+        "Occasional AI failure-detection false positives"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel hotend/nozzle (quick-swap, ~87 PLN at Botland)",
+        "PEI build plate",
+        "Nozzle wiper / filament cutter blade",
+        "Belts and lubricant"
+      ],
+      "sources": [
+        "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+        "https://wiki.bambulab.com/en/p2s",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-p2/27424-bambu-lab-p2s-drukarka-3d-6937285506092.html"
+      ]
+    },
+    "notes": "Combo bundle = P2S + AMS 2 Pro (multi-material system included), no filament. Botland 2718 PLN is a pre-sale (ships ~13.01.2027) - hence in_stock_pl=false; Ceneo also shows in-stock offers from 3849 PLN and a 3299 PLN marketplace variant. Same firmware/FOSS and maintenance profile as the single P2S. Under the 5000 PLN cap."
+  },
+  {
+    "model": "Bambu Lab X2D",
+    "brand": "Bambu Lab",
+    "price_pln": 2699,
+    "price_url": [
+      "https://www.ceneo.pl/198497618",
+      "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28618-bambu-lab-x2d-drukarka-3d-6937285511027.html",
+      "https://www.x-kom.pl/p/1582109-drukarka-3d-bambu-lab-x2d.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        256,
+        256,
+        260
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 1000,
+      "max_accel": 20000,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "Dual nozzle (main direct drive + auxiliary Bowden) plus AMS 2 Pro (4 spools, included in Combo); up to 25 colours with two AMS; dual-nozzle build volume 235.5 x 256 x 256 mm",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 16.25,
+      "power_w": 1600,
+      "connectivity": "Dual-band Wi-Fi, USB port + 8 GB eMMC; no Ethernet",
+      "screen": "5-inch 1280x720 touchscreen",
+      "chamber_heating": "Active, up to 65 C (G3 + HEPA H12 + activated carbon filtration)"
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper) on the same dual-Cortex-M4/M7 motion board as P2S; Bambu Studio slicer (AGPL-3.0) with closed networking plugin.",
+      "cloud_lockin": "Cloud account default; LAN-only mode available; third-party control restricted by 2025 Authorization Control firmware to Bambu Connect or unsupported Developer Mode (cloud off).",
+      "repairability_openness": "Official spare parts, wiki and PL service; no open firmware, no schematics, no custom firmware support. Dual hotends are user-swappable.",
+      "notes": "Same closed-ecosystem status as P2S. Bambu's public position: open slicer code, private cloud. 2026 AGPL/SFC dispute is unresolved and does not change firmware openness.",
+      "sources": [
+        "https://wiki.openbambu.org/firmware/authorization-control",
+        "https://wiki.openbambu.org/guides/connection-modes",
+        "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+        "https://simplyprint.io/compatibility/bambu-lab"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice and PCMag Editors' Choice; Notebookcheck 'very good printer with a few minor flaws'; CNC Kitchen says it makes the P2S hard to justify and is probably the enclosed Bambu to get.",
+      "strengths": [
+        "Second nozzle cuts purge waste and gives clean soluble/breakaway supports (Tom's saved 101 g on one print)",
+        "Active 65 C chamber plus 120 C bed and G3/HEPA H12/carbon filtration",
+        "Faster main nozzle (1000 mm/s, 20,000 mm/s^2), 1.5GT belts reduce VFA",
+        "Two cameras, 31 sensors, auto bed levelling, hardened nozzles on both hotends"
+      ],
+      "complaints": [
+        "Auxiliary nozzle is Bowden-fed: 200 mm/s cap, some parts ~2x slower, no TPU, no clog detection, ~20 mm less width",
+        "AMS 2 Pro has one output - only one nozzle is fed automatically",
+        "300 C hotend ceiling (H2 series does 350 C); filtration reduces but does not eliminate odour",
+        "Aux-nozzle clogs reported when printing soft supports in a 65 C chamber; only one AMS output and no USB stick in box"
+      ],
+      "rating": 5.0,
+      "rating_count": 2,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/bambu-lab-x2d-review",
+        "https://pcmag.com/reviews/bambu-lab-x2d",
+        "https://notebookcheck.net/Bambu-Lab-X2D-Combo-review-Dual-nozzle-3D-printer-tested.1311491.0.html",
+        "https://cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+        "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+        "https://www.ceneo.pl/198497618"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Aux (right) nozzle clogs - hot-chamber pocket softens support filament; turn chamber heater off for soft supports",
+        "Filament-load errors where broken filament hides above the nozzle; no clog detection on the Bowden side",
+        "Nozzle-switch / parking calibration faults",
+        "AMS 2 Pro cannot dry while printing (power limit) and third-party heaters can damage it"
+      ],
+      "consumables": [
+        "Two 0.4 mm hardened-steel hotends (interchangeable)",
+        "G3 pre-filter + HEPA H12 + carbon filter",
+        "PEI plate",
+        "Nozzle wiper, belts, lubricant"
+      ],
+      "sources": [
+        "https://forum.bambulab.com/t/challenges-with-the-x2d-auxiliary-nozzle-feed/258876",
+        "https://printer-hub.com/posts/bambu-lab-x2d-known-issues",
+        "https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28618-bambu-lab-x2d-drukarka-3d-6937285511027.html"
+      ]
+    },
+    "notes": "Single version (no AMS). Botland 2699 PLN is pre-sale (ships ~31.03.2027); x-kom lists 2799 PLN but 'Chwilowo niedostępny' (out of stock). Ceneo product page displays a 3249.99 PLN offer, so 2699 PLN is the lowest confirmed shop price here. CNC Kitchen measured ~55 dBA at 1 m; Botland quotes <50 dB in quiet mode. 16.25 kg, 1600 W max. Under the 5000 PLN cap."
+  },
+  {
+    "model": "Bambu Lab X2D Combo",
+    "brand": "Bambu Lab",
+    "price_pln": 3699,
+    "price_url": [
+      "https://www.ceneo.pl/195429739",
+      "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28619-bambu-lab-x2d-combo-drukarka-3d-6937285508515.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        256,
+        256,
+        260
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 1000,
+      "max_accel": 20000,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "Dual nozzle + AMS 2 Pro included (4 spools, active drying to 65 C); up to 25 colours with two AMS units; second AMS needs the 4-in-1 PTFE adapter",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 16.25,
+      "power_w": 1600,
+      "connectivity": "Dual-band Wi-Fi, USB port + 8 GB eMMC; no Ethernet",
+      "screen": "5-inch 1280x720 touchscreen",
+      "chamber_heating": "Active, up to 65 C (G3 + HEPA H12 + activated carbon filtration)"
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper) on the same dual-Cortex-M4/M7 motion board as P2S; Bambu Studio slicer (AGPL-3.0) with closed networking plugin.",
+      "cloud_lockin": "Cloud account default; LAN-only mode available; third-party control restricted by 2025 Authorization Control firmware to Bambu Connect or unsupported Developer Mode (cloud off).",
+      "repairability_openness": "Official spare parts, wiki and PL service; no open firmware, no schematics, no custom firmware support. Dual hotends are user-swappable.",
+      "notes": "Same closed-ecosystem status as P2S. Bambu's public position: open slicer code, private cloud. 2026 AGPL/SFC dispute is unresolved and does not change firmware openness.",
+      "sources": [
+        "https://wiki.openbambu.org/firmware/authorization-control",
+        "https://wiki.openbambu.org/guides/connection-modes",
+        "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+        "https://simplyprint.io/compatibility/bambu-lab"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice and PCMag Editors' Choice; Notebookcheck 'very good printer with a few minor flaws'; CNC Kitchen says it makes the P2S hard to justify and is probably the enclosed Bambu to get.",
+      "strengths": [
+        "Second nozzle cuts purge waste and gives clean soluble/breakaway supports (Tom's saved 101 g on one print)",
+        "Active 65 C chamber plus 120 C bed and G3/HEPA H12/carbon filtration",
+        "Faster main nozzle (1000 mm/s, 20,000 mm/s^2), 1.5GT belts reduce VFA",
+        "Two cameras, 31 sensors, auto bed levelling, hardened nozzles on both hotends"
+      ],
+      "complaints": [
+        "Auxiliary nozzle is Bowden-fed: 200 mm/s cap, some parts ~2x slower, no TPU, no clog detection, ~20 mm less width",
+        "AMS 2 Pro has one output - only one nozzle is fed automatically",
+        "300 C hotend ceiling (H2 series does 350 C); filtration reduces but does not eliminate odour",
+        "Aux-nozzle clogs reported when printing soft supports in a 65 C chamber; only one AMS output and no USB stick in box"
+      ],
+      "rating": 5.0,
+      "rating_count": 2,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/bambu-lab-x2d-review",
+        "https://pcmag.com/reviews/bambu-lab-x2d",
+        "https://notebookcheck.net/Bambu-Lab-X2D-Combo-review-Dual-nozzle-3D-printer-tested.1311491.0.html",
+        "https://cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+        "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+        "https://www.ceneo.pl/198497618"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Aux (right) nozzle clogs - hot-chamber pocket softens support filament; turn chamber heater off for soft supports",
+        "Filament-load errors where broken filament hides above the nozzle; no clog detection on the Bowden side",
+        "Nozzle-switch / parking calibration faults",
+        "AMS 2 Pro cannot dry while printing (power limit) and third-party heaters can damage it"
+      ],
+      "consumables": [
+        "Two 0.4 mm hardened-steel hotends (interchangeable)",
+        "G3 pre-filter + HEPA H12 + carbon filter",
+        "PEI plate",
+        "Nozzle wiper, belts, lubricant"
+      ],
+      "sources": [
+        "https://forum.bambulab.com/t/challenges-with-the-x2d-auxiliary-nozzle-feed/258876",
+        "https://printer-hub.com/posts/bambu-lab-x2d-known-issues",
+        "https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+        "https://botland.com.pl/drukarki-3d-bambu-lab-x2/28618-bambu-lab-x2d-drukarka-3d-6937285511027.html"
+      ]
+    },
+    "notes": "Combo bundle = X2D + AMS 2 Pro (multi-material system included); dual nozzle works alongside it. Botland 3699 PLN is pre-sale (ships ~17.02.2027) - in_stock_pl=false; Ceneo page shows a 3995 PLN in-stock offer at another seller. Botland also sells a bigger 'X2D Combo + second AMS 2 Pro + filament track switch' package at 4852.60 PLN (backorder, 8 colours) - that is a different bundle, not this one. Under the 5000 PLN cap."
+  },
+  {
+    "model": "Prusa CORE One+ (Gen 2) - assembly kit",
+    "brand": "Prusa Research",
+    "price_pln": 4549,
+    "price_url": [
+      "https://prusa3d.com/pl/p/core-one-plus",
+      "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+      "https://global3d.pl/pl/drukarki-3d-prusa/996-drukarka-3d-prusa-core-one-w-zestawie-do-montazu.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Prusa Research (official, prints to PL)",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        250,
+        220,
+        270
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": null,
+      "max_accel": null,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 290,
+      "nozzle_mm": 0.4,
+      "multicolor": "Not included; optional MMU3 (up to 5 filaments) or INDX passive toolchanger upgrade (4 or 8 tools, sold separately)",
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 22.5,
+      "power_w": 240,
+      "connectivity": "Ethernet, Wi-Fi (optional module), USB; PrusaLink/Prusa Connect optional",
+      "screen": "3.5-inch colour LCD touchscreen",
+      "chamber_heating": "Passive, up to 55 C (heated by the bed, no dedicated chamber heater; automatic vent grille)"
+    },
+    "foss": {
+      "score": 5,
+      "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+      "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive or SD card with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates.",
+      "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable (MK4 -> CORE One -> CORE One+ -> INDX toolchanger).",
+      "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+      "sources": [
+        "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+        "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+        "https://github.com/prusa3d/PrusaSlicer"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice and TechRadar 'just about the best 3D printer you can get' for the CORE One platform; Creative Bloq (Nov 2026, CORE One+) calls it a sturdy old-school workhorse built to last, repairable and upgradeable, though not the fastest and not the cheapest.",
+      "strengths": [
+        "Enclosed all-steel CoreXY with chamber reaching 55 C and 120 C bed - good for ABS/ASA/PC/nylon",
+        "Fully open firmware and slicer, public CAD, offline printing, no account",
+        "Load-cell first-layer calibration, input shaping, Nextruder with quick-swap nozzles",
+        "Repairable and upgradeable (MMU3, INDX toolchanger, hotend HT later); PL support and parts"
+      ],
+      "complaints": [
+        "Expensive: assembled 5799 PLN is over the 5000 PLN budget; kit 4549 PLN still ~1800 PLN more than a P2S Combo",
+        "Camera costs extra, no AI failure detection; multicolour needs MMU3 or INDX",
+        "Chamber is heated only by the bed - slow warm-up in a cold room; Prusa publishes no speed/acceleration or noise figures",
+        "No HEPA filtration by default; Reddit reports crash-detection, nozzle-cleaning errors and support delays on some units"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/prusa-core-one-review",
+        "https://www.techradar.com/pro/original-prusa-core-one-3d-printer-review",
+        "https://www.creativebloq.com/reviews/prusa-core-one-review-built-to-last-and-grow-with-you",
+        "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+        "https://prusa3d.com/pl/p/core-one-plus"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Nozzle-cleaning procedure failures reported on some units",
+        "Bed-heat 'absorbing heat' wait and slow chamber warm-up",
+        "Belt/nozzle maintenance, firmware updates",
+        "Occasional cable/thermistor faults reported by owners; Prusa support is 24/7"
+      ],
+      "consumables": [
+        "Prusa Nozzle CHT 0.4 mm (brass stock; hardened ObXidian optional)",
+        "PEI print sheets",
+        "Nozzle wiper, belt set",
+        "Optional HEPA filter"
+      ],
+      "sources": [
+        "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+        "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+        "https://www.prusa3d.com/pl/produkt/core-one-maintenance-kit/"
+      ]
+    },
+    "notes": "Kit version sold in Poland: 4549 PLN at Prusa's PL store; PL reseller Global3D lists 4594.05 PLN brutto. Prusa booking page shows a 3-4 week lead time, hence in_stock_pl=false. Build it yourself; box includes 2x25 g Prusament samples (assembled ships 1 kg). No multicolour system included. Budget: fits at 4549 PLN. No PL marketplace user rating found for the kit; review scores are editorial, not user ratings."
+  },
+  {
+    "model": "Prusa CORE One+ (Gen 2) - assembled",
+    "brand": "Prusa Research",
+    "price_pln": 5799,
+    "price_url": [
+      "https://prusa3d.com/pl/p/core-one-plus",
+      "https://www.prusa3d.com/pl/produkt/prusa-core-one/"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Prusa Research (official, prints to PL)",
+    "in_stock_pl": false,
+    "specs": {
+      "build_mm": [
+        250,
+        220,
+        270
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": null,
+      "max_accel": null,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 290,
+      "nozzle_mm": 0.4,
+      "multicolor": "Not included; optional MMU3 (up to 5 filaments) or INDX passive toolchanger upgrade (4 or 8 tools, sold separately)",
+      "camera": false,
+      "auto_leveling": true,
+      "noise_db": null,
+      "weight_kg": 22.5,
+      "power_w": 240,
+      "connectivity": "Ethernet, Wi-Fi (optional module), USB; PrusaLink/Prusa Connect optional",
+      "screen": "3.5-inch colour LCD touchscreen",
+      "chamber_heating": "Passive, up to 55 C (heated by the bed, no dedicated chamber heater; automatic vent grille)"
+    },
+    "foss": {
+      "score": 5,
+      "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+      "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive or SD card with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates.",
+      "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable (MK4 -> CORE One -> CORE One+ -> INDX toolchanger).",
+      "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+      "sources": [
+        "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+        "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+        "https://github.com/prusa3d/PrusaSlicer"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware Editor's Choice and TechRadar 'just about the best 3D printer you can get' for the CORE One platform; Creative Bloq (Nov 2026, CORE One+) calls it a sturdy old-school workhorse built to last, repairable and upgradeable, though not the fastest and not the cheapest.",
+      "strengths": [
+        "Enclosed all-steel CoreXY with chamber reaching 55 C and 120 C bed - good for ABS/ASA/PC/nylon",
+        "Fully open firmware and slicer, public CAD, offline printing, no account",
+        "Load-cell first-layer calibration, input shaping, Nextruder with quick-swap nozzles",
+        "Repairable and upgradeable (MMU3, INDX toolchanger, hotend HT later); PL support and parts"
+      ],
+      "complaints": [
+        "Expensive: assembled 5799 PLN is over the 5000 PLN budget; kit 4549 PLN still ~1800 PLN more than a P2S Combo",
+        "Camera costs extra, no AI failure detection; multicolour needs MMU3 or INDX",
+        "Chamber is heated only by the bed - slow warm-up in a cold room; Prusa publishes no speed/acceleration or noise figures",
+        "No HEPA filtration by default; Reddit reports crash-detection, nozzle-cleaning errors and support delays on some units"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/prusa-core-one-review",
+        "https://www.techradar.com/pro/original-prusa-core-one-3d-printer-review",
+        "https://www.creativebloq.com/reviews/prusa-core-one-review-built-to-last-and-grow-with-you",
+        "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+        "https://prusa3d.com/pl/p/core-one-plus"
+      ]
+    },
+    "maintenance": {
+      "level": "low",
+      "typical_issues": [
+        "Nozzle-cleaning procedure failures reported on some units",
+        "Bed-heat 'absorbing heat' wait and slow chamber warm-up",
+        "Belt/nozzle maintenance, firmware updates",
+        "Occasional cable/thermistor faults reported by owners; Prusa support is 24/7"
+      ],
+      "consumables": [
+        "Prusa Nozzle CHT 0.4 mm (brass stock; hardened ObXidian optional)",
+        "PEI print sheets",
+        "Nozzle wiper, belt set",
+        "Optional HEPA filter"
+      ],
+      "sources": [
+        "https://www.prusa3d.com/pl/produkt/prusa-core-one-kit/",
+        "https://www.reddit.com/r/prusa3d/comments/1jy4iuv/my_factory_assembled_core_one_experience_and/",
+        "https://www.prusa3d.com/pl/produkt/core-one-maintenance-kit/"
+      ]
+    },
+    "notes": "Factory-assembled CORE One+ (Gen 2). Official PL price 5799 PLN - EXCEEDS the 5000 PLN budget cap (over by 799 PLN); PL retail listings around 5699-6500 PLN. Ships in ~10 min setup, includes 1 kg Prusament PLA and a free Prusa Academy course; Prusa's holiday sale adds an extra year of warranty. Same open firmware, PrusaSlicer and offline operation as the kit."
+  },
+  {
+    "model": "Snapmaker U1",
+    "brand": "Snapmaker",
+    "price_pln": 3099,
+    "price_url": [
+      "https://www.ceneo.pl/196001512",
+      "https://botland.com.pl/drukarki-3d-snapmaker/27305-snapmaker-u1-drukarka-3d.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Botland",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [
+        270,
+        270,
+        270
+      ],
+      "kinematics": "CoreXY",
+      "enclosed": false,
+      "max_speed_mm_s": 500,
+      "max_accel": 20000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "4 independent toolheads (SnapSwap, ~5 s swap) included, 4 spools at once, up to 4 colours/materials",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 55,
+      "weight_kg": 18.2,
+      "power_w": 1150,
+      "connectivity": "Wi-Fi 2.4 GHz (802.11b/g/n), USB pendrive, 26 GB eMMC; no Ethernet",
+      "screen": "3.5-inch 320x480 touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 4,
+      "klipper_or_firmware": "Snapmaker's Klipper fork (u1-klipper, GPLv3, ~20% modified) + Moonraker (u1-moonraker) + Fluidd (u1-fluidd), source published 30.03.2026. Not upstreamed. Slicer: Snapmaker Orca, a fork of open-source OrcaSlicer.",
+      "cloud_lockin": "No lock-in: local Klipper/Fluidd web interface, printer.cfg editable, USB printing, optional Snapmaker Cloud/app. No account needed for local printing.",
+      "repairability_openness": "Toolheads and hotends are user-swappable modules; SSH/root is gated behind a 'Root access/Advanced Mode' toggle; community 'Extended Firmware' adds SSH, Mainsail/Fluidd, camera streaming. However touchscreen GUI, camera/MQTT daemon (unisrv), flow calibration, AI detection and RFID recognition are closed modules.",
+      "notes": "Mostly open: Klipper/Moonraker/Fluidd sources are published under GPLv3 as required, so you get a real local Klipper printer. Not fully open - the UI/camera daemons and some advanced modules are proprietary, and Snapmaker says it has no plan to upstream the Klipper changes. Official firmware V2.0.0 (Sept 2026).",
+      "sources": [
+        "https://forum.snapmaker.com/t/snapmaker-u1-firmware-now-on-github/41631",
+        "https://github.com/Snapmaker/u1-klipper",
+        "https://3dprinteray.com/snapmaker-u1",
+        "https://github.com/paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware/",
+        "https://botland.com.pl/drukarki-3d-snapmaker/27305-snapmaker-u1-drukarka-3d.html"
+      ]
+    },
+    "consensus": {
+      "verdict": "Tom's Hardware: 'the machine we've been waiting for' - affordable four-colour tool changer that doesn't waste filament; PCMag 'Outstanding'; TechRadar calls it one of the best 3D printers of all time, with some early-sample connectivity bugs.",
+      "strengths": [
+        "4 independent toolheads, ~5 s swaps, up to 85% less purge waste and much faster multicolour",
+        "Large 270 mm cube build volume, CoreXY 500 mm/s, 20,000 mm/s^2, direct-drive toolheads",
+        "Auto XYZ offsets, eddy-current bed levelling, input shaping, 2 MP camera with AI detection",
+        "Includes 4 toolheads and 4x500 g PLA; excellent documentation and PL support"
+      ],
+      "complaints": [
+        "Open frame: ABS/ASA/PC need the optional top cover (669 PLN at Botland) - no active chamber heating",
+        "Calibration/toolhead-swap faults: parking errors, pogo-pin failures, loose tool-changer screws reported on Reddit",
+        "Hotend is proprietary and awkward to clean (many screws); hardened nozzles needed for CF",
+        "Early connectivity/OrcaSlicer issues; 3.5-inch screen is small; 100 C bed limit"
+      ],
+      "rating": 4.6,
+      "rating_count": 5,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/snapmaker-u1-review",
+        "https://www.pcmag.com/reviews/snapmaker-u1",
+        "https://www.techradar.com/pro/snapmaker-u1-3d-printer-review",
+        "https://www.notebookcheck.net/Snapmaker-U1-High-speed-3D-printer-features-four-toolheads-for-quick-filament-swaps.1074816.0.html",
+        "https://www.reddit.com/r/snapmaker/comments/1qtfz9k/u1_getting_toolhead_swap_failures_constantly/",
+        "https://www.ceneo.pl/196001512"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Toolhead swap/parking failures - often loose screws on the toolhead swapper or Pogo-pin contact errors",
+        "Manual recalibration of toolhead XYZ offsets after faults",
+        "Clog clearing is awkward: several screw types to open the toolhead feeder",
+        "Nozzle-wiper/prime tower waste and PETG/TPU tuning; early firmware bugs"
+      ],
+      "consumables": [
+        "4x 0.4 mm nozzles/hotends (proprietary, stainless; hardened set for composites)",
+        "PEI build plate",
+        "Top cover + HEPA/activated-carbon filter (optional)",
+        "Filament, waste collector"
+      ],
+      "sources": [
+        "https://www.reddit.com/r/snapmaker/comments/1qtfz9k/u1_getting_toolhead_swap_failures_constantly/",
+        "https://www.reddit.com/r/SnapmakerU1/comments/1ue96s1/snapmaker_u1_toolhead_is_awful/",
+        "https://www.reddit.com/r/snapmaker/comments/1yccsso/u1_tool_changer_headaches/",
+        "https://botland.com.pl/drukarki-3d-snapmaker/27305-snapmaker-u1-drukarka-3d.html"
+      ]
+    },
+    "notes": "Multicolour is standard: 4 toolheads in the box (no AMS-type add-on). Botland shows 3099 PLN in stock (ships from PL; 4.94/49 shop reviews) and is the sole official PL distributor; Ceneo low price 3099 PLN. Not enclosed out of the box - top cover 669 PLN and HEPA filter 119 PLN are extras, so an enclosed U1 costs ~3787 PLN. Weight 18.2 kg, 1150 W, 55 dB at 1 m, 26 GB eMMC. Under the 5000 PLN cap."
+  }
+]

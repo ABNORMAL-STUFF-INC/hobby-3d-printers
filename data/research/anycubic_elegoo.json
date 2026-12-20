@@ -1,0 +1,477 @@
+[
+  {
+    "model": "Anycubic Kobra X",
+    "brand": "Anycubic",
+    "price_pln": 1049,
+    "price_url": [
+      "https://www.x-kom.pl/p/1581840-drukarka-3d-anycubic-kobra-x.html",
+      "https://mediamarkt.pl/pl/product/_drukarka-3d-anycubic-kobra-x-1507002.html",
+      "https://botland.com.pl/drukarki-3d-anycubic/28185-drukarka-3d-anycubic-kobra-x-6974662353863.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "x-kom",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [260, 260, 260],
+      "kinematics": "Bedslinger (Cartesian, single Z motor with twin guide rods)",
+      "enclosed": false,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 100,
+      "nozzle_temp_c": 300,
+      "nozzle_mm": 0.4,
+      "multicolor": "ACE Gen 2 built into toolhead: 4 colors out of the box, expandable to 19 with ACE 2 Pro units",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 48,
+      "weight_kg": 9.5,
+      "power_w": 1450,
+      "connectivity": "Wi-Fi 2.4/5 GHz, LAN mode (no Ethernet port), USB-A (print only), Anycubic App",
+      "screen": "3.5-inch capacitive touchscreen",
+      "chamber_heating": null
+    },
+    "foss": {
+      "score": 2,
+      "klipper_or_firmware": "Kobra OS on a C++ Klipper port (K4 platform); firmware updates are RSA-signed .swu packages. Rinkhals custom firmware explicitly does not support Kobra X. LAN mode exposes a local MQTT broker (TLS, port 9883) but no SSH and no vendor-documented G-code console.",
+      "cloud_lockin": "Cloud (Anycubic App / MakerOnline) is optional and can be disabled via LAN mode, but Wi-Fi must be joined once before LAN mode can be enabled, so the printer phones home on first setup; LAN mode also disables the mobile app. RFID filament recognition expects Anycubic spools.",
+      "repairability_openness": "Standard FDM consumables (0.4 mm hardened-steel nozzle, PEI plate) are user-replaceable, but the ACE Gen 2 mechanism lives inside the printhead and is not designed for quick access; Anycubic parts are obtainable, aftermarket/printable mods are limited.",
+      "notes": "Community projects add local control (Kobra Control OrcaSlicer plugin, Home Assistant LAN integrations) without root, but they reverse-engineer an undocumented protocol. No vanilla Klipper/OctoPrint path.",
+      "sources": [
+        "https://github.com/rinkhals-community/Rinkhals",
+        "https://wiki.anycubic.com/en/fdm-3d-printer/anycubic-kobra-x/lan-connection-guide",
+        "https://tspi.at/2026/07/04/kobrax.html",
+        "https://github.com/chrisfore/anycubic_ha_local",
+        "https://github.com/bloodf/kobracontrol"
+      ]
+    },
+    "consensus": {
+      "verdict": "A genuinely capable budget four-color bedslinger whose in-toolhead ACE Gen 2 works well and cuts purge. Reviewers call it an excellent entry-level multicolor machine, but flag the open frame, default purge settings that cause color bleed, early false-clog firmware errors, an awkward spool holder, and a complex printhead that is a wear item.",
+      "strengths": [
+        "Native 4-color printing with no external filament box; fast filament swaps and less purge than typical AMS-style systems",
+        "Good print quality and reliable 49-point auto-leveling at ~300 USD",
+        "Fast: 600 mm/s max, 20,000 mm/s^2 with hardened steel 300 C hotend",
+        "720p camera with AI spaghetti/foreign-object detection and object skip",
+        "Quiet (~45-48 dB) and compact for its 260 mm build volume"
+      ],
+      "complaints": [
+        "Open frame limits ABS/ASA and engineering filaments to drafts and luck",
+        "Stock flushing values too low: colors and materials bleed unless purge is raised, which erodes the 'half the waste' claim",
+        "False 'filament clog detected' (error 11518) after firmware 1.2.0.2; rollback or disabling detection is the common fix",
+        "ACE Gen 2 channel jams (especially slot 2) and a printhead assembly owners treat as a ~500-hour consumable",
+        "Spool holder guide makes loading awkward; RFID sticker needed for third-party filament",
+        "Locked firmware: no custom firmware, no SSH, no OctoPrint"
+      ],
+      "rating": 5.0,
+      "rating_count": 4,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+        "https://all3dp.com/1/anycubic-kobra-x-review-purge-saving-multicolor-printing-on-a-budget/",
+        "https://www.techradar.com/pro/anycubic-kobra-x-3d-printer-review",
+        "https://printer-hub.com/posts/anycubic-kobra-x-known-issues",
+        "https://printstock.io/printers/anycubic-kobra-x",
+        "https://mediamarkt.pl/pl/product/_drukarka-3d-anycubic-kobra-x-1507002.html"
+      ]
+    },
+    "maintenance": {
+      "level": "high",
+      "typical_issues": [
+        "False clog alerts (error 11518) and channel retraction errors; often firmware- or debris-related",
+        "Filament snapping/grinding inside the toolhead channels, typically PETG in slot 2 or soft TPU; clears only after head access",
+        "Nozzle can back out and ooze at the heatblock seam; needs re-seating",
+        "First-layer scraping after some firmware versions; re-run all calibration after updates",
+        "Camera/AI misses some failed prints; belt and Z-gantry wear needs checking"
+      ],
+      "consumables": [
+        "0.4 mm hardened-steel nozzle (0.25/0.6/0.8 optional)",
+        "Complete ACE Gen 2 printhead assembly / channel springs",
+        "PTFE tubes, purge wiper",
+        "PEI spring-steel build plate"
+      ],
+      "sources": [
+        "https://printer-hub.com/posts/anycubic-kobra-x-known-issues",
+        "https://printstock.io/printers/anycubic-kobra-x",
+        "https://savingshook.com/products/anycubic-kobra-x.html",
+        "https://all3dp.com/1/anycubic-kobra-x-review-purge-saving-multicolor-printing-on-a-budget/"
+      ]
+    },
+    "notes": "Cheapest verified PL offer is x-kom 1049 zl (in stock); MediaMarkt 1099 zl (ships 22-23.12); Botland 1249 zl (temporarily unavailable). Rated 1450 W in Anycubic's own wiki FAQ; noise is quoted as <=48 dB in the spec table and ~45 dB in silent mode. Open frame, so chamber_heating is null."
+  },
+  {
+    "model": "Anycubic Kobra S1 Combo (ACE Pro)",
+    "brand": "Anycubic",
+    "price_pln": 1699,
+    "price_url": [
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-anycubic-kobra-s1-combo"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Media Expert",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [250, 250, 250],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 320,
+      "nozzle_mm": 0.4,
+      "multicolor": "ACE Pro: 4 colors standard, expandable to 8; ACE Pro also dries filament during printing",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 44,
+      "weight_kg": 18.0,
+      "power_w": null,
+      "connectivity": "Wi-Fi 2.4 GHz, LAN mode, USB-A, Anycubic App",
+      "screen": "4.3-inch adjustable touchscreen",
+      "chamber_heating": "none (passive enclosure, activated-carbon filtration; drying is in the ACE Pro unit)"
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Kobra OS (Klipper-derived, proprietary layer). Older K3-based Kobra S1 is supported by the community Rinkhals custom firmware, unlike the newer Kobra X; no official open firmware.",
+      "cloud_lockin": "Cloud (Anycubic App) is optional; local network mode works with Anycubic Slicer Next (Orca-based) and the printer exposes a local MQTT broker, so LAN-only use is possible after initial setup.",
+      "repairability_openness": "Enclosed printer with widely available hotend/nozzle spares and a community wiki; ACE Pro has user-serviceable feeders and sensors but those are the common failure points. Community firmware and Home Assistant integrations exist; no SSH or vanilla Klipper.",
+      "notes": "Firmware is proprietary and cloud-adjacent, but the S1 platform is the most community-supported Anycubic generation (Rinkhals supports it, unlike Kobra X).",
+      "sources": [
+        "https://github.com/rinkhals-community/Rinkhals",
+        "https://github.com/chrisfore/anycubic_ha_local",
+        "https://eu.anycubic3d.com/products/kobra-s1-combo",
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-s1-review"
+      ]
+    },
+    "consensus": {
+      "verdict": "Mechanically solid enclosed CoreXY with a high-flow 320 C hotend and the only budget filament box that actively dries while printing. Tom's Hardware calls it 'a good printer, bad slicer': reliable hardware, but Anycubic Slicer hides purge consumption and cannot tune it from the slicer, so long multicolor jobs are a gamble. Long-term owner threads are polarised, with recurring ACE Pro feeder/sensor failures, clogs and uneven first layers alongside owners at 3,000+ hours with no major repairs.",
+      "strengths": [
+        "Fully enclosed CoreXY with activated-carbon filtration, 600 mm/s and 20,000 mm/s^2",
+        "ACE Pro's built-in dryer is genuinely useful for PETG/TPU and unique at the price",
+        "High-flow 320 C hotend, 120 C bed; good print quality with PLA/PETG/ABS",
+        "Easy assembly, reliable single-color operation and power-loss resume",
+        "Good value versus Bambu P1S Combo"
+      ],
+      "complaints": [
+        "Slicer does not report purge volume and purge can only be tweaked globally on the touchscreen mid-print",
+        "Color bleed on light colors with insufficient purge; large prints can waste more filament than they use",
+        "ACE Pro feeder sensors, 4-to-1 splitter and drying heater fail; clogs and filament jams are recurring owner reports",
+        "Slow filament swaps versus Bambu AMS",
+        "Scratched build plates / uneven beds reported; perspex panels scratch easily",
+        "Firmware bugs (false clog errors, Z-homing faults) and weak support in some regions"
+      ],
+      "rating": 4.3,
+      "rating_count": 20,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-s1-review",
+        "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-anycubic-kobra-s1-combo",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1rs6sti/anycubic_regrets/",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1tsrqad/anycubic_kobra_s1_3600_hours_longterm_review/",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1r02wjz/honest_review_after_1000_hour",
+        "https://simplyprint.io/compatibility/anycubic-kobra-s1"
+      ]
+    },
+    "maintenance": {
+      "level": "high",
+      "typical_issues": [
+        "Persistent 'clog detected' / filament-cut errors traced to debris in the 4-to-1 PTFE splitter and ACE Pro feeders",
+        "ACE Pro filament runout/feed sensors breaking; drying heater failure on some units",
+        "Hotend clogs (especially with the early short hotend), Z-homing faults, hotend not seating and scoring the plate",
+        "Extruder filament-sensor flap cracking on early batches (new metal-flap extruder shipped as replacement)",
+        "Long-term owners report weekly minor interventions at 1,000-3,600 h"
+      ],
+      "consumables": [
+        "Hotend / 0.4 mm nozzle (hardened steel or ceramic upgrade)",
+        "ACE Pro feeder modules, sensors and 4-to-1 splitter",
+        "PTFE tubes",
+        "PEI build plate, purge wiper, extruder lever"
+      ],
+      "sources": [
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1nxkbv2/finally_solved_persistent_clogfilamentcut_error",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1tsrqad/anycubic_kobra_s1_3600_hours_longterm_review/",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1r02wjz/honest_review_after_1000_hour",
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-s1-review"
+      ]
+    },
+    "notes": "Media Expert lists 1699.99 zl, in stock, rated 4.3/20; anycubicofficial.pl showed 1569 zl but out of stock, and older/promo offers around 1549-1799 zl have been seen. Price rounded to 1699 (the page shows 1 699,99). Camera is the built-in chamber camera listed in the Combo equipment. Weight 18 kg is Anycubic's printer-only figure; ACE Pro adds ~3.7 kg."
+  },
+  {
+    "model": "Anycubic Kobra S1 Combo (ACE 2 Pro)",
+    "brand": "Anycubic",
+    "price_pln": 1909,
+    "price_url": [
+      "https://pl.anycubic3d.com/products/kobra-s1-combo"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Anycubic PL (official store)",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [250, 250, 250],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 600,
+      "max_accel": 20000,
+      "bed_temp_c": 120,
+      "nozzle_temp_c": 320,
+      "nozzle_mm": 0.4,
+      "multicolor": "ACE 2 Pro: 4 colors standard, expandable to 16; active drying up to 65 C",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 44,
+      "weight_kg": 18.0,
+      "power_w": null,
+      "connectivity": "Wi-Fi 2.4 GHz, LAN mode, USB-A, Anycubic App",
+      "screen": "4.3-inch adjustable touchscreen",
+      "chamber_heating": "none (passive enclosure; active filament drying is in the ACE 2 Pro)"
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Kobra OS on a Klipper-derived proprietary stack; no official open firmware. The S1 generation is supported by community Rinkhals, whereas the newer Kobra X is not.",
+      "cloud_lockin": "Cloud optional; LAN mode and local MQTT allow offline printing with Anycubic Slicer Next (Orca-based). ACE 2 Pro must be used with Anycubic RFID-aware firmware; ACE 1 and ACE 2 Pro cannot be mixed.",
+      "repairability_openness": "Same enclosed S1 chassis with standard hotend/nozzle consumables; ACE 2 Pro is a newer 4-spool active-dryer unit whose feeders are the usual wear point. Community firmware/HA integrations exist.",
+      "notes": "This is the current 'Kobra S1 + ACE 2 Pro Combo' SKU (also sold as Kobra S1 v2 ACE 2 Pro Combo abroad). Anycubic states ACE Pro and ACE 2 Pro are not interchangeable.",
+      "sources": [
+        "https://pl.anycubic3d.com/products/kobra-s1-combo",
+        "https://github.com/rinkhals-community/Rinkhals",
+        "https://eu.anycubic3d.com/products/kobra-s1-ace-2-pro-combo-3d-printer"
+      ]
+    },
+    "consensus": {
+      "verdict": "Same well-liked enclosed CoreXY and 320 C hotend, now with the ACE 2 Pro box (up to 16 colors, 65 C drying). The added drying and higher color count improve on the ACE Pro, but the same software complaints (opaque purge handling, immature Anycubic Slicer) and feeder/clog failure reports carry over. Fewer long-term owner reports exist for the ACE 2 Pro than for the original ACE Pro.",
+      "strengths": [
+        "ACE 2 Pro dries filament up to 65 C while printing; 4 colors out of the box, 16 with expansion",
+        "Fully enclosed CoreXY, 600 mm/s, 20,000 mm/s^2, 320 C hotend, 120 C bed",
+        "Quiet: 44 dB in quiet mode (46 dB standard)",
+        "Slicer Next is Orca-based; LAN mode available"
+      ],
+      "complaints": [
+        "Same slicer limitations: purge volume not shown and only tunable on the printer",
+        "ACE 2 Pro and ACE Pro are incompatible, limiting cheap upgrades/mixing",
+        "Feeder jams, false clog errors and sensor failures reported across the S1/ACE family",
+        "TPU 95A not compatible with ACE 2 Pro; TPU must be run from the spool holder",
+        "Purge waste on color-heavy prints remains high"
+      ],
+      "rating": null,
+      "rating_count": null,
+      "sources": [
+        "https://pl.anycubic3d.com/products/kobra-s1-combo",
+        "https://eu.anycubic3d.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-s1-review",
+        "https://www.ceneo.pl/199117798",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1rs6sti/anycubic_regrets/"
+      ]
+    },
+    "maintenance": {
+      "level": "high",
+      "typical_issues": [
+        "ACE 2 Pro feed jams and filament-tangle/runout sensor faults",
+        "Hotend clogs and filament snapping in the PTFE path",
+        "False clog alerts; requires reloading channels or firmware reset",
+        "First-layer/Z-offset drift on older units",
+        "Drying heater failure reported on the older ACE Pro (same family of parts)"
+      ],
+      "consumables": [
+        "Hotend / 0.4 mm nozzle",
+        "ACE 2 Pro feeder gears and sensors",
+        "PTFE tubes and 4-to-1 hub",
+        "PEI build plate, purge wiper"
+      ],
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/anycubic-kobra-s1-review",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1tsrqad/anycubic_kobra_s1_3600_hours_longterm_review/",
+        "https://www.reddit.com/r/AnycubicKobraS1/comments/1nxkbv2/finally_solved_persistent_clogfilamentcut_error"
+      ]
+    },
+    "notes": "Anycubic PL official store lists 1909 zl (promo from 2499 zl); Ceneo's listing for the ACE 2 Pro combo has shown ~1832 zl, so shop around. Ceneo listing (not fetched directly) rates it without reviews; no reliable rating count found. Price is the official-store figure verified on 2026-12-20."
+  },
+  {
+    "model": "Elegoo Centauri Carbon",
+    "brand": "Elegoo",
+    "price_pln": 969,
+    "price_url": [
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/rodzaj-filamentu_pc",
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-wi-fi",
+      "https://www.x-kom.pl/p/1342523-drukarka-3d-elegoo-centauri-carbon.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Media Expert",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [256, 256, 256],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 500,
+      "max_accel": 20000,
+      "bed_temp_c": 110,
+      "nozzle_temp_c": 320,
+      "nozzle_mm": 0.4,
+      "multicolor": null,
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 55,
+      "weight_kg": 17.5,
+      "power_w": 1100,
+      "connectivity": "Wi-Fi (local Klipper/Fluidd web UI over LAN, no cloud needed), USB-A, no Ethernet",
+      "screen": "4.3-inch touchscreen",
+      "chamber_heating": "none (passive enclosed chamber, no active heater)"
+    },
+    "foss": {
+      "score": 4,
+      "klipper_or_firmware": "Elegoo fork of Klipper with Fluidd as the web interface; reachable directly by IP on LAN. OpenCentauri's COSMOS project offers a full Klipper conversion for Centauri Carbon 1.",
+      "cloud_lockin": "No cloud account required: LAN-only control, local web UI and USB/SD printing are first-class. ElegooSlicer is an OrcaSlicer derivative; Orca/Cura profiles exist.",
+      "repairability_openness": "Good: open wiki, standard-ish mechanical layout, user-replaceable hotend/nozzle and plates, active modding community (COSMOS, klipper mods). Caveats: proprietary brass nozzle thread and no official source for the firmware/schematics.",
+      "notes": "Multicolor was promised as a CANVAS upgrade on the roadmap and then cancelled; Elegoo instead offered coupons toward Centauri Carbon 2. This is the main reason the CC1 is now a single-color-only value pick.",
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/elegoo-centauri-carbon-review",
+        "https://docs.opencentauri.cc/klipper-conversion/cosmos/install",
+        "https://eu.elegoo.com/products/centauri-carbon",
+        "https://all3dp.com/1/the-elegoo-centauri-carbon-is-a-lot-of-3d-printer-for-300/"
+      ]
+    },
+    "consensus": {
+      "verdict": "The printer that made enclosed CoreXY affordable. Tom's Hardware gave it an Editor's Choice and called it the best out-of-the-box Elegoo FDM experience, with premium print quality, 500 mm/s speed and cloud-free Klipper access. Complaints are physical rather than mechanical: no heated chamber, very dim lighting, a weak cool-plate surface, noticeable noise/vibration, and a proprietary nozzle. Multicolor never arrived and the model is being superseded.",
+      "strengths": [
+        "Fast, accurate 500 mm/s CoreXY with 20,000 mm/s^2 acceleration and 32 mm^3/s flow",
+        "Fully enclosed, 320 C hotend, 110 C mains-powered bed; handles ABS/ASA/PC with care",
+        "Klipper fork + Fluidd, LAN access, no cloud requirement",
+        "Excellent print quality out of the box; easy setup and calibration",
+        "Very strong price/performance; huge community and wiki"
+      ],
+      "complaints": [
+        "No chamber heater; chamber only reaches ~40 C passively",
+        "Dim chamber lighting and dark tinted glass make monitoring hard",
+        "Smooth 'cool' plate side has weak adhesion (works better at 60 C, not 30 C)",
+        "Noisy: ~55 dB rated, vibration complaints",
+        "Proprietary brass nozzle; hardened-steel nozzle is an extra purchase",
+        "No multicolor: CANVAS upgrade cancelled after being promised",
+        "Early firmware crashed mid-print (pre-2025 batches); some units need Z-offset tweaks"
+      ],
+      "rating": 4.0,
+      "rating_count": 25,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/elegoo-centauri-carbon-review",
+        "https://all3dp.com/1/the-elegoo-centauri-carbon-is-a-lot-of-3d-printer-for-300/",
+        "https://uk.pcmag.com/3d-printers/159596/elegoo-centauri-carbon",
+        "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-wi-fi",
+        "https://www.howtogeek.com/elegoo-centauri-carbon-review/"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "Nozzle clogs; proprietary brass nozzle wears quickly with abrasive filaments (hardened steel recommended)",
+        "Z-offset drift on early units; re-run auto-calibration after firmware updates",
+        "Cold/smooth plate side loses grip; clean with IPA or use textured side",
+        "Firmware instability on early builds (frozen/crashed prints)",
+        "Nozzle wiper and filament cutter wear; belt and linear-rail lubrication per Elegoo schedule (~3 months)",
+        "Weak chamber lighting and access make inspection awkward"
+      ],
+      "consumables": [
+        "Elegoo brass or hardened-steel 0.4 mm nozzle / hotend assembly",
+        "Dual-sided PEI spring-steel plate",
+        "Nozzle wiper, filament cutter blade",
+        "PTFE tube, lubrication"
+      ],
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/elegoo-centauri-carbon-review",
+        "https://wiki.elegoo.com/centauri-carbon-2-combo/unclogging-the-nozzle",
+        "https://www.reddit.com/r/elegoo/comments/1xzg4te/new_centauri_carbon_2_combo_owner_calibration_and",
+        "https://www.howtogeek.com/elegoo-centauri-carbon-review/"
+      ]
+    },
+    "notes": "Media Expert is running this at 969 zl (down from 1599.99, lowest 30-day 1149); x-kom lists 1449 zl in stock; Botland marks it discontinued. Model is Wi-Fi version, code 50.201.020300. 969 zl is the cheapest verified PL price and the value benchmark for the group."
+  },
+  {
+    "model": "Elegoo Centauri Carbon 2 Combo",
+    "brand": "Elegoo",
+    "price_pln": 1599,
+    "price_url": [
+      "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-2-combo",
+      "https://botland.com.pl/drukarki-3d-elegoo-centauri/27686-drukarka-3d-elegoo-centauri-carbon-2-combo-6932704919965.html"
+    ],
+    "price_checked": "2026-12-20",
+    "shop": "Media Expert",
+    "in_stock_pl": true,
+    "specs": {
+      "build_mm": [256, 256, 256],
+      "kinematics": "CoreXY",
+      "enclosed": true,
+      "max_speed_mm_s": 500,
+      "max_accel": 20000,
+      "bed_temp_c": 110,
+      "nozzle_temp_c": 350,
+      "nozzle_mm": 0.4,
+      "multicolor": "CANVAS: 4-color printing with RFID detection, auto-refill and tangle detection (bundled on Combo)",
+      "camera": true,
+      "auto_leveling": true,
+      "noise_db": 45,
+      "weight_kg": 19.35,
+      "power_w": 1100,
+      "connectivity": "Wi-Fi, USB-A, LAN mode with access code; no Ethernet",
+      "screen": "5-inch capacitive touchscreen",
+      "chamber_heating": "none active; enclosed chamber with thermal cover and auto-controlled smart exhaust grille"
+    },
+    "foss": {
+      "score": 3,
+      "klipper_or_firmware": "Stock ELEGOO OS (proprietary; not Klipper). SSH is removed from firmware v02.00.02.00 onward and downgrades are blocked. A community firmware (CC2 Community 4.4.x / CC2 Control) and OpenCentauri COSMOS Klipper conversion exist but are unofficial, with install caveats.",
+      "cloud_lockin": "Cloud is optional: local LAN mode with access code works with ElegooSlicer and community web UIs. But the stock machine has no local web interface (unlike CC1's Fluidd) and the slicer/app connectivity is buggy; the protocol is undocumented.",
+      "repairability_openness": "Mechanically serviceable: hotend/nozzle, wiper, PTFE tubes and CANVAS modules are replaceable, and Elegoo publishes detailed error-code wiki pages. Electronically locked down (signed firmware, no SSH); CANVAS tube collets on the toolhead are fiddly and can require removing the hub to clear a clog.",
+      "notes": "Not to be confused with 'Centauri 2 Combo' (open-frame, no enclosure) or the non-Combo 'Centauri Carbon 2'. Community firmware support is active but unofficial; stock is the most locked-down of the four printers here.",
+      "sources": [
+        "https://docs.opencentauri.cc/software/updates-cc2",
+        "https://github.com/Neme77/centauri-carbon-2-community",
+        "https://cc2community.tech/",
+        "https://wiki.elegoo.com/centauri-carbon-2-combo/unclogging-the-nozzle",
+        "https://www.tomshardware.com/3d-printing/elegoo-centauri-carbon-2-review"
+      ]
+    },
+    "consensus": {
+      "verdict": "A reliable, fully enclosed four-color CoreXY with a 350 C hardened-steel nozzle and excellent PLA/PETG print quality at a very low price. Reviewers consistently praise the CANVAS feeding and value; the recurring criticisms are substantial purge waste on multicolor jobs, spools hanging outside the enclosure without dry storage, awkward CANVAS/toolhead service (stuck collets, hub removal for clogs), and software/connectivity that still needs polish.",
+      "strengths": [
+        "Enclosed CoreXY, 256 mm cube, 500 mm/s, 20,000 mm/s^2 with 350 C hardened-steel nozzle",
+        "CANVAS 4-color system works reliably, including 95A TPU, with auto-refill and RFID",
+        "Excellent PLA/PETG/engineering-filament print quality; AI camera detection and timelapse",
+        "Quiet: <=45 dB (measured ~44-47 dB), 5-inch touchscreen, bright interior lighting",
+        "Outstanding value: four colors for well under 2,000 zl in Poland"
+      ],
+      "complaints": [
+        "Large purge waste and slow prints with many color changes (single shared nozzle)",
+        "Spools sit outside the enclosure with no dry storage; spool holders only fit 53-58 mm cores",
+        "CANVAS channel jams (errors 1242/1243), filament sensor issues, and hard-to-release tube collets on the toolhead",
+        "Clearing an extruder clog can mean unscrewing the whole 4-in-1 hub",
+        "Slicer/app connectivity inconsistent; no object exclusion; no local web UI out of the box",
+        "TPU needs a printed adapter and the CANVAS cable disconnected"
+      ],
+      "rating": 4.5,
+      "rating_count": 8,
+      "sources": [
+        "https://www.tomshardware.com/3d-printing/elegoo-centauri-carbon-2-review",
+        "https://pcmag.com/reviews/elegoo-centauri-carbon-2-combo",
+        "https://notebookcheck.net/Elegoo-Centauri-Carbon-2-3D-printer-review-Lot-of-features-for-not-a-lot-of-money.1239803.0.html",
+        "https://techradar.com/pro/elegoo-centauri-carbon-2-combo-3d-printer-review",
+        "https://www.mediaexpert.pl/komputery-i-tablety/drukarki-i-urzadzenia-biurowe/drukarki-3d/drukarka-3d-elegoo-centauri-carbon-2-combo",
+        "https://botland.com.pl/drukarki-3d-elegoo-centauri/27686-drukarka-3d-elegoo-centauri-carbon-2-combo-6932704919965.html"
+      ]
+    },
+    "maintenance": {
+      "level": "medium",
+      "typical_issues": [
+        "CANVAS filament jams and 'cannot unload' (error 1242); often broken filament in tubes or the 4-in-1 splitter",
+        "Extruder clogs reported after ~10 prints and mid-job (error 1243); clearing may require hub/toolhead disassembly",
+        "Filament sensor faults in the printhead; CANVAS sensitive to deformed filament tips",
+        "Default Z-offset slightly low causing wavy first layers until bed is lowered ~0.025 mm",
+        "Purge waste and filament waste on multicolor jobs",
+        "Belt/rail lubrication and hotend wipe routines; nozzle wear with CF/GF filaments"
+      ],
+      "consumables": [
+        "Hotend kit / 0.4 mm hardened-steel nozzle (CC2 hotends are not interchangeable with CC1)",
+        "Nozzle wiper, filament cutter, PTFE tubes and collets",
+        "CANVAS feeder modules / filament hub",
+        "Dual-sided PEI build plate, HEPA + activated-carbon filter"
+      ],
+      "sources": [
+        "https://wiki.elegoo.com/centauri-carbon-2-combo/unclogging-the-nozzle",
+        "https://wiki.elegoo.com/centauri-carbon-2-combo/errorcode-1243",
+        "https://www.reddit.com/r/elegoo/comments/1yfjff3/",
+        "https://www.reddit.com/r/elegoo/comments/1wkje09/cc2_canvas_channel_2_jam_error_1242_on_a_brand/",
+        "https://notebookcheck.net/Elegoo-Centauri-Carbon-2-3D-printer-review-Lot-of-features-for-not-a-lot-of-money.1239803.0.html"
+      ]
+    },
+    "notes": "Media Expert 1599 zl, in stock (delivery next day), rated 4.5/8; Botland 1729 zl with delivery ~22.01.2027 (Botland rating 4.92/13); Morele ~1773 zl. Media Expert's own category page also shows 1609.42 zl, so 1599 is the product-page price. 1100 W and 19.35 kg are Elegoo's figures for the full Combo."
+  }
+]

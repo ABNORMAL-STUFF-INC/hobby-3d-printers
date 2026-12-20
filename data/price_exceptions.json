@@ -1,0 +1,7 @@
+{
+  "Elegoo Centauri Carbon": "Dataset uses the Media Expert promotional price (969 zl, 'promowana oferta'); x-kom and MediaMarkt list 1369 zl. Treated as a promo price and flagged in the report.",
+  "Bambu Lab P1S": "x3dshop.com listed 1269 zl against Botland 1584 zl. x3dshop is a discount marketplace; Botland (1590) and Ceneo support 1584. Kept Botland price, outlier noted.",
+  "Bambu Lab P1S + AMS (Combo)": "x3dshop.com listed 1730 zl (meta) vs Ceneo lowest 2128 zl from a traceable shop. Outlier not used.",
+  "Anycubic Kobra S1 Combo (ACE 2 Pro)": "Regex fallback on the Anycubic PL page picked up 909 zl, which is the standalone ACE 2 Pro box; the JSON price on the same page is 1909.00 zl. False positive.",
+  "Prusa CORE One+ (Gen 2) - assembled": "Excluded from the dataset (5799 zl > 5000 zl cap); check record is a leftover from the pre-filter dataset."
+}

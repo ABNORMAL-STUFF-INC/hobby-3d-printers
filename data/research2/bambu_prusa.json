@@ -1,0 +1,587 @@
+{
+ "printers": [
+  {
+   "model": "Bambu Lab H2S",
+   "brand": "Bambu Lab",
+   "price_pln": 4849,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-bambu-lab-h2s/27146-drukarka-3d-bambu-lab-h2s-6937285511935.html"
+   ],
+   "price_checked": "2026-12-20",
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "specs": {
+    "build_mm": [
+     340,
+     320,
+     340
+    ],
+    "kinematics": "CoreXY (enclosed, aluminium/steel chassis)",
+    "enclosed": true,
+    "max_speed_mm_s": 1000,
+    "max_accel": 20000,
+    "bed_temp_c": 120,
+    "nozzle_temp_c": 350,
+    "nozzle_mm": 0.4,
+    "multicolor": "None included; AMS 2 Pro optional (4 spools, active 65 C drying), also accepts legacy AMS and AMS HT - up to 4x AMS 2 Pro + 8x AMS HT = 24 colours; AMS lite not supported",
+    "camera": true,
+    "auto_leveling": true,
+    "noise_db": 50,
+    "weight_kg": 30,
+    "power_w": 2050,
+    "connectivity": "Wi-Fi 2.4/5 GHz (802.11 a/b/g/n), USB port + 8 GB eMMC; no Ethernet",
+    "screen": "5-inch 1280x720 touchscreen",
+    "chamber_heating": "Active, up to 65 C (G3 + HEPA H12 + activated carbon filtration; Adaptive Airflow)"
+   },
+   "foss": {
+    "score": 2,
+    "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper) on a 4-core ARM A7 host plus Cortex-M4/M7 motion controllers and a 2 TOPS NPU; Bambu Studio slicer (AGPL-3.0) ships a closed networking plugin. G-code from Cura/PrusaSlicer/SuperSlicer is accepted with limited advanced features.",
+    "cloud_lockin": "Cloud account + Bambu Handy app are the default workflow. LAN-only mode and USB/SD printing work; since the 2025 Authorization Control firmware, third-party control needs Bambu Connect or the unsupported Developer Mode (cloud off). AMS 2 Pro / AMS HT are proprietary and RFID-aware.",
+    "repairability_openness": "Official spare-parts store, wiki repair guides and quick-swap hotends/nozzles; Botland is the PL distributor with in-country service. No schematics, firmware source or custom firmware; several parts are vendor-only and the laser / Vision Encoder accessories are locked to Bambu's stack.",
+    "notes": "Same closed-ecosystem position as P2S and X2D: Bambu's public line is open slicer code, private firmware and cloud. The 2026 Software Freedom Conservancy dispute over libbambu_networking and the OrcaSlicer fork is unresolved. CNC Kitchen's summary is blunt: if you want an open printer, do not buy any Bambu Lab machine.",
+    "sources": [
+     "https://wiki.openbambu.org/firmware/authorization-control",
+     "https://wiki.openbambu.org/guides/connection-modes",
+     "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+     "https://sfconservancy.org/news/2026/may/18/bambu-studio-3d-printer-agpl-violation-response/",
+     "https://www.cnckitchen.com/blog/bambu-lab-h2s-review"
+    ]
+   },
+   "consensus": {
+    "verdict": "Tom's Hardware Editor's Choice ('The One We Wanted', Aug 2025): a single-nozzle H2D with a 340 x 320 x 340 mm chamber for about $800 less, with excellent print quality, fast CoreXY motion and a genuinely heated 65 C chamber. TechRadar scored it 4.5/5; CNC Kitchen found PLA/PETG/ASA quality excellent and called it the large-format machine to buy if you mostly print one material. Complaints centre on price, the closed ecosystem, the single nozzle's purge waste on colour changes, the missing nozzle camera, and - per CNC Kitchen - the HEPA/carbon path not actually filtering PLA/PETG exhaust.",
+    "strengths": [
+     "340 x 320 x 340 mm build volume (more than twice the X1's) with 350 C nozzle, 120 C bed and active 65 C chamber",
+     "Fast: up to 1000 mm/s and 20,000 mm/s^2; Tom's printed a speed Benchy in 25 min 28 s",
+     "New servo extruder handles flexibles well - CNC Kitchen printed 30D TPU and Tom's a collapsible TPU bottle",
+     "Hands-off auto levelling, vibration compensation, flow calibration, 23 sensors and AI failure detection",
+     "Adaptive Airflow lets it print PLA with the door closed; HEPA H12 + carbon filtration",
+     "AMS 2 Pro optional and doubles as a 65 C filament dryer; legacy AMS is compatible",
+     "Excellent dimensional accuracy and surface finish on PLA, PETG and PAHT-CF in both reviews"
+    ],
+    "complaints": [
+     "Single nozzle means high purge waste on multicolour jobs; not a true multi-material machine (CNC Kitchen, Tom's)",
+     "Expensive, with proprietary replacement parts and a closed firmware/cloud ecosystem",
+     "No nozzle camera and no dual-nozzle upgrade (CNC Kitchen: the nozzle camera and 40 W laser are the H2D features lost)",
+     "Bed runs about 10 C cooler at the corners than the centre (CNC Kitchen thermal test)",
+     "HEPA/carbon exhaust filtration does not actually capture PLA/PETG fumes on current firmware (CNC Kitchen)",
+     "AMS 2 Pro cannot dry while printing; feeding TPU or brittle filament from the rear is awkward against a wall",
+     "30 kg and higher power draw - CNC Kitchen measured >60% more energy than an X1 on the same Benchy"
+    ],
+    "rating": 5.0,
+    "rating_count": 6,
+    "sources": [
+     "https://www.tomshardware.com/3d-printing/bambu-lab-h2s-review-the-one-we-wanted",
+     "https://www.techradar.com/pro/bambu-lab-h2s-3d-printer-review",
+     "https://www.cnckitchen.com/blog/bambu-lab-h2s-review",
+     "https://botland.com.pl/drukarki-3d-bambu-lab-h2s/27146-drukarka-3d-bambu-lab-h2s-6937285511935.html"
+    ]
+   },
+   "maintenance": {
+    "level": "low",
+    "typical_issues": [
+     "Nozzle/extruder clogs and false 'extruder overloaded / clogged' alarms from filament debris or a loose PTFE path (Bambu wiki and forum)",
+     "AMS 2 Pro feed/retraction faults; drying is disabled while printing (power limit) and unofficial heaters can damage the unit",
+     "Bed temperature about 10 C lower at the corners; large edge parts may need a higher setpoint or raft",
+     "Filtered exhaust does not capture PLA/PETG fumes (CNC Kitchen) - ABS/PC still need room ventilation",
+     "Rear filament feed for TPU/brittle materials is hard to reach when the printer sits against a wall",
+     "Wiper/cutter wear, belt tension and rail lubrication; 30 kg makes the machine hard to move"
+    ],
+    "consumables": [
+     "0.4 mm H2-series hotend/nozzle (quick-swap; hardened for CF/GF)",
+     "Nozzle wiper / filament cutter blade",
+     "PTFE tubes and AMS 2 Pro feeder parts",
+     "G3 pre-filter + HEPA H12 + activated-carbon filter",
+     "PEI build plate, belts, lubricant"
+    ],
+    "sources": [
+     "https://www.cnckitchen.com/blog/bambu-lab-h2s-review",
+     "https://www.tomshardware.com/3d-printing/bambu-lab-h2s-review-the-one-we-wanted",
+     "https://wiki.bambulab.com/en/h2s/troubleshooting/nozzle-clog",
+     "https://forum.bambulab.com/t/h2s-saying-the-hotend-extruder-is-clogged-when-they-are-not/231987",
+     "https://botland.com.pl/drukarki-3d-bambu-lab-h2s/27146-drukarka-3d-bambu-lab-h2s-6937285511935.html"
+    ]
+   },
+   "notes": "4849 zl is the single-extruder H2S with NO AMS, in stock at Botland (JSON-LD InStock, 5.0/6 shop reviews). The H2S Combo (printer + one AMS 2 Pro) is 5539 zl at Botland, in stock with 57 reviews - over the 5000 zl cap, so not listed separately. A 10 W Laser Combo also exists. Confirmed no AMS in this SKU (Botland: 'System AMS: kompatybilny - brak w zestawie'). Noise: Bambu FAQ 50 dB average / 55.6 dB peak at 1 m (40 dB background). Two built-in cameras (chamber Live View + toolhead) plus optional Bird's Eye; no nozzle camera. 30 kg, 2050 W at 220 V."
+  },
+  {
+   "model": "Bambu Lab X2D Combo + 2x AMS 2 Pro",
+   "brand": "Bambu Lab",
+   "price_pln": 4852.6,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-bambu-lab-x2/29510-drukarka-3d-bambu-lab-x2d-combo-z-podwojnym-systemem-ams-2-pro.html"
+   ],
+   "price_checked": "2026-12-20",
+   "shop": "Botland",
+   "in_stock_pl": false,
+   "specs": {
+    "build_mm": [
+     256,
+     256,
+     260
+    ],
+    "kinematics": "CoreXY",
+    "enclosed": true,
+    "max_speed_mm_s": 1000,
+    "max_accel": 20000,
+    "bed_temp_c": 120,
+    "nozzle_temp_c": 300,
+    "nozzle_mm": 0.4,
+    "multicolor": "AMS 2 Pro x2 included (8 spools, active drying to 65 C) + Filament Track Switch; dual nozzle; up to 25 colours with additional AMS units",
+    "camera": true,
+    "auto_leveling": true,
+    "noise_db": null,
+    "weight_kg": 21.25,
+    "power_w": 1600,
+    "connectivity": "Dual-band Wi-Fi, USB port + 8 GB eMMC; no Ethernet",
+    "screen": "5-inch 1280x720 touchscreen",
+    "chamber_heating": "Active, up to 65 C (G3 + HEPA H12 + activated carbon filtration)"
+   },
+   "foss": {
+    "score": 2,
+    "klipper_or_firmware": "Proprietary Bambu firmware (closed, signed; no Klipper) on the same dual-Cortex-M4/M7 motion board as P2S; Bambu Studio slicer (AGPL-3.0) with closed networking plugin.",
+    "cloud_lockin": "Cloud account default; LAN-only mode available; third-party control restricted by 2025 Authorization Control firmware to Bambu Connect or unsupported Developer Mode (cloud off).",
+    "repairability_openness": "Official spare parts, wiki and PL service; no open firmware, no schematics, no custom firmware support. Dual hotends are user-swappable.",
+    "notes": "Same closed-ecosystem status as P2S. Bambu's public position: open slicer code, private cloud. 2026 AGPL/SFC dispute is unresolved and does not change firmware openness. Two AMS 2 Pro units add two more proprietary feed paths.",
+    "sources": [
+     "https://wiki.openbambu.org/firmware/authorization-control",
+     "https://wiki.openbambu.org/guides/connection-modes",
+     "https://blog.bambulab.com/setting-the-record-straight-on-cloud-access-and-community/",
+     "https://simplyprint.io/compatibility/bambu-lab"
+    ]
+   },
+   "consensus": {
+    "verdict": "Same printer and the same verdict as the single-AMS X2D Combo already in the dataset: Tom's Hardware and PCMag Editors' Choice, Notebookcheck 'very good', CNC Kitchen's pick over the P2S. The extra AMS 2 Pro and Filament Track Switch raise capacity to eight spools/colours out of the box, but the X2D still has only one AMS output feeding one nozzle, so the second box adds capacity and drying rather than new multicolour capability - and doubles AMS upkeep.",
+    "strengths": [
+     "Second nozzle cuts purge waste and gives clean soluble/breakaway supports (Tom's saved 101 g on one print)",
+     "Active 65 C chamber plus 120 C bed and G3/HEPA H12/carbon filtration",
+     "Faster main nozzle (1000 mm/s, 20,000 mm/s^2), 1.5GT belts reduce VFA",
+     "Two cameras, 31 sensors, auto bed levelling, hardened nozzles on both hotends",
+     "8 spools / 8 colours out of the box with 2x AMS 2 Pro (up to 25 colours with more units), both with 65 C drying"
+    ],
+    "complaints": [
+     "Auxiliary nozzle is Bowden-fed: 200 mm/s cap, some parts ~2x slower, no TPU, no clog detection, ~20 mm less width",
+     "AMS 2 Pro has one output - only one nozzle is fed automatically",
+     "300 C hotend ceiling (H2 series does 350 C); filtration reduces but does not eliminate odour",
+     "Aux-nozzle clogs reported when printing soft supports in a 65 C chamber; only one AMS output and no USB stick in box",
+     "Second AMS adds another 4-spool desiccant/PTFE/feeder wear point and requires the Filament Track Switch; 4852.60 zl is 1153.60 zl more than the single-AMS Combo"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "sources": [
+     "https://www.tomshardware.com/3d-printing/bambu-lab-x2d-review",
+     "https://pcmag.com/reviews/bambu-lab-x2d",
+     "https://notebookcheck.net/Bambu-Lab-X2D-Combo-review-Dual-nozzle-3D-printer-tested.1311491.0.html",
+     "https://cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+     "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+     "https://botland.com.pl/drukarki-3d-bambu-lab-x2/29510-drukarka-3d-bambu-lab-x2d-combo-z-podwojnym-systemem-ams-2-pro.html"
+    ]
+   },
+   "maintenance": {
+    "level": "medium",
+    "typical_issues": [
+     "Aux (right) nozzle clogs - hot-chamber pocket softens support filament; turn chamber heater off for soft supports",
+     "Filament-load errors where broken filament hides above the nozzle; no clog detection on the Bowden side",
+     "Nozzle-switch / parking calibration faults",
+     "AMS 2 Pro cannot dry while printing (power limit) and third-party heaters can damage it",
+     "Two AMS 2 Pro units: double PTFE-tube wear, desiccant changes and feeder/retraction faults; the Filament Track Switch adds another tube path to keep clean"
+    ],
+    "consumables": [
+     "Two 0.4 mm hardened-steel hotends (interchangeable)",
+     "G3 pre-filter + HEPA H12 + carbon filter",
+     "PEI plate",
+     "Nozzle wiper, belts, lubricant",
+     "AMS 2 Pro desiccant, PTFE tubes and feeder gears (x2 sets)"
+    ],
+    "sources": [
+     "https://forum.bambulab.com/t/challenges-with-the-x2d-auxiliary-nozzle-feed/258876",
+     "https://printer-hub.com/posts/bambu-lab-x2d-known-issues",
+     "https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch",
+     "https://botland.com.pl/drukarki-3d-bambu-lab-x2/29510-drukarka-3d-bambu-lab-x2d-combo-z-podwojnym-systemem-ams-2-pro.html"
+    ]
+   },
+   "notes": "This is Botland's 'X2D Combo z podwojnym systemem AMS 2 Pro' SKU at 4852.60 zl, on backorder (JSON-LD BackOrder; in_stock_pl=false). Differences vs the 3699 zl 'Bambu Lab X2D Combo' already in the dataset: + second AMS 2 Pro, + Filament Track Switch, + external exhaust fan kit, 8 spools/colours out of the box, 21.25 kg total (16.25 kg printer + 2 x 2.5 kg AMS). Printer hardware otherwise identical (dual nozzle, 65 C chamber, 1000 mm/s, 25 colours max). 1153.60 zl more than the single-AMS Combo."
+  },
+  {
+   "model": "Prusa MK4S - assembly kit",
+   "brand": "Prusa Research",
+   "price_pln": 3395,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+   ],
+   "price_checked": "2026-12-20",
+   "shop": "Botland.pl (Prusa PL Holiday Sale: 2990 zl)",
+   "in_stock_pl": true,
+   "specs": {
+    "build_mm": [
+     250,
+     210,
+     220
+    ],
+    "kinematics": "Cartesian bed-slinger (Nextruder direct drive, 0.9 deg XY steppers, 10 mm Z rods)",
+    "enclosed": false,
+    "max_speed_mm_s": null,
+    "max_accel": null,
+    "bed_temp_c": 120,
+    "nozzle_temp_c": 290,
+    "nozzle_mm": 0.4,
+    "multicolor": "Not included; optional MMU3 (up to 5 filaments) sold separately",
+    "camera": false,
+    "auto_leveling": true,
+    "noise_db": null,
+    "weight_kg": 7,
+    "power_w": 240,
+    "connectivity": "Ethernet, Wi-Fi (detachable ESP module), USB; NFC; PrusaConnect/PrusaLink optional",
+    "screen": "3.5-inch 65k-colour graphic LCD with rotary encoder (not touch)",
+    "chamber_heating": null
+   },
+   "foss": {
+    "score": 5,
+    "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+    "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates; the Wi-Fi module can be unplugged.",
+    "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable: MK4 -> MK4S upgrade kit ($99), MMU3, GPIO hackerboard, accelerometer.",
+    "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+    "sources": [
+     "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+     "https://github.com/prusa3d/PrusaSlicer",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+     "https://www.prusa3d.com/page/open-source-at-prusa-research_236812/"
+    ]
+   },
+   "consensus": {
+    "verdict": "Tom's Hardware Editor's Choice ('Precisely Right'): the high-flow Bondtech CHT nozzle and 360-degree cooling make the MK4S as fast as or faster than Bambu rivals, with a perfect first layer, very quiet operation and either kit or assembled options; the only 'reason to avoid' Tom's lists is the price. TechRadar scored it 4.8/5 and called it a top 3D printer for reliability, print consistency and long-term repairability, while warning it is pricey and open-frame.",
+    "strengths": [
+     "High-flow 0.4 mm Prusa Nozzle High-Flow CHT (24 mm^3/s on Prusament PLA, ~50% over MK4) plus 360-degree cooling",
+     "Load-cell first-layer calibration gives a perfect first layer; input shaping and pressure advance",
+     "Very quiet in Tom's testing; steel frame and 0.9-degree XY steppers",
+     "Fully open firmware, PrusaSlicer, public CAD, offline operation and long spare-parts support",
+     "Available as a kit or assembled; MK4 owners can upgrade for $99; MMU3, GPIO and accelerometer options",
+     "Excellent long-term reliability reputation and 24/7 Prusa support"
+    ],
+    "complaints": [
+     "Expensive next to a P2S Combo or K2 Combo with similar speed",
+     "Open frame: ABS/ASA/PC need the optional enclosure; no chamber heater",
+     "250 x 210 x 220 mm bed and 290 C nozzle ceiling - less volume and heat than the Bambu H2S/X2D",
+     "No camera or AI failure detection; Prusa publishes no max speed, acceleration or noise figures",
+     "Multicolour requires MMU3 (extra cost, more waste and tuning)",
+     "TechRadar: print quality affected at maximum speed; beginners are better served by a cheaper machine"
+    ],
+    "rating": 5.0,
+    "rating_count": 3,
+    "sources": [
+     "https://www.tomshardware.com/3d-printing/prusa-mk4s-review",
+     "https://www.techradar.com/pro/original-prusa-mk4s-3d-printer-review",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+     "https://botland.com.pl/drukarki-3d-prusa/23184-drukarka-3d-oryginalna-prusa-mk4s-zestaw-do-samodzielnego-montazu-8594173671638.html"
+    ]
+   },
+   "maintenance": {
+    "level": "low",
+    "typical_issues": [
+     "Load-cell calibration drift: the most common MK4/MK4S complaint - first layer slowly goes high or low; re-run First Layer Calibration every 2-3 months or after toolhead service",
+     "'Nozzle cleaning failed' errors, especially after firmware updates or with TPU oozing at start",
+     "High-flow CHT nozzle oozes at idle and strings more than a standard nozzle; tune wipe/retraction",
+     "PETG on the smooth satin sheet bonds aggressively - use glue stick or the textured sheet",
+     "Heater cartridge, thermistor or toolhead connector faults can trip 'stuck on heating'; check before power-cycling repeatedly",
+     "Nozzle wiper, belts and PEI sheets wear; periodic lubrication"
+    ],
+    "consumables": [
+     "0.4 mm Prusa Nozzle High-Flow CHT (brass stock; hardened ObXidian optional)",
+     "PEI print sheets (textured / satin)",
+     "Nozzle wiper, belt set, lubricant",
+     "Heater cartridge, thermistor, hotend fan",
+     "Optional HEPA filter (with enclosure)"
+    ],
+    "sources": [
+     "https://whyitfailed.fyi/blog/prusa-mk4-mk4s-common-issues-and-fixes",
+     "https://help.prusa3d.com/article/nozzle-cleaning-failed-31834-core-one-35834-core-one-l-26834-mk4s-13834-mk4-27834-mk3-9s-21834-mk3-9-17834-xl_689429",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/",
+     "https://www.tomshardware.com/3d-printing/prusa-mk4s-review"
+    ]
+   },
+   "notes": "Still sold on 20 Dec 2026: Prusa's MK4S page and PL store are live and Botland has the kit InStock at 3395 zl (5.0/3 shop reviews). Prusa's PL store currently shows a Holiday Sale kit price of 2990 zl (assembled 4090 zl) with a 3-4 week lead time - that is the cheapest verified offer if the sale holds; regular Botland price is 3395 zl. The original MK4 is no longer sold new: Prusa's MK4 product URL now serves the MK4S, and MK4 owners get a $99 upgrade kit. Open frame; enclosure optional. Prusa publishes no max speed/acceleration figure, so those are null."
+  },
+  {
+   "model": "Prusa MK4S - assembled",
+   "brand": "Prusa Research",
+   "price_pln": 4399,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana-8594173671621.html",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+   ],
+   "price_checked": "2026-12-20",
+   "shop": "Botland.pl (Prusa PL Holiday Sale: 4090 zl)",
+   "in_stock_pl": true,
+   "specs": {
+    "build_mm": [
+     250,
+     210,
+     220
+    ],
+    "kinematics": "Cartesian bed-slinger (Nextruder direct drive, 0.9 deg XY steppers, 10 mm Z rods)",
+    "enclosed": false,
+    "max_speed_mm_s": null,
+    "max_accel": null,
+    "bed_temp_c": 120,
+    "nozzle_temp_c": 290,
+    "nozzle_mm": 0.4,
+    "multicolor": "Not included; optional MMU3 (up to 5 filaments) sold separately",
+    "camera": false,
+    "auto_leveling": true,
+    "noise_db": null,
+    "weight_kg": 7,
+    "power_w": 240,
+    "connectivity": "Ethernet, Wi-Fi (detachable ESP module), USB; NFC; PrusaConnect/PrusaLink optional",
+    "screen": "3.5-inch 65k-colour graphic LCD with rotary encoder (not touch)",
+    "chamber_heating": null
+   },
+   "foss": {
+    "score": 5,
+    "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+    "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates; the Wi-Fi module can be unplugged.",
+    "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers (no glue, no locked bootloader). Upgradable: MK4 -> MK4S upgrade kit ($99), MMU3, GPIO hackerboard, accelerometer.",
+    "notes": "Explicitly: firmware and PrusaSlicer are open source (GPLv3 / AGPLv3), and the printer prints offline without an account. Prusa states 'no cloud dependency, no locked bootloaders'.",
+    "sources": [
+     "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+     "https://github.com/prusa3d/PrusaSlicer",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+    ]
+   },
+   "consensus": {
+    "verdict": "Same MK4S as the kit: Tom's Hardware Editor's Choice, TechRadar 4.8/5. The assembled version removes the multi-hour build and normally adds a 1 kg Prusament PLA spool (Tom's US review unit); the only substantive complaint remains the price. It is still an open-frame bed-slinger, so the optional enclosure is needed for ABS/ASA/PC.",
+    "strengths": [
+     "Same print quality and speed as the kit: CHT high-flow nozzle, 360-degree cooling, load-cell first layer",
+     "Ready to print out of the box - no assembly",
+     "Very quiet; open firmware, PrusaSlicer, offline operation and public CAD",
+     "Spare parts, 24/7 support and upgrade paths (MMU3, GPIO, accelerometer)",
+     "Tom's US assembled review unit included a full 1 kg Prusament PLA spool (PL bundle contents to confirm)"
+    ],
+    "complaints": [
+     "Premium price; a P2S Combo or K2 Combo undercuts it with enclosure and multicolour",
+     "Open frame, 250 x 210 x 220 mm, 290 C nozzle",
+     "No camera or AI detection; no official speed/acceleration/noise figures",
+     "Multicolour needs MMU3; enclosure needed for engineering filaments"
+    ],
+    "rating": 4.75,
+    "rating_count": 4,
+    "sources": [
+     "https://www.tomshardware.com/3d-printing/prusa-mk4s-review",
+     "https://www.techradar.com/pro/original-prusa-mk4s-3d-printer-review",
+     "https://botland.com.pl/drukarki-3d-prusa/23183-drukarka-3d-oryginalna-prusa-mk4s-zmontowana-8594173671621.html"
+    ]
+   },
+   "maintenance": {
+    "level": "low",
+    "typical_issues": [
+     "Load-cell calibration drift and first-layer errors; re-run First Layer Calibration periodically",
+     "Nozzle-cleaning failures after firmware updates or with TPU",
+     "High-flow nozzle ooze and stringing; satin-sheet PETG bonding",
+     "Heater/thermistor/connector faults; nozzle wiper and belt wear"
+    ],
+    "consumables": [
+     "0.4 mm Prusa Nozzle High-Flow CHT (hardened ObXidian optional)",
+     "PEI sheets, nozzle wiper, belts, lubricant",
+     "Heater cartridge, thermistor, fan"
+    ],
+    "sources": [
+     "https://whyitfailed.fyi/blog/prusa-mk4-mk4s-common-issues-and-fixes",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-kit/"
+    ]
+   },
+   "notes": "Botland lists this SKU as 'Oryginalna Prusa MK4S - zmontowana' at 4399 zl, InStock (4.75/4 shop reviews) - this is the offer historically described as 'Prusa MK4 assembled'. The MK4 (non-S) is discontinued; Prusa's own assembled Holiday Sale price is 4090 zl with a 3-4 week lead time. Kit is 3395 zl at Botland, so the assembly premium is 1004 zl. Tom's US assembled review unit included a 1 kg Prusament PLA spool; Polish bundle contents should be confirmed."
+  },
+  {
+   "model": "Prusa MK4S Enclosure Bundle - assembly kit",
+   "brand": "Prusa Research",
+   "price_pln": 4671,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-prusa/26401-drukarka-3d-original-prusa-mk4s-enclosure-bundle-do-samodzielnego-montazu.html",
+    "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-enclosure-bundle/"
+   ],
+   "price_checked": "2026-12-20",
+   "shop": "Botland.pl (Prusa PL Holiday Sale: 4663 zl)",
+   "in_stock_pl": true,
+   "specs": {
+    "build_mm": [
+     250,
+     210,
+     220
+    ],
+    "kinematics": "Cartesian bed-slinger (Nextruder direct drive, 0.9 deg XY steppers, 10 mm Z rods) inside a passive Original Prusa Enclosure",
+    "enclosed": true,
+    "max_speed_mm_s": null,
+    "max_accel": null,
+    "bed_temp_c": 120,
+    "nozzle_temp_c": 290,
+    "nozzle_mm": 0.4,
+    "multicolor": "Not included; optional MMU3 (up to 5 filaments) sold separately",
+    "camera": false,
+    "auto_leveling": true,
+    "noise_db": null,
+    "weight_kg": 17.6,
+    "power_w": 240,
+    "connectivity": "Ethernet, Wi-Fi (detachable ESP module), USB; NFC; PrusaConnect/PrusaLink optional",
+    "screen": "3.5-inch 65k-colour graphic LCD with rotary encoder (not touch)",
+    "chamber_heating": "Passive, up to 45 C (Original Prusa Enclosure, heated by the bed; no active heater; HEPA filtration optional, not included)"
+   },
+   "foss": {
+    "score": 5,
+    "klipper_or_firmware": "Prusa Buddy firmware - GPLv3, full source on GitHub (Prusa-Firmware-Buddy); user can modify, compile and flash. Not Klipper. Slicer: PrusaSlicer, AGPL-3.0, free; EasyPrint/Prusa Connect optional.",
+    "cloud_lockin": "None required. Works fully offline: slicer runs locally, print from USB drive with no account. Prusa Connect/PrusaLink/LAN are optional conveniences, not gates; the Wi-Fi module can be unplugged.",
+    "repairability_openness": "CAD files public, printable replacement parts, 24/7 support, spare parts stocked for years, designed to be fully disassembled with screwdrivers. Enclosure is steel/PETG, kit-built and can be upgraded with Prusa's LED, advanced HEPA filtration, lock and fire-suppression add-ons.",
+    "notes": "Same open firmware/slicer and offline operation as the bare MK4S; the enclosure adds only mechanical/thermal parts, no new electronics.",
+    "sources": [
+     "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+     "https://github.com/prusa3d/PrusaSlicer",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-enclosure-bundle/"
+    ]
+   },
+   "consensus": {
+    "verdict": "The same Editor's Choice MK4S plus the Original Prusa Enclosure: a 45 C passive chamber that stabilises temperature and cuts noise, making ABS/ASA/PC viable. Reviews of the MK4S itself are unchanged (Tom's Editor's Choice, TechRadar 4.8/5); the enclosure is not a heated chamber and its HEPA 'Advanced Filtration' is a paid extra, so it is not a like-for-like rival to an enclosed CoreXY with a 65 C heater.",
+    "strengths": [
+     "Everything the bare MK4S offers: CHT high-flow nozzle, 360-degree cooling, perfect first layer, quiet operation",
+     "Factory Original Prusa Enclosure included - stable 45 C chamber, less noise and draughts, better ABS/ASA/PC results",
+     "Fully open firmware, PrusaSlicer, public CAD and offline printing",
+     "Kit-built enclosure plus upgradeable MK4S platform; official Prusa and Botland support in PL",
+     "Bundle is only 8 zl above Prusa's own sale price at Botland and 1276 zl over the bare kit at Botland"
+    ],
+    "complaints": [
+     "Enclosure is passive (45 C max), not actively heated; HEPA filtration, LED, lock and fire suppression are extra",
+     "Still an open-bed-slinger under the shell: slower on paper and smaller (250 x 210 x 220 mm) than Bambu CoreXY rivals",
+     "No camera or AI detection; 290 C nozzle",
+     "Price: 4671 zl is close to an enclosed 256 mm multicolour CoreXY (a P2S Combo lists at 2718 zl, currently backorder)",
+     "Enclosure assembly adds a second, long build; large footprint: enclosure 530 x 545 x 640-715 mm deep depending on LCD position"
+    ],
+    "rating": 5.0,
+    "rating_count": 1,
+    "sources": [
+     "https://www.tomshardware.com/3d-printing/prusa-mk4s-review",
+     "https://www.techradar.com/pro/original-prusa-mk4s-3d-printer-review",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-enclosure-bundle/",
+     "https://botland.com.pl/drukarki-3d-prusa/26401-drukarka-3d-original-prusa-mk4s-enclosure-bundle-do-samodzielnego-montazu.html"
+    ]
+   },
+   "maintenance": {
+    "level": "low",
+    "typical_issues": [
+     "Same MK4S load-cell drift, nozzle-cleaning failures and CHT ooze as the bare printer",
+     "Enclosure panels, door and hinges need occasional tightening; PETG printed parts can creep in a hot chamber",
+     "Chamber warm-up is slow and reaches only ~45 C by bed heat; add HEPA filter for fume-sensitive rooms",
+     "Nozzle wiper, belts, PEI sheets and fans wear as on the bare MK4S"
+    ],
+    "consumables": [
+     "0.4 mm Prusa Nozzle High-Flow CHT (hardened ObXidian optional)",
+     "PEI sheets, nozzle wiper, belts, lubricant",
+     "Optional Original Prusa Enclosure HEPA filter / LED / lock kit",
+     "Heater cartridge, thermistor, fan"
+    ],
+    "sources": [
+     "https://whyitfailed.fyi/blog/prusa-mk4-mk4s-common-issues-and-fixes",
+     "https://www.prusa3d.com/pl/produkt/original-prusa-mk4s-enclosure-bundle/",
+     "https://botland.com.pl/drukarki-3d-prusa/26401-drukarka-3d-original-prusa-mk4s-enclosure-bundle-do-samodzielnego-montazu.html"
+    ]
+   },
+   "notes": "Bundle contents confirmed from Botland: MK4S kit + complete Original Prusa Enclosure + double-sided spring-steel PEI sheet + bearing grease + spool holder + tool set (universal wrench, 13-16 wrench, pliers, hex/Torx keys) + 2 x 25 g Prusament samples + alcohol wipes + nozzle needle + USB drive with sample G-code + 3D Printing Handbook. Botland 4671 zl InStock (5.0/1 shop review); Prusa PL Holiday Sale 4663 zl kit / 5708 zl assembled. The enclosure is the passive steel/PETG Original Prusa Enclosure (10.6 kg net; 7 kg printer + 10.6 kg enclosure = 17.6 kg), max 45 C, HEPA 'Advanced Filtration' sold separately. Not to be confused with an actively heated chamber."
+  }
+ ],
+ "resin": [
+  {
+   "model": "Elegoo Saturn 4 Ultra",
+   "price_pln": 1339,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-elegoo-saturn/25515-drukarka-3d-elegoo-saturn-4-ultra-zywiczna-6976021767946.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "10-inch 12K (11520 x 5120, 19 x 24 um) mSLA with Tilt Release vat, AI camera, auto-levelling and claimed 150 mm/h; 218.9 x 122.9 x 220 mm, the value 10-inch resin workhorse - the 16K model is only 360 zl more.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-elegoo-saturn/25515-drukarka-3d-elegoo-saturn-4-ultra-zywiczna-6976021767946.html",
+    "https://elegoo.com/products/saturn-4-ultra-12k-10inch-monochrome-lcd-resin-3d-printer"
+   ]
+  },
+  {
+   "model": "Elegoo Saturn 4 Ultra 16K",
+   "price_pln": 1699,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-elegoo-saturn/26012-drukarka-3d-elegoo-saturn-4-ultra-16k-zywiczna.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "Same 10-inch Tilt Release chassis but a 16K (15120 x 6230) panel with a lit AI camera; 211.7 x 118.4 x 220 mm, claimed 150 mm/h - the sharpest Elegoo panel per zloty at 1699.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-elegoo-saturn/26012-drukarka-3d-elegoo-saturn-4-ultra-16k-zywiczna.html",
+    "https://elegoo.com/blogs/news/elegoo-unveils-saturn-4-ultra-16k-a-major-leap-in-accuracy-and-user-experience"
+   ]
+  },
+  {
+   "model": "Elegoo Mars 5 Ultra",
+   "price_pln": 1130,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-elegoo-mars/25516-drukarka-3d-elegoo-mars-5-ultra-zywiczna-6976021767960.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "Compact 7-inch 9K (8520 x 4320, 18 um) mSLA with Tilt Release, AI camera and claimed 150 mm/h; 153.4 x 77.8 x 165 mm - cheapest credible small-format resin printer for miniatures at 1130.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-elegoo-mars/25516-drukarka-3d-elegoo-mars-5-ultra-zywiczna-6976021767960.html",
+    "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+   ]
+  },
+  {
+   "model": "Anycubic Photon Mono M7 Pro",
+   "price_pln": 1899,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-zywiczne/25357-drukarka-3d-anycubic-photon-mono-m7-pro-zywiczna.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "10.1-inch 14K (13320 x 5120, 16.8 x 24.8 um), 223 x 126 x 230 mm, up to 170 mm/h with High Speed resin, AirPure carbon filter, auto-levelling and 5-inch touchscreen - largest build and fastest claimed speed in this group.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-zywiczne/25357-drukarka-3d-anycubic-photon-mono-m7-pro-zywiczna.html",
+    "https://eu.anycubic3d.com/products/photon-mono-m7-pro"
+   ]
+  },
+  {
+   "model": "Creality HALOT-X1 Neo",
+   "price_pln": 1299,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/30031-drukarka-3d-creality-halot-x1-neo-zywiczna-6975471801910.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": false,
+   "note": "6.8-inch 9K (8520 x 4320, 18 um) small-format printer, 153.4 x 77.8 x 160 mm, only 60 mm/h claimed and 4.25 kg - cheap and compact but slow; Botland is on backorder at 1299.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/30031-drukarka-3d-creality-halot-x1-neo-zywiczna-6975471801910.html",
+    "https://creality.com/products/halot-x1-neo"
+   ]
+  },
+  {
+   "model": "Creality HALOT-X1",
+   "price_pln": 1599,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/27133-drukarka-3d-creality-halot-x1-zywiczna.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "10.1-inch 16K (15120 x 6230), 211.7 x 118.4 x 200 mm, claimed 170 mm/h, 350 W and 3.98-inch touch - high-resolution mid-size resin printer that undercuts the older Mage S.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/27133-drukarka-3d-creality-halot-x1-zywiczna.html",
+    "https://www.creality.com/products/halot-x1"
+   ]
+  },
+  {
+   "model": "Creality HALOT-Mage S",
+   "price_pln": 1790,
+   "price_url": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/24891-drukarka-3d-creality-halot-mage-s-zywiczna-6971636402282.html"
+   ],
+   "shop": "Botland.pl",
+   "in_stock_pl": true,
+   "note": "10.1-inch 14K (13320 x 5120), 223 x 126 x 230 mm, claimed 150 mm/h Dynax+ and built-in carbon filter - larger build than the HALOT-X1 but an older 14K panel at a higher price.",
+   "sources": [
+    "https://botland.com.pl/drukarki-3d-creality-halot/24891-drukarka-3d-creality-halot-mage-s-zywiczna-6971636402282.html",
+    "https://creality.com/products/creality-halot-mage-s"
+   ]
+  }
+ ]
+}

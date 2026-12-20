@@ -1,0 +1,11 @@
+# environments and caches (large, reproducible)
+.venv/
+__pycache__/
+*.pyc
+.preview/
+
+# raw scraped HTML (179 MB, reproducible with scripts/fetch.py)
+data/raw/
+
+# local logs
+data/verify_log.txt
