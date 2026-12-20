@@ -9,3 +9,6 @@ data/raw/
 
 # local logs
 data/verify_log.txt
+
+# wrangler local state
+.wrangler/
